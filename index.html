@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Windows Applications</title>
+  <meta name="description" content="Small, free Windows programs: music and mp3 tags, photos and screenshots, the clipboard, text encodings, tray tools, desktop shortcuts and an EV charger monitor – and how to install them." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23152238'/%3E%3Cpath d='M7 8h8v7H7zM17 8h8v7h-8zM7 17h8v7H7zM17 17h8v7h-8z' fill='%23c9a227'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #fff8ee;
+      --bg-dots: #f3e3c9;
+      --surface: #ffffff;
+      --ink: #2b2340;
+      --ink-soft: #625a78;
+      --line: #eadfcd;
+      --shadow: 0 2px 0 rgba(43, 35, 64, .06), 0 12px 28px -14px rgba(43, 35, 64, .28);
+      --c1: #ff6b6b; --c2: #4dabf7;
+      --tag-bg: #f6efe3;
+      --gold: #c9a227;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #1c1a26; --bg-dots: #2a2738; --surface: #262334; --ink: #f4efe6; --ink-soft: #b6aec8;
+        --line: #3a3550; --shadow: 0 12px 28px -14px rgba(0, 0, 0, .7); --tag-bg: #322e44;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    body {
+      margin: 0;
+      font-family: "Nunito", system-ui, sans-serif;
+      color: var(--ink);
+      background-color: var(--bg);
+      background-image: radial-gradient(var(--bg-dots) 1.5px, transparent 1.5px);
+      background-size: 22px 22px;
+      line-height: 1.55;
+    }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+
+    /* Masthead: a dark, quiet band with a fine grid, the same in light and dark mode. */
+    .masthead {
+      color: #eef1f6; margin-bottom: 28px;
+      background-color: #152238;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, .045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, .045) 1px, transparent 1px),
+        linear-gradient(160deg, #1d3050 0%, #152238 55%, #10192b 100%);
+      background-size: 28px 28px, 28px 28px, auto;
+      border-bottom: 4px solid var(--gold);
+    }
+    .mast { padding: 64px 16px 44px; }
+    .kicker {
+      margin: 0 0 14px; font-size: .8rem; font-weight: 700; letter-spacing: .14em;
+      text-transform: uppercase; color: var(--gold);
+    }
+    h1 {
+      font: 600 clamp(2.3rem, 6vw, 3.8rem)/1.05 "Source Serif 4", Georgia, serif;
+      margin: 0 0 16px; letter-spacing: -.015em; color: #fff;
+    }
+    .lead { margin: 0; max-width: 42rem; color: #c3cbd8; font-size: 1.12rem; }
+    .facts {
+      display: flex; flex-wrap: wrap; gap: 10px 28px; list-style: none; padding: 0; margin: 28px 0 0;
+      font-size: .92rem; color: #c3cbd8;
+    }
+    .facts li { display: flex; align-items: baseline; gap: 8px; }
+    .facts li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); flex: none; transform: translateY(-2px); }
+    .facts strong { color: #fff; }
+    .mast-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .guide-link {
+      display: inline-flex; align-items: center; gap: 10px; padding: 11px 18px;
+      border: 1px solid rgba(255, 255, 255, .28); border-radius: 10px; color: #fff; text-decoration: none;
+      font-weight: 700; background: rgba(255, 255, 255, .06); transition: background .15s ease, border-color .15s ease;
+    }
+    .guide-link:hover, .guide-link:focus-visible { background: rgba(255, 255, 255, .14); border-color: var(--gold); }
+    .guide-link:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    .guide-link svg { width: 18px; height: 18px; flex: none; }
+
+    .grid {
+      display: grid; gap: 22px; padding: 20px 0 48px;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+    }
+    /* Each card has its install link stretched over the whole card, and extra links above it. */
+    .card {
+      --accent: var(--c1);
+      position: relative; display: flex; flex-direction: column;
+      background: var(--surface); border: 1px solid var(--line); border-radius: 26px;
+      padding: 22px; box-shadow: var(--shadow); color: inherit;
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+    .card::before {
+      content: ""; position: absolute; inset: 0 0 auto; height: 8px;
+      border-radius: 26px 26px 0 0; background: var(--accent);
+    }
+    .card:hover { transform: translateY(-4px) rotate(-.4deg); }
+    .card:focus-within { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .card:hover .icon { transform: rotate(-6deg) scale(1.05); }
+    .main-link { color: inherit; text-decoration: none; }
+    .main-link::after { content: ""; position: absolute; inset: 0; border-radius: 26px; }
+    .main-link:focus-visible { outline: none; }
+
+    .top { display: flex; align-items: center; gap: 16px; margin: 6px 0 14px; }
+    .icon {
+      width: 88px; height: 88px; flex: none; border-radius: 20px; object-fit: contain; padding: 8px;
+      box-shadow: 0 6px 16px -8px rgba(0, 0, 0, .4); transition: transform .2s ease;
+      background: var(--tag-bg);
+    }
+    h2 { font: 600 1.55rem/1.15 "Fredoka", sans-serif; margin: 0; }
+    .orig { display: block; font-size: .85rem; color: var(--ink-soft); margin-top: 2px; }
+    .card p { margin: 0 0 16px; flex: 1; }
+
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; padding: 0; list-style: none; }
+    .tags li {
+      font-size: .8rem; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+      background: var(--tag-bg); color: var(--ink-soft);
+    }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+    .play {
+      display: inline-flex; align-items: center; gap: 8px;
+      font: 600 1.05rem/1 "Fredoka", sans-serif; color: #fff; background: var(--accent);
+      padding: 12px 20px; border-radius: 999px;
+    }
+    .play span { transition: transform .18s ease; }
+    .card:hover .play span { transform: translateX(4px); }
+    .extra {
+      position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 7px;
+      font-weight: 700; color: var(--accent); text-decoration: none; padding: 8px 2px;
+    }
+    .extra:hover, .extra:focus-visible { text-decoration: underline; }
+    .extra svg { width: 20px; height: 20px; flex: none; }
+    .extra .yt { width: 22px; height: 22px; color: #e03131; }
+
+    .c1 { --accent: #e03131; } .c2 { --accent: #1c7ed6; } .c3 { --accent: #2f9e44; }
+    .c4 { --accent: #e67700; } .c5 { --accent: #7950f2; } .c6 { --accent: #e8590c; }
+    .c7 { --accent: #0c8599; } .c8 { --accent: #e64980; } .c9 { --accent: #3b5bdb; }
+    .c10 { --accent: #ae3ec9; } .c11 { --accent: #1d7a4b; } .c12 { --accent: #c8102e; }
+
+    /* Install guide */
+    .install {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 26px; box-shadow: var(--shadow);
+      padding: clamp(22px, 4vw, 40px); margin: 0 0 48px; scroll-margin-top: 16px;
+    }
+    .install h2 { font: 600 clamp(1.7rem, 4vw, 2.2rem)/1.15 "Source Serif 4", Georgia, serif; margin: 0 0 10px; }
+    .install > p { max-width: 48rem; margin: 0 0 14px; }
+    .warn {
+      display: flex; gap: 12px; align-items: flex-start; max-width: 48rem; margin: 18px 0 26px; padding: 14px 16px;
+      border-left: 4px solid var(--gold); background: var(--tag-bg); border-radius: 10px;
+    }
+    .warn svg { width: 22px; height: 22px; flex: none; color: var(--gold); margin-top: 2px; }
+    .warn p { margin: 0; }
+    .video-card {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 18px; padding: 16px; margin: 0 0 30px; max-width: 48rem;
+      border: 1px solid var(--line); border-radius: 18px; text-decoration: none; color: inherit; background: var(--bg);
+      transition: border-color .15s ease, transform .15s ease;
+    }
+    .video-card:hover, .video-card:focus-visible { border-color: #e03131; transform: translateY(-2px); }
+    .video-card .thumb {
+      width: 168px; aspect-ratio: 16 / 9; border-radius: 12px; flex: none; display: grid; place-items: center;
+      background: linear-gradient(160deg, #1d3050, #10192b);
+    }
+    .video-card .thumb svg { width: 54px; height: 54px; }
+    .video-card strong { display: block; font-size: 1.1rem; }
+    .video-card span { color: var(--ink-soft); }
+    .video-card div { flex: 1; min-width: 14rem; }
+
+    .steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 18px; counter-reset: step;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+    .steps li { counter-increment: step; border: 1px solid var(--line); border-radius: 16px; padding: 16px; display: flex; flex-direction: column; }
+    .steps li > svg { width: 100%; height: auto; border-radius: 10px; margin-bottom: 12px; }
+    .steps h3 { margin: 0 0 4px; font-size: 1.05rem; }
+    .steps h3::before {
+      content: counter(step); display: inline-grid; place-items: center; width: 1.6em; height: 1.6em; margin-right: 8px;
+      border-radius: 50%; background: var(--gold); color: #1f2430; font-size: .85em;
+    }
+    .steps p { margin: 0; color: var(--ink-soft); }
+    .steps strong { color: var(--ink); }
+    .after { display: grid; gap: 14px; margin-top: 26px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+    .after div { padding: 14px 16px; border-radius: 14px; background: var(--tag-bg); }
+    .after h3 { margin: 0 0 4px; font-size: 1rem; }
+    .after p { margin: 0; color: var(--ink-soft); font-size: .95rem; }
+    kbd { font: inherit; font-weight: 700; padding: 0 5px; border: 1px solid var(--line); border-radius: 5px; background: var(--surface); white-space: nowrap; }
+
+    footer { text-align: center; color: var(--ink-soft); font-size: .9rem; padding: 0 0 40px; }
+    footer p { margin: 4px 0; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .card, .icon, .play span, .video-card { transition: none; }
+      .card:hover, .card:hover .icon, .video-card:hover { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap mast">
+      <p class="kicker">Per Hejndorf · Windows applications</p>
+      <h1>Windows Applications</h1>
+      <p class="lead">Small, focused programs for Windows: music and mp3 tags, photos and screenshots, the clipboard, text encodings, little helpers in the notification area, desktop shortcuts for websites – and a monitor for your EV charger.</p>
+      <ul class="facts">
+        <li><strong>13</strong> programs</li>
+        <li>Free and open source</li>
+        <li>Windows 10 and 11</li>
+        <li>Updates from inside each app</li>
+      </ul>
+      <div class="mast-links">
+        <a class="guide-link" href="#install">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+          How to install – and get past the warnings
+        </a>
+        <a class="guide-link" href="https://youtu.be/wcp-zVX89v4" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#e03131"/><path d="M10 8.5v7l6-3.5z" fill="#fff"/></svg>
+          Watch the install video
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <main class="grid">
+      <article class="card c2">
+        <div class="top">
+          <img class="icon" src="images/audiofileplayer.png" alt="" width="88" height="88" />
+          <h2><a class="main-link" href="https://github.com/kreaton/AudiofilePlayer/releases/latest">Audiofile Player</a><span class="orig">Music by folder</span></h2>
+        </div>
+        <p>A music player that plays every music file in a folder and all its subfolders – no library to build. MP3, M4A, FLAC, WMA, WAV and AIFF, with shuffle, crossfade and search, and you can delete a track or album that isn't worth keeping while it plays.</p>
+        <ul class="tags"><li>Music</li><li>Folders</li><li>Clean up as you listen</li></ul>
+        <div class="actions">
+          <span class="play" aria-hidden="true">Install <span>➜</span></span>
+          <a class="extra" href="https://github.com/kreaton/AudiofilePlayer">Read more</a>
+        </div>
+      </article>
+
+      <article class="card c4">
+        <div class="top">
+          <img class="icon" src="images/clipboardcollector.png" alt="" width="88" height="88" />
+          <h2><a class="main-link" href="https://github.com/kreaton/ClipboardCollector/releases/latest">ClipboardCollector</a><span class="orig">Copy into one document</span></h2>
+        </div>
+        <p>Gather everything you copy into one document. Made for saving answers from AI chats in the browser, but it works with text copied from anywhere. Edit the result with a live preview, then save it as Markdown or export it as a PDF.</p>
+        <ul class="tags"><li>Clipboard</li><li>Markdown</li><li>PDF</li></ul>
+        <div class="actions">
+          <span class="play" aria-hidden="true">Install <span>➜</span></span>
+          <a class="extra" href="https://github.com/kreaton/ClipboardCollector">Read more</a>
+        </div>
+      </article>
+
+      <article class="card c3">
+        <div class="top">
+          <img class="icon" src="images/imagearchiver.png" alt="" width="88" height="88" />
+          <h2><a class="main-link" href="https://github.com/kreaton/ImageArchiver/releases/latest">ImageArchiver</a><span class="orig">Tidy photo archive</span></h2>
+        </div>
+        <p>Turn a messy folder tree of photos into a tidy archive. JPEG and HEIC photos are copied into year-and-month folders by the earliest date found for each one, and every file is recorded in a catalog you can open in a spreadsheet.</p>
+        <ul class="tags"><li>Photos</li><li>Archive</li><li>Catalog</li></ul>
+        <div class="actions">
+          <span class="play" aria-hidden="true">Install <span>➜</span></span>
+          <a class="extra" href="https://github.com/kreaton/ImageArchiver">Read more</a>
+        </div>
+      </article>
+
+      <article class="card c9">
+        <div class="top">
+          <img class="icon" src="images/imageclipsaver.png" alt="" width="88" height="88" />
+          <h2><a class="main-link" href="https://github.com/kreaton/ImageClipSaver/releases/latest">ImageClipSaver</a><span class="orig">Screenshots as files</span></h2>
+        </div>
+        <p>Take screenshots and have each one saved as a file automatically. Whenever an image reaches the clipboard – from <kbd>Win+Shift+S</kbd>, Print Screen, the Snipping Tool or “Copy image” in a browser – it is saved as a PNG in the folder you choose. No pasting, no Save dialog.</p>
+        <ul class="tags"><li>Screenshots</li><li>Clipboard</li><li>PNG</li></ul>
+        <div class="actions">
+          <span class="play" aria-hidden="true">Install <span>➜</span></span>
+          <a class="extra" href="https://github.com/kreaton/ImageClipSaver">Read more</a>
+        </div>
+      </article>
+
+      <article class="card c5">
+        <div class="top">
+          <img class="icon" src="images/imagelightbox.png" alt="" width="88" height="88" />
+          <h2><a class="main-link" href="https://github.com/kreaton/ImageLightBox/releases/latest">ImageLightBox</a><span class="orig">Photo clean-up</span></h2>
+        </div>
+        <p>Clean up a pile of photos fast. Page through thumbnails of every file under a folder, see the EXIF details, and delete, move or copy with one key – the next file slides into place, ready for the next decision. Videos and other files can be handled the same way.</p>
+        <ul class="tags"><li>Photos</li><li>Clean-up</li><li>EXIF</li></ul>
+        <div class="actions">
+          <span class="play" aria-hidden="true">Install <span>➜</span></span>
+          <a class="extra" href="https://github.com/kreaton/ImageLightBox">Read more</a>
+        </div>
+      </article>
+
+      <article class="card c7">
+        <div class="top">
+          <img class="icon" src="images/mp3tagupdater.png" alt="" width="88" height="88" />
+          <h2><a class="main-link" href="https://github.com/kreaton/Mp3TagUpdater/releases/latest">Mp3TagUpdater</a><span class="orig">Repair mp3 tags</span></h2>
+        </div>
+        <p>Fix the mp3 files your player can't read, and give every song an album. Repairs broken tags, fills in missing albums from the folder name, corrects Danish letters shown as “Ã¸”, and reads titles and artists from file names. A scan only shows what would change – nothing is written until you choose Apply.</p>
+        <ul class="tags"><li>Music</li><li>MP3 tags</li><li>Safe preview</li></ul>
+        <div class="actions">
+          <span class="play" aria-hidden="true">Install <span>➜</span></span>
+          <a class="extra" href="https://github.com/kreaton/Mp3TagUpdater">Read more</a>
+        </div>
+      </article>
+
+      <article class="card c9">
+        <div class="top">
+          <img class="icon" src="images/overlayclock.png" alt="" width="88" height="88" />
+          <h2><a class="main-link" href="https://github.com/kreaton/OverlayClock/releases/latest">OverlayClock</a><span class="orig">Clock on the desktop</span></h2>
+        </div>
+        <p>A transparent analog clock that floats above all your windows, with no frame around it. Drag it anywhere, set its size and opacity, swap the clock face for any round image, and run it on 12- or 24-hour, decimal, Swatch @beats or your own time system.</p>
+        <ul class="tags"><li>Desktop</li><li>Clock</li><li>Time systems</li></ul>
+        <div class="actions">
+          <span class="play" aria-hidden="true">Install <span>➜</span></span>
+          <a class="extra" href="https://github.com/kreaton/OverlayClock">Read more</a>
+        </div>
+      </article>
+
+      <article class="card c1">
+        <div class="top">
+          <img class="icon" src="images/pomodorotray.png" alt="" width="88" height="88" />
+          <h2><a class="main-link" href="https://github.com/kreaton/PomodoroTray/releases/latest">Pomodoro Tray</a><span class="orig">Focus timer</span></h2>
+        </div>
+        <p>A Pomodoro timer that lives in the Windows notification area. There's no window to keep open: the tray icon counts down the minutes, its colour shows whether you are working or on a break, and it tells you when it's time to switch.</p>
+        <ul class="tags"><li>Notification area</li><li>Focus</li><li>Timer</li></ul>
+        <div class="actions">
+          <span class="play" aria-hidden="true">Install <span>➜</span></span>
+          <a class="extra" href="https://github.com/kreaton/PomodoroTray">Read more</a>
+        </div>
+      </article>
+
+      <article class="card c2">
+        <div class="top">
+          <img class="icon" src="images/savelink.png" alt="" width="88" height="88" />
+          <h2><a class="main-link" href="https://github.com/kreaton/SaveLink/releases/latest">SaveLink</a><span class="orig">Websites as desktop icons</span></h2>
+        </div>
+        <p>Turn any web address into a desktop shortcut that carries the site's own icon, so your favourite sites look like apps instead of a row of identical browser icons. Pick your own icon or a letter tile, and open the site in any browser or in a clean app window. No account, no ads, no tracking.</p>
+        <ul class="tags"><li>Desktop</li><li>Shortcuts</li><li>Privacy</li></ul>
+        <div class="actions">
+          <span class="play" aria-hidden="true">Install <span>➜</span></span>
+          <a class="extra" href="https://youtu.be/bnFzlCXYfUo" target="_blank" rel="noopener">
+            <svg class="yt" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M10 8.5v7l6-3.5z" fill="#fff"/></svg>
+            Watch the video
+          </a>
+          <a class="extra" href="https://github.com/kreaton/SaveLink">Read more</a>
+        </div>
+      </article>
+
+      <article class="card c11">
+        <div class="top">
+          <img class="icon" src="images/stocktray.png" alt="" width="88" height="88" />
+          <h2><a class="main-link" href="https://github.com/kreaton/StockTray/releases/latest">Stock Tray</a><span class="orig">Watchlist in the tray</span></h2>
+        </div>
+        <p>Keep an eye on your stocks from the notification area. The tray icon shows the biggest move in your watchlist today, and a notification tells you when a stock moves more than you've chosen.</p>
+        <ul class="tags"><li>Notification area</li><li>Stocks</li><li>Alerts</li></ul>
+        <div class="actions">
+          <span class="play" aria-hidden="true">Install <span>➜</span></span>
+          <a class="extra" href="https://github.com/kreaton/StockTray">Read more</a>
+        </div>
+      </article>
+
+      <article class="card c6">
+        <div class="top">
+          <img class="icon" src="images/textencoding.png" alt="" width="88" height="88" />
+          <h2><a class="main-link" href="https://github.com/kreaton/TextEncoding/releases/latest">TextEncoding</a><span class="orig">Fix Ã¦, Ã¸ and �</span></h2>
+        </div>
+        <p>Find out what encoding a text file is in, and convert it. Æ, ø, å or ß showing up as garbage? Open the file, see what it really is and how sure the guess is, read it the right way, and save it as UTF-8 – or the other way round. A window for one file, and a command line for scripts.</p>
+        <ul class="tags"><li>Text files</li><li>UTF-8</li><li>Command line</li></ul>
+        <div class="actions">
+          <span class="play" aria-hidden="true">Install <span>➜</span></span>
+          <a class="extra" href="https://github.com/kreaton/TextEncoding">Read more</a>
+        </div>
+      </article>
+
+      <article class="card c9">
+        <div class="top">
+          <img class="icon" src="images/weeknumbertray.png" alt="" width="88" height="88" />
+          <h2><a class="main-link" href="https://github.com/kreaton/WeekNumberTray/releases/latest">Week Number Tray</a><span class="orig">Week number in the tray</span></h2>
+        </div>
+        <p>Always know what week it is. The current week number sits as a small icon in the notification area – hover over it for the full date – and one click opens a calendar with week numbers. Weeks follow the ISO 8601 standard used in most of Europe, starting on Monday.</p>
+        <ul class="tags"><li>Notification area</li><li>Calendar</li><li>ISO weeks</li></ul>
+        <div class="actions">
+          <span class="play" aria-hidden="true">Install <span>➜</span></span>
+          <a class="extra" href="https://github.com/kreaton/WeekNumberTray">Read more</a>
+        </div>
+      </article>
+
+      <article class="card c11">
+        <div class="top">
+          <img class="icon" src="images/zaptecmonitor.png" alt="" width="88" height="88" />
+          <h2><a class="main-link" href="https://github.com/kreaton/ZaptecCharger/releases/latest">Zaptec Monitor</a><span class="orig">EV charger</span></h2>
+        </div>
+        <p>Keep an eye on your Zaptec EV charger from the desktop: whether a car is plugged in, how much power it draws and how much energy this session has used. Pause and resume charging, and set a daily time window so the car charges when power is cheap.</p>
+        <ul class="tags"><li>EV charging</li><li>Zaptec account</li><li>Schedule</li></ul>
+        <div class="actions">
+          <span class="play" aria-hidden="true">Install <span>➜</span></span>
+          <a class="extra" href="https://github.com/kreaton/ZaptecCharger">Read more</a>
+        </div>
+      </article>
+    </main>
+
+    <section class="install" id="install">
+      <h2>How to install – and get past the warnings</h2>
+      <p>Each program is installed from its own <strong>install page</strong> on GitHub – the <em>Install</em> button on each card above. The installer sets everything up, adds the .NET 10 Desktop Runtime if your PC doesn't have it yet, and puts the program in the Start menu.</p>
+      <p>Because the installers are not code-signed and are not yet downloaded by many people, Microsoft Edge and Windows SmartScreen warn you a few times along the way. That is expected: below is what to click at each warning.</p>
+      <div class="warn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17h.01"/></svg>
+        <p><strong>Only bypass the warnings for programs you trust.</strong> Check that you came from this page or the project's own GitHub page, that the file is the project's <em>-win-Setup.exe</em>, and that the name in each warning matches the file you downloaded.</p>
+      </div>
+
+      <a class="video-card" href="https://youtu.be/wcp-zVX89v4" target="_blank" rel="noopener">
+        <span class="thumb"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#e03131"/><path d="M9.8 7.8v8.4l7-4.2z" fill="#fff"/></svg></span>
+        <div>
+          <strong>Watch it done in under a minute</strong>
+          <span>The video shows every warning and what to click, using Pomodoro Tray as the example. It works the same for every program here.</span>
+        </div>
+      </a>
+
+      <ol class="steps">
+        <li>
+          <svg viewBox="0 0 300 150" role="img" aria-label="A GitHub release page with the Setup.exe file highlighted">
+            <rect width="300" height="150" fill="#f6f8fa"/>
+            <rect x="12" y="12" width="276" height="126" rx="8" fill="#fff" stroke="#d0d7de"/>
+            <text x="26" y="36" font="600 13px system-ui" style="font:600 13px system-ui" fill="#1f2328">v1.0.3</text>
+            <rect x="74" y="25" width="42" height="16" rx="8" fill="#dafbe1" stroke="#4ac26b"/><text x="95" y="37" text-anchor="middle" style="font:600 9px system-ui" fill="#1a7f37">Latest</text>
+            <text x="26" y="62" style="font:600 10px system-ui" fill="#1f2328">▾ Assets</text>
+            <rect x="22" y="70" width="256" height="20" rx="4" fill="#fff6dc" stroke="#c9a227" stroke-width="2"/>
+            <text x="32" y="84" style="font:600 10px system-ui" fill="#0969da">PomodoroTray-win-Setup.exe</text>
+            <text x="32" y="106" style="font:10px system-ui" fill="#0969da">PomodoroTray-win-Portable.zip</text>
+            <text x="32" y="126" style="font:10px system-ui" fill="#656d76">Source code (zip)</text>
+          </svg>
+          <h3>Download the installer</h3>
+          <p>Click <strong>Install</strong> on a card. On the page that opens, the newest release is marked <strong>Latest</strong>: under <strong>Assets</strong>, click the file ending in <strong>-win-Setup.exe</strong>.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 300 150" role="img" aria-label="Edge's Downloads panel with the warning that the file isn't commonly downloaded and the Keep option highlighted">
+            <rect width="300" height="150" fill="#eef1f5"/>
+            <rect x="40" y="10" width="248" height="130" rx="8" fill="#fff" stroke="#d0d4da"/>
+            <text x="54" y="32" style="font:600 11px system-ui" fill="#1f2328">Downloads</text>
+            <rect x="54" y="42" width="18" height="18" rx="3" fill="#ffd8a8"/><text x="58" y="56" style="font:700 12px system-ui" fill="#c25e00">!</text>
+            <text x="80" y="50" style="font:600 9px system-ui" fill="#1f2328">PomodoroTray-win-Setup.exe isn't</text>
+            <text x="80" y="62" style="font:600 9px system-ui" fill="#1f2328">commonly downloaded…</text>
+            <text x="262" y="56" style="font:700 14px system-ui" fill="#1f2328">⋯</text>
+            <rect x="150" y="72" width="128" height="62" rx="6" fill="#fff" stroke="#d0d4da"/>
+            <text x="162" y="92" style="font:10px system-ui" fill="#1f2328">Delete</text>
+            <rect x="154" y="98" width="120" height="18" rx="4" fill="#fff6dc" stroke="#c9a227" stroke-width="2"/>
+            <text x="162" y="111" style="font:600 10px system-ui" fill="#1f2328">Keep</text>
+            <text x="162" y="128" style="font:10px system-ui" fill="#656d76">Report this file as safe</text>
+          </svg>
+          <h3>“Isn't commonly downloaded”</h3>
+          <p>Edge holds the file back. In the <strong>Downloads</strong> panel, point at the file, click <kbd>⋯</kbd> and choose <strong>Keep</strong>.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 300 150" role="img" aria-label="Edge's dialog asking you to make sure you trust the file, with Keep anyway highlighted">
+            <rect width="300" height="150" fill="#eef1f5"/>
+            <rect x="24" y="12" width="252" height="126" rx="8" fill="#fff" stroke="#d0d4da"/>
+            <text x="40" y="36" style="font:600 11px system-ui" fill="#1f2328">Make sure you trust</text>
+            <text x="40" y="50" style="font:600 11px system-ui" fill="#1f2328">PomodoroTray-win-Setup.exe before you open it</text>
+            <text x="40" y="70" style="font:9px system-ui" fill="#656d76">Microsoft Defender SmartScreen couldn't verify…</text>
+            <text x="40" y="96" style="font:600 10px system-ui" fill="#0969da">Show more ▾</text>
+            <rect x="36" y="104" width="86" height="20" rx="4" fill="#fff6dc" stroke="#c9a227" stroke-width="2"/>
+            <text x="44" y="118" style="font:600 10px system-ui" fill="#1f2328">Keep anyway</text>
+            <rect x="180" y="100" width="40" height="24" rx="4" fill="#0f6cbd"/><text x="200" y="116" text-anchor="middle" style="font:600 10px system-ui" fill="#fff">Delete</text>
+            <rect x="224" y="100" width="40" height="24" rx="4" fill="#fff" stroke="#d0d4da"/><text x="244" y="116" text-anchor="middle" style="font:10px system-ui" fill="#1f2328">Cancel</text>
+          </svg>
+          <h3>“Make sure you trust…”</h3>
+          <p>Edge asks once more. Click <strong>Show more</strong> (or the small arrow next to <strong>Delete</strong>) and choose <strong>Keep anyway</strong>. Then click <strong>Open file</strong>.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 300 150" role="img" aria-label="The blue Windows protected your PC dialog, with More info and Run anyway highlighted">
+            <rect width="300" height="150" fill="#0063b1"/>
+            <text x="20" y="34" style="font:600 15px system-ui" fill="#fff">Windows protected your PC</text>
+            <text x="20" y="56" style="font:9px system-ui" fill="#dbeafe">Microsoft Defender SmartScreen prevented an</text>
+            <text x="20" y="68" style="font:9px system-ui" fill="#dbeafe">unrecognised app from starting…</text>
+            <rect x="16" y="76" width="56" height="18" rx="3" fill="none" stroke="#c9a227" stroke-width="2"/>
+            <text x="22" y="89" style="font:600 10px system-ui;text-decoration:underline" fill="#fff">More info</text>
+            <text x="20" y="108" style="font:9px system-ui" fill="#dbeafe">App: PomodoroTray-win-Setup.exe</text>
+            <rect x="120" y="116" width="76" height="24" fill="#0063b1" stroke="#fff"/>
+            <rect x="116" y="112" width="84" height="32" rx="4" fill="none" stroke="#c9a227" stroke-width="2"/>
+            <text x="158" y="132" text-anchor="middle" style="font:600 10px system-ui" fill="#fff">Run anyway</text>
+            <rect x="204" y="116" width="76" height="24" fill="#cce4f7"/><text x="242" y="132" text-anchor="middle" style="font:600 10px system-ui" fill="#003a6d">Don't run</text>
+          </svg>
+          <h3>“Windows protected your PC”</h3>
+          <p>SmartScreen shows a blue window. Click <strong>More info</strong>, check that the app name matches, and click <strong>Run anyway</strong>. The program installs and starts.</p>
+        </li>
+      </ol>
+
+      <div class="after">
+        <div><h3>Prefer not to install?</h3><p>Download the <strong>-win-Portable.zip</strong> from the same page instead, unzip it and run the .exe inside. The same warnings may appear.</p></div>
+        <div><h3>Can't see a tray app?</h3><p>Windows may hide new icons behind the <kbd>^</kbd> arrow on the taskbar. Drag the icon out onto the taskbar to keep it in view.</p></div>
+        <div><h3>Updates</h3><p>Each program can update itself: look for <strong>Check for updates</strong> in its ⓘ button, Help menu or tray menu. No need to come back here.</p></div>
+        <div><h3>Uninstalling</h3><p>Use <strong>Settings → Apps → Installed apps</strong> in Windows, like any other program.</p></div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Made with love 💛 (c) 2026 Per Hejndorf</p>
+    </footer>
+  </div>
+</body>
+</html>
