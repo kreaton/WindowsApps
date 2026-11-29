@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Windows Applications</title>
-  <meta name="description" content="Small, free Windows programs: music and mp3 tags, photos and screenshots, the clipboard, text encodings, tray tools, desktop shortcuts and an EV charger monitor – and how to install them." />
+  <meta name="description" content="Small, free Windows programs: a two-panel file manager, music and mp3 tags, photos and screenshots, the clipboard, text encodings, tray tools, desktop shortcuts and an EV charger monitor – and how to install them." />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23152238'/%3E%3Cpath d='M7 8h8v7H7zM17 8h8v7h-8zM7 17h8v7H7zM17 17h8v7h-8z' fill='%23c9a227'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -140,6 +140,17 @@
     .c7 { --accent: #0c8599; } .c8 { --accent: #e64980; } .c9 { --accent: #3b5bdb; }
     .c10 { --accent: #ae3ec9; } .c11 { --accent: #1d7a4b; } .c12 { --accent: #c8102e; }
 
+    /* Pre-release programs: a badge by the name and a short warning on the card */
+    .badge {
+      display: inline-block; vertical-align: middle; margin-left: 8px; padding: 3px 9px; border-radius: 999px;
+      font: 700 .72rem/1.2 system-ui, sans-serif; letter-spacing: .06em; text-transform: uppercase;
+      background: var(--gold); color: #1f2430;
+    }
+    .pre-note {
+      margin: -6px 0 16px; padding: 8px 12px; border-left: 4px solid var(--gold); border-radius: 8px;
+      background: var(--tag-bg); font-size: .9rem;
+    }
+
     /* Install guide */
     .install {
       background: var(--surface); border: 1px solid var(--line); border-radius: 26px; box-shadow: var(--shadow);
@@ -200,9 +211,9 @@
     <div class="wrap mast">
       <p class="kicker">Per Hejndorf · Windows applications</p>
       <h1>Windows Applications</h1>
-      <p class="lead">Small, focused programs for Windows: music and mp3 tags, photos and screenshots, the clipboard, text encodings, little helpers in the notification area, desktop shortcuts for websites – and a monitor for your EV charger.</p>
+      <p class="lead">Small, focused programs for Windows: a two-panel file manager, music and mp3 tags, photos and screenshots, the clipboard, text encodings, little helpers in the notification area, desktop shortcuts for websites – and a monitor for your EV charger.</p>
       <ul class="facts">
-        <li><strong>13</strong> programs</li>
+        <li><strong>14</strong> programs</li>
         <li>Free and open source</li>
         <li>Windows 10 and 11</li>
         <li>Updates from inside each app</li>
@@ -296,6 +307,20 @@
             Watch the video
           </a>
           <a class="extra" href="https://github.com/kreaton/ImageLightBox">Read more</a>
+        </div>
+      </article>
+
+      <article class="card c10">
+        <div class="top">
+          <img class="icon" src="images/kreatoncommander.png" alt="" width="88" height="88" />
+          <h2><a class="main-link" href="https://github.com/kreaton/KreatonCommander/releases">Kreaton Commander</a><span class="badge">Alfa</span><span class="orig">Two-panel file manager</span></h2>
+        </div>
+        <p>A file manager in the Norton and Total Commander tradition: two folders side by side, so copying and moving is one key away. View files with F3, search names and the text inside files, open zip files like folders, and use tabs, drag and drop and the Windows right-click menu.</p>
+        <p class="pre-note"><strong>Early pre-release.</strong> Expect rough edges, and keep backups of files you care about. Install picks the newest release on its releases page.</p>
+        <ul class="tags"><li>Files</li><li>Two panels</li><li>Pre-release</li></ul>
+        <div class="actions">
+          <span class="play" aria-hidden="true">Install <span>➜</span></span>
+          <a class="extra" href="https://github.com/kreaton/KreatonCommander">Read more</a>
         </div>
       </article>
 
