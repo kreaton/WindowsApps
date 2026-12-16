@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-16T11:52:41.253Z",
+  "generated": "2026-12-16T12:01:47.887Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -9,6 +9,7 @@
       "language": "C#",
       "url": "https://github.com/kreaton/AudiofilePlayer",
       "tag": "v1.1.12",
+      "prerelease": false,
       "published": "2026-12-04T06:32:51Z",
       "assets": [
         {
@@ -55,6 +56,7 @@
       "language": "C#",
       "url": "https://github.com/kreaton/ClipboardCollector",
       "tag": "v1.0.3",
+      "prerelease": false,
       "published": "2026-11-30T07:11:42Z",
       "assets": [
         {
@@ -101,6 +103,7 @@
       "language": "C#",
       "url": "https://github.com/kreaton/CloudFileManage",
       "tag": "v1.0.1",
+      "prerelease": false,
       "published": "2026-12-14T12:44:39Z",
       "assets": [
         {
@@ -147,6 +150,7 @@
       "language": "C#",
       "url": "https://github.com/kreaton/EtripAnalyzer",
       "tag": "v1.4.3",
+      "prerelease": false,
       "published": "2026-12-15T17:34:32Z",
       "assets": [
         {
@@ -193,6 +197,7 @@
       "language": "C#",
       "url": "https://github.com/kreaton/GeoLookup",
       "tag": "v1.0.0",
+      "prerelease": false,
       "published": "2026-12-14T12:22:28Z",
       "assets": [
         {
@@ -233,6 +238,7 @@
       "language": "C#",
       "url": "https://github.com/kreaton/GitHubReleaseStats",
       "tag": "v1.0.4",
+      "prerelease": false,
       "published": "2026-12-04T05:21:43Z",
       "assets": [
         {
@@ -279,6 +285,7 @@
       "language": "C#",
       "url": "https://github.com/kreaton/ImageClipSaver",
       "tag": "v1.0.3",
+      "prerelease": false,
       "published": "2026-11-30T07:11:45Z",
       "assets": [
         {
@@ -325,6 +332,7 @@
       "language": "C#",
       "url": "https://github.com/kreaton/ImageLightBox",
       "tag": "v1.0.19",
+      "prerelease": false,
       "published": "2026-12-14T09:03:05Z",
       "assets": [
         {
@@ -371,6 +379,7 @@
       "language": "C#",
       "url": "https://github.com/kreaton/ImageProjector",
       "tag": "v1.0.3",
+      "prerelease": false,
       "published": "2026-12-05T08:54:08Z",
       "assets": [
         {
@@ -412,48 +421,143 @@
       ]
     },
     {
+      "name": "KreatonCommander",
+      "description": "A two-panel file manager for Windows continuing the Norton Commander tradition. WPF with modern .NET",
+      "language": "C#",
+      "url": "https://github.com/kreaton/KreatonCommander",
+      "tag": "v0.0.46-beta",
+      "prerelease": true,
+      "published": "2026-12-16T09:02:03Z",
+      "assets": [
+        {
+          "name": "KreatonCommander-0.0.46-beta-delta.nupkg",
+          "size": 193022,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.46-beta/KreatonCommander-0.0.46-beta-delta.nupkg",
+          "digest": "sha256:3979330adbce667500fd31ba2e788ee9ef1d212c10089e33af73e0087add1aba"
+        },
+        {
+          "name": "KreatonCommander-0.0.46-beta-full.nupkg",
+          "size": 4091490,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.46-beta/KreatonCommander-0.0.46-beta-full.nupkg",
+          "digest": "sha256:8d0ee6908f56d0bc5d55f5f66b2c0455e645fda7817008d22f2160802701d37f"
+        },
+        {
+          "name": "KreatonCommander-win-Portable.zip",
+          "size": 4073998,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.46-beta/KreatonCommander-win-Portable.zip",
+          "digest": "sha256:613c85dc73b78b0e11d60efc8dab9edc9fdb1869513e10c25395bfb31ba9f139"
+        },
+        {
+          "name": "KreatonCommander-win-Setup.exe",
+          "size": 12542050,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.46-beta/KreatonCommander-win-Setup.exe",
+          "digest": "sha256:d545d5bc7457916a396e67aac9ea95d7af3a3d64d3a3827e615526d8eee34735"
+        },
+        {
+          "name": "RELEASES",
+          "size": 91,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.46-beta/RELEASES",
+          "digest": "sha256:2dffb9b3ab924534bde230374aa518c88e6dd9fd05468784a1eb55bd6f6e3e6a"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 543,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.46-beta/releases.win.json",
+          "digest": "sha256:2be530b316bdd64cf5ad90b86426a6bdba7cf1136cc360a5889cdd8b1782a8f6"
+        }
+      ]
+    },
+    {
       "name": "MDLightView",
       "description": "A light, tabbed Markdown viewer for Windows, with Mermaid diagrams, code highlighting, auto-reload and PDF export. Based on MDViewer by Nicola Carpanese.",
       "language": "C#",
       "url": "https://github.com/kreaton/MDLightView",
-      "tag": "v1.0.3",
-      "published": "2026-12-16T11:29:44Z",
+      "tag": "v1.0.4",
+      "prerelease": false,
+      "published": "2026-12-16T11:53:09Z",
       "assets": [
         {
-          "name": "MDLightView-1.0.3-delta.nupkg",
-          "size": 108329,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.3/MDLightView-1.0.3-delta.nupkg",
-          "digest": "sha256:07f2234c5ea1131d983256d3127ed307685184f7d4dd9ac2d8d9832460e6182b"
+          "name": "MDLightView-1.0.4-delta.nupkg",
+          "size": 64512,
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.4/MDLightView-1.0.4-delta.nupkg",
+          "digest": "sha256:ef8fc075c5282ffd2c687b28f1ff505737a2a11a043ac67d1f57833aadce958a"
         },
         {
-          "name": "MDLightView-1.0.3-full.nupkg",
-          "size": 5823935,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.3/MDLightView-1.0.3-full.nupkg",
-          "digest": "sha256:e520d0644a5492f177402ac00a3d67f3d480792ef455e20c64e96583d999afbf"
+          "name": "MDLightView-1.0.4-full.nupkg",
+          "size": 5826184,
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.4/MDLightView-1.0.4-full.nupkg",
+          "digest": "sha256:1f81794baec6933d6d3d997fecc3cb0eab6e50e6b11d901090fb12795b755836"
         },
         {
           "name": "MDLightView-win-Portable.zip",
-          "size": 5806925,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.3/MDLightView-win-Portable.zip",
-          "digest": "sha256:14c4296751c779bc6169d696b93d767f0e51c9aa0c33deaa9edcdca05d0799b5"
+          "size": 5809175,
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.4/MDLightView-win-Portable.zip",
+          "digest": "sha256:c41390c29dac5249d1e3e370916e6cc7cc16fa3d604a76f979b0682d072dfed9"
         },
         {
           "name": "MDLightView-win-Setup.exe",
-          "size": 14273471,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.3/MDLightView-win-Setup.exe",
-          "digest": "sha256:cee88cf34512538508fa00cc274b4c3c1a4eb4a25606d2a569854adbaa084113"
+          "size": 14275720,
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.4/MDLightView-win-Setup.exe",
+          "digest": "sha256:f4ca113a96963cbc14eb7f8f3aa9e33eac80d17ce28c86c6854ee8e5c1cd4b6e"
         },
         {
           "name": "RELEASES",
           "size": 80,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.3/RELEASES",
-          "digest": "sha256:d3300603e5e1173ee3550848b905677c915f18216d0e964f9ab1554d9882b0f9"
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.4/RELEASES",
+          "digest": "sha256:9ef8a6e2231d5ad7384b79d0abb7ac0c5683e4fefcb8303029d4980ed91a24a2"
         },
         {
           "name": "releases.win.json",
-          "size": 499,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.3/releases.win.json",
-          "digest": "sha256:7c648a876caa0dbaccc9b06af0348a02792d6d1d59b115e2beb3c2c9a715f97f"
+          "size": 498,
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.4/releases.win.json",
+          "digest": "sha256:2c091edef75e077f41474c850ada1171a0108e19775ea7eb9110630c8e19dba9"
+        }
+      ]
+    },
+    {
+      "name": "MetaFileIndexer",
+      "description": "Index a folder tree into a SQLite database of files, metadata and GeoNames places, then find duplicates, fix dates and extensions, and filter, copy, move and rename files from it. For Windows.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/MetaFileIndexer",
+      "tag": "v0.1.10-beta",
+      "prerelease": true,
+      "published": "2026-12-16T09:05:21Z",
+      "assets": [
+        {
+          "name": "MetaFileIndexer-0.1.10-beta-delta.nupkg",
+          "size": 96375,
+          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v0.1.10-beta/MetaFileIndexer-0.1.10-beta-delta.nupkg",
+          "digest": "sha256:c7c05333f64456a2834d7c42945405d56c2a906d1dbcbb1e614bf1c65a9a63af"
+        },
+        {
+          "name": "MetaFileIndexer-0.1.10-beta-full.nupkg",
+          "size": 8091268,
+          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v0.1.10-beta/MetaFileIndexer-0.1.10-beta-full.nupkg",
+          "digest": "sha256:3aee7b6ebca23d2f411dbb3b5657998f4f6b74887f1360c959e3dc8160ee9b68"
+        },
+        {
+          "name": "MetaFileIndexer-win-Portable.zip",
+          "size": 8010511,
+          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v0.1.10-beta/MetaFileIndexer-win-Portable.zip",
+          "digest": "sha256:920845697ff3af0c9dbfc1e56f498ec8cf5e0f861bd9d63deba09ed6c45f6335"
+        },
+        {
+          "name": "MetaFileIndexer-win-Setup.exe",
+          "size": 16604804,
+          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v0.1.10-beta/MetaFileIndexer-win-Setup.exe",
+          "digest": "sha256:1641b22b6060912997b2094408b5c72c5c55952b92a1cbe408bdbe900c017d63"
+        },
+        {
+          "name": "RELEASES",
+          "size": 90,
+          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v0.1.10-beta/RELEASES",
+          "digest": "sha256:f2038381a347033435e552efe4f3349a918bd52804d49cd6a276b52c397bac1e"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 538,
+          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v0.1.10-beta/releases.win.json",
+          "digest": "sha256:a490a6a57d5a53463fe8c68f6683e03bbe4d8a48ea5eeba256384aeb0b80e832"
         }
       ]
     },
@@ -463,6 +567,7 @@
       "language": "",
       "url": "https://github.com/kreaton/Mp3TagFromApi",
       "tag": "v1.0.0",
+      "prerelease": false,
       "published": "2026-11-18T10:46:41Z",
       "assets": [
         {
@@ -503,6 +608,7 @@
       "language": "C#",
       "url": "https://github.com/kreaton/Mp3TagUpdater",
       "tag": "v1.0.6",
+      "prerelease": false,
       "published": "2026-12-15T16:46:32Z",
       "assets": [
         {
@@ -549,6 +655,7 @@
       "language": "C#",
       "url": "https://github.com/kreaton/OverlayClock",
       "tag": "v1.1.11",
+      "prerelease": false,
       "published": "2026-12-03T08:27:12Z",
       "assets": [
         {
@@ -595,6 +702,7 @@
       "language": "C#",
       "url": "https://github.com/kreaton/PomodoroTray",
       "tag": "v1.0.6",
+      "prerelease": false,
       "published": "2026-11-30T07:13:18Z",
       "assets": [
         {
@@ -641,6 +749,7 @@
       "language": "C#",
       "url": "https://github.com/kreaton/PowerConsumption",
       "tag": "v1.0.3",
+      "prerelease": false,
       "published": "2026-11-30T07:13:18Z",
       "assets": [
         {
@@ -687,6 +796,7 @@
       "language": "C#",
       "url": "https://github.com/kreaton/SaveLink",
       "tag": "v1.0.2",
+      "prerelease": false,
       "published": "2026-11-30T07:13:04Z",
       "assets": [
         {
@@ -733,6 +843,7 @@
       "language": "C#",
       "url": "https://github.com/kreaton/StockTray",
       "tag": "v1.0.5",
+      "prerelease": false,
       "published": "2026-11-30T07:12:44Z",
       "assets": [
         {
@@ -779,6 +890,7 @@
       "language": "C#",
       "url": "https://github.com/kreaton/TextEncoding",
       "tag": "v1.0.1",
+      "prerelease": false,
       "published": "2026-11-30T07:12:49Z",
       "assets": [
         {
@@ -825,6 +937,7 @@
       "language": "C#",
       "url": "https://github.com/kreaton/WeekNumberTray",
       "tag": "v1.0.2",
+      "prerelease": false,
       "published": "2026-11-30T07:12:23Z",
       "assets": [
         {
@@ -871,6 +984,7 @@
       "language": "C#",
       "url": "https://github.com/kreaton/ZaptecCharger",
       "tag": "v1.1.3",
+      "prerelease": false,
       "published": "2026-11-30T07:12:48Z",
       "assets": [
         {
