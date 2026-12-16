@@ -1,0 +1,915 @@
+{
+  "schema": 1,
+  "owner": "kreaton",
+  "generated": "2026-12-16T11:52:41.253Z",
+  "packages": [
+    {
+      "name": "AudiofilePlayer",
+      "description": "A Windows music player that plays every audio file in a folder (MP3, M4A, FLAC, WMA, WAV and more), with shuffle, crossfade, search and clean-up while you listen.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/AudiofilePlayer",
+      "tag": "v1.1.12",
+      "published": "2026-12-04T06:32:51Z",
+      "assets": [
+        {
+          "name": "AudiofilePlayer-1.1.12-delta.nupkg",
+          "size": 101272,
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.12/AudiofilePlayer-1.1.12-delta.nupkg",
+          "digest": "sha256:d37b740a0c0bdcd4c774c7a99503a915e071f3ccaa014aef78e89d49eae341dc"
+        },
+        {
+          "name": "AudiofilePlayer-1.1.12-full.nupkg",
+          "size": 10433112,
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.12/AudiofilePlayer-1.1.12-full.nupkg",
+          "digest": "sha256:97f6ce9431b3ba94469b1d7709c3d0cc237f0dd39ab3b711aefd0b423405836d"
+        },
+        {
+          "name": "AudiofilePlayer-win-Portable.zip",
+          "size": 10406107,
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.12/AudiofilePlayer-win-Portable.zip",
+          "digest": "sha256:2c08fce4b44a9832ef9c83010a598bf9c4024f62ac39d7ce20f4c69826a6e30c"
+        },
+        {
+          "name": "AudiofilePlayer-win-Setup.exe",
+          "size": 18892376,
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.12/AudiofilePlayer-win-Setup.exe",
+          "digest": "sha256:a54141dc74d26be4253debc0b03113fc0b777f3c58dd06d410f5a89134d6a7fc"
+        },
+        {
+          "name": "RELEASES",
+          "size": 86,
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.12/RELEASES",
+          "digest": "sha256:f97b189fb10c35f6486259490f83472903b830d76ef192ddb53c7358412c3a68"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 520,
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.12/releases.win.json",
+          "digest": "sha256:df51c6c79367f29a3eabb72631aedbed9879c0dbe3da6e77388f263a035acc78"
+        }
+      ]
+    },
+    {
+      "name": "ClipboardCollector",
+      "description": "Gather everything you copy into one document, then edit it and save as Markdown or PDF. For Windows.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/ClipboardCollector",
+      "tag": "v1.0.3",
+      "published": "2026-11-30T07:11:42Z",
+      "assets": [
+        {
+          "name": "ClipboardCollector-1.0.3-delta.nupkg",
+          "size": 293162,
+          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.3/ClipboardCollector-1.0.3-delta.nupkg",
+          "digest": "sha256:fa2e3b19ff8d6488da26e2280596c515bd99dc67ecd081200534ba8265b4492a"
+        },
+        {
+          "name": "ClipboardCollector-1.0.3-full.nupkg",
+          "size": 3875363,
+          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.3/ClipboardCollector-1.0.3-full.nupkg",
+          "digest": "sha256:e5e0109c34d2bfa468d9b47afb24c3ba34d237a2f3bedaa3709cb4625e985710"
+        },
+        {
+          "name": "ClipboardCollector-win-Portable.zip",
+          "size": 3860355,
+          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.3/ClipboardCollector-win-Portable.zip",
+          "digest": "sha256:796c01df061267b7b6c9057f6b0f6c99d2e7c32a0bd597979358e4ce0dbb99d8"
+        },
+        {
+          "name": "ClipboardCollector-win-Setup.exe",
+          "size": 12322851,
+          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.3/ClipboardCollector-win-Setup.exe",
+          "digest": "sha256:7867eaddb2ad5a173c4f215ebf8a3fcf4fd24f1a53330f009f56852167055ece"
+        },
+        {
+          "name": "RELEASES",
+          "size": 87,
+          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.3/RELEASES",
+          "digest": "sha256:8cbc45199f4b885f43c1f5fd170597b1b615a61c0d2dc3ea7184463c94f443e0"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 527,
+          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.3/releases.win.json",
+          "digest": "sha256:0cb6a6a5a340a5de99078dc6b03c26ce6124f06e2870489ff0890d94ae9985d7"
+        }
+      ]
+    },
+    {
+      "name": "CloudFileManage",
+      "description": "See which cloud files (OneDrive, Dropbox, any Windows cloud folder) are on your PC, free up space, and mirror a cloud folder to another disk. Windows app and command line.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/CloudFileManage",
+      "tag": "v1.0.1",
+      "published": "2026-12-14T12:44:39Z",
+      "assets": [
+        {
+          "name": "CloudFileManage-1.0.1-delta.nupkg",
+          "size": 308031,
+          "url": "https://github.com/kreaton/CloudFileManage/releases/download/v1.0.1/CloudFileManage-1.0.1-delta.nupkg",
+          "digest": "sha256:eff7060f3cb56c42977d34ee808fe13388e42f11c98901c17038980fcb88005a"
+        },
+        {
+          "name": "CloudFileManage-1.0.1-full.nupkg",
+          "size": 3195304,
+          "url": "https://github.com/kreaton/CloudFileManage/releases/download/v1.0.1/CloudFileManage-1.0.1-full.nupkg",
+          "digest": "sha256:aa675eaec16bf2b3b297082e92599b7b651db033ab286e58fc6990d5540852bb"
+        },
+        {
+          "name": "CloudFileManage-win-Portable.zip",
+          "size": 3177659,
+          "url": "https://github.com/kreaton/CloudFileManage/releases/download/v1.0.1/CloudFileManage-win-Portable.zip",
+          "digest": "sha256:e18f2f2bebeedd9574e914435c08c20e7d27abaf272e87a0067659e1259296ab"
+        },
+        {
+          "name": "CloudFileManage-win-Setup.exe",
+          "size": 11645864,
+          "url": "https://github.com/kreaton/CloudFileManage/releases/download/v1.0.1/CloudFileManage-win-Setup.exe",
+          "digest": "sha256:90fa4678f0b7986f4c577e9bcb10ce4a74be94f006cd6e8b2c49eaaffc3c5e0c"
+        },
+        {
+          "name": "RELEASES",
+          "size": 84,
+          "url": "https://github.com/kreaton/CloudFileManage/releases/download/v1.0.1/RELEASES",
+          "digest": "sha256:bac062a6dea3ad9e032530096ad7aaa7452ae4525e62de669bc2abea1bd80b2a"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 515,
+          "url": "https://github.com/kreaton/CloudFileManage/releases/download/v1.0.1/releases.win.json",
+          "digest": "sha256:7ab90b714c231f0d09689c5be3f7049dec3f8e98acd704f48c9404cfd030acc6"
+        }
+      ]
+    },
+    {
+      "name": "EtripAnalyzer",
+      "description": "Windows app that turns MyPeugeot / Stellantis EV trip exports into km/kWh statistics, with gap detection and battery-based energy estimates",
+      "language": "C#",
+      "url": "https://github.com/kreaton/EtripAnalyzer",
+      "tag": "v1.4.3",
+      "published": "2026-12-15T17:34:32Z",
+      "assets": [
+        {
+          "name": "EtripAnalyzer-1.4.3-delta.nupkg",
+          "size": 43584,
+          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.3/EtripAnalyzer-1.4.3-delta.nupkg",
+          "digest": "sha256:4b6325e983812cca157faf36fc3d4f39c5e7b0beb48477dce1eb66aefbeb518b"
+        },
+        {
+          "name": "EtripAnalyzer-1.4.3-full.nupkg",
+          "size": 4530089,
+          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.3/EtripAnalyzer-1.4.3-full.nupkg",
+          "digest": "sha256:e00e16636d1537a2623b2b5500fda22bed394a37265d3bbcfb16954c3eb60221"
+        },
+        {
+          "name": "EtripAnalyzer-win-Portable.zip",
+          "size": 4496919,
+          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.3/EtripAnalyzer-win-Portable.zip",
+          "digest": "sha256:6d75470f8ce81cc956cc5e4e665b0f66bc8281ea50b019152f0cb101eda61de4"
+        },
+        {
+          "name": "EtripAnalyzer-win-Setup.exe",
+          "size": 12996521,
+          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.3/EtripAnalyzer-win-Setup.exe",
+          "digest": "sha256:8c99f26243b8adfcc11aab87e3e5e4825553dca9d398dfc6d32b39e25d714847"
+        },
+        {
+          "name": "RELEASES",
+          "size": 82,
+          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.3/RELEASES",
+          "digest": "sha256:66053b2c655f2afa8fc709eb5eb6ad9ffea5faaa772238920d6ae4062c700a1c"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 506,
+          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.3/releases.win.json",
+          "digest": "sha256:596102290866f3c4e6d6bc02cca50c01b6b90858614cbdc157ba792c1444835f"
+        }
+      ]
+    },
+    {
+      "name": "GeoLookup",
+      "description": "Place names to coordinates and back, with a k-d tree over GeoNames, and where your photos were taken: nearest place for every photo in a folder, with filters and a map. For Windows.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/GeoLookup",
+      "tag": "v1.0.0",
+      "published": "2026-12-14T12:22:28Z",
+      "assets": [
+        {
+          "name": "GeoLookup-1.0.0-full.nupkg",
+          "size": 4583428,
+          "url": "https://github.com/kreaton/GeoLookup/releases/download/v1.0.0/GeoLookup-1.0.0-full.nupkg",
+          "digest": "sha256:6da8bbc28065eebcc4629ed1f8c8a7e374758e69315ef28fd36c0189a19a9c85"
+        },
+        {
+          "name": "GeoLookup-win-Portable.zip",
+          "size": 4511950,
+          "url": "https://github.com/kreaton/GeoLookup/releases/download/v1.0.0/GeoLookup-win-Portable.zip",
+          "digest": "sha256:6e9c4d1b5fd39ff2601db06dcaf7ee6978551aeb6e9240eae37f94610201d13c"
+        },
+        {
+          "name": "GeoLookup-win-Setup.exe",
+          "size": 13087236,
+          "url": "https://github.com/kreaton/GeoLookup/releases/download/v1.0.0/GeoLookup-win-Setup.exe",
+          "digest": "sha256:3ea99fd82f61176cbf484545fb1f1a4a2aa268bce5fc2c3b3761a3fa0d73cd58"
+        },
+        {
+          "name": "RELEASES",
+          "size": 78,
+          "url": "https://github.com/kreaton/GeoLookup/releases/download/v1.0.0/RELEASES",
+          "digest": "sha256:964b66b0205d99fc6f157f53af4148b0f5faf5470fafaa691caf5542be434977"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 251,
+          "url": "https://github.com/kreaton/GeoLookup/releases/download/v1.0.0/releases.win.json",
+          "digest": "sha256:b1d8d155d8e39f1cece394605bafee903572565a522e6b2a801e8369c0926044"
+        }
+      ]
+    },
+    {
+      "name": "GitHubReleaseStats",
+      "description": "Download statistics for every release in every repository of a GitHub account, in a Windows app.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/GitHubReleaseStats",
+      "tag": "v1.0.4",
+      "published": "2026-12-04T05:21:43Z",
+      "assets": [
+        {
+          "name": "GitHubReleaseStats-1.0.4-delta.nupkg",
+          "size": 49810,
+          "url": "https://github.com/kreaton/GitHubReleaseStats/releases/download/v1.0.4/GitHubReleaseStats-1.0.4-delta.nupkg",
+          "digest": "sha256:381712da563dc56b5f11d44ae0cc4473bf1806f97fb96db136e69d1748f9d3b1"
+        },
+        {
+          "name": "GitHubReleaseStats-1.0.4-full.nupkg",
+          "size": 3220893,
+          "url": "https://github.com/kreaton/GitHubReleaseStats/releases/download/v1.0.4/GitHubReleaseStats-1.0.4-full.nupkg",
+          "digest": "sha256:be3e873a6cdcbe06739fe20100148ce702719adf9b6ffed84be58a807b59dc13"
+        },
+        {
+          "name": "GitHubReleaseStats-win-Portable.zip",
+          "size": 3199768,
+          "url": "https://github.com/kreaton/GitHubReleaseStats/releases/download/v1.0.4/GitHubReleaseStats-win-Portable.zip",
+          "digest": "sha256:00e8e70a089e4f5515ec232e217f23d53879180f08ea35f1f107279e32214c5e"
+        },
+        {
+          "name": "GitHubReleaseStats-win-Setup.exe",
+          "size": 11675037,
+          "url": "https://github.com/kreaton/GitHubReleaseStats/releases/download/v1.0.4/GitHubReleaseStats-win-Setup.exe",
+          "digest": "sha256:f40307e75da64033850cf9e3c6743a78f81e262edc223f5f6995554ac6f07141"
+        },
+        {
+          "name": "RELEASES",
+          "size": 87,
+          "url": "https://github.com/kreaton/GitHubReleaseStats/releases/download/v1.0.4/RELEASES",
+          "digest": "sha256:7928751e1bd684c75f14629d6d6ea9c2fb6c364e11d19d0843447d502a25f9b4"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 526,
+          "url": "https://github.com/kreaton/GitHubReleaseStats/releases/download/v1.0.4/releases.win.json",
+          "digest": "sha256:98342083f4d0501347a1c4f3a75f56e58fc73b6195e3680baac222532c1b78d7"
+        }
+      ]
+    },
+    {
+      "name": "ImageClipSaver",
+      "description": "Save clipboard images as you go",
+      "language": "C#",
+      "url": "https://github.com/kreaton/ImageClipSaver",
+      "tag": "v1.0.3",
+      "published": "2026-11-30T07:11:45Z",
+      "assets": [
+        {
+          "name": "ImageClipSaver-1.0.3-delta.nupkg",
+          "size": 323519,
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.3/ImageClipSaver-1.0.3-delta.nupkg",
+          "digest": "sha256:40cabbe673f266724fb16d25e87c761ae834348245c367ac65353da0a23b08ad"
+        },
+        {
+          "name": "ImageClipSaver-1.0.3-full.nupkg",
+          "size": 3250717,
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.3/ImageClipSaver-1.0.3-full.nupkg",
+          "digest": "sha256:51d52d8f5112d57c03cee4d393ecdc99d4edc10e4c8e209e3d339d44fb2fb740"
+        },
+        {
+          "name": "ImageClipSaver-win-Portable.zip",
+          "size": 3217338,
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.3/ImageClipSaver-win-Portable.zip",
+          "digest": "sha256:58ba71fcf4a8ed74492d5aa9f51aa4e51e26616f68ae1f3c1f71017b47f1d9f5"
+        },
+        {
+          "name": "ImageClipSaver-win-Setup.exe",
+          "size": 11716637,
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.3/ImageClipSaver-win-Setup.exe",
+          "digest": "sha256:3b3bc557e34b606a79c4c236bf77c0c5e4e02483901b7cddb0a70b55fa3d6039"
+        },
+        {
+          "name": "RELEASES",
+          "size": 83,
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.3/RELEASES",
+          "digest": "sha256:aa78011102a9fe63c7a3641a981b65d76809be59ad1ed0a4d2dff0f75d5a185a"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 511,
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.3/releases.win.json",
+          "digest": "sha256:dc54deff8468ae92ede3045339d76bd56944e9f15c73b7ddaf600a36c0a0e6ff"
+        }
+      ]
+    },
+    {
+      "name": "ImageLightBox",
+      "description": "Clean up a pile of photos fast: page through thumbnails of a whole folder tree, and delete, move or copy with one key. For Windows.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/ImageLightBox",
+      "tag": "v1.0.19",
+      "published": "2026-12-14T09:03:05Z",
+      "assets": [
+        {
+          "name": "ImageLightBox-1.0.19-delta.nupkg",
+          "size": 93863,
+          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.19/ImageLightBox-1.0.19-delta.nupkg",
+          "digest": "sha256:d2af33e1ffae9bf007b58fb62c584f2fa630b6996283599c0bf313ca270a4a35"
+        },
+        {
+          "name": "ImageLightBox-1.0.19-full.nupkg",
+          "size": 23400501,
+          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.19/ImageLightBox-1.0.19-full.nupkg",
+          "digest": "sha256:cbea4bdfe3748985fe17ef151445c2f639e532add363bc243feb675863bd7b91"
+        },
+        {
+          "name": "ImageLightBox-win-Portable.zip",
+          "size": 23362076,
+          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.19/ImageLightBox-win-Portable.zip",
+          "digest": "sha256:f6fb20138da8c0ac7edcd40df019d35bfd5b9e6d3b29688b3200b243dd731134"
+        },
+        {
+          "name": "ImageLightBox-win-Setup.exe",
+          "size": 31871541,
+          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.19/ImageLightBox-win-Setup.exe",
+          "digest": "sha256:b6ff54cfc56dbd19dce3b9ede69b6f7e8ec2860d0200c06f6ef921f99d04cd86"
+        },
+        {
+          "name": "RELEASES",
+          "size": 84,
+          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.19/RELEASES",
+          "digest": "sha256:e141ed24424804e1090a4fc26c695ae18b28e75dd04fc99702d56847621926bd"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 511,
+          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.19/releases.win.json",
+          "digest": "sha256:b1781c238b838df4961d7b0bc4a98a427b920b687b5433609a3ab34c047a083e"
+        }
+      ]
+    },
+    {
+      "name": "ImageProjector",
+      "description": "A slide show the old-fashioned way: fill a slide tray with photos and project them full screen, with slide-changer transitions, projector sound, notes and maps. For Windows.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/ImageProjector",
+      "tag": "v1.0.3",
+      "published": "2026-12-05T08:54:08Z",
+      "assets": [
+        {
+          "name": "ImageProjector-1.0.3-delta.nupkg",
+          "size": 229703,
+          "url": "https://github.com/kreaton/ImageProjector/releases/download/v1.0.3/ImageProjector-1.0.3-delta.nupkg",
+          "digest": "sha256:76296aad53363a3e4032e5a56537c74f2f20d4a4c460158eb0371b34b65189a3"
+        },
+        {
+          "name": "ImageProjector-1.0.3-full.nupkg",
+          "size": 4393981,
+          "url": "https://github.com/kreaton/ImageProjector/releases/download/v1.0.3/ImageProjector-1.0.3-full.nupkg",
+          "digest": "sha256:c4d7a437820a136ac0b869617c0c479e8347750de2ac20650c19c20cd476b664"
+        },
+        {
+          "name": "ImageProjector-win-Portable.zip",
+          "size": 4368095,
+          "url": "https://github.com/kreaton/ImageProjector/releases/download/v1.0.3/ImageProjector-win-Portable.zip",
+          "digest": "sha256:413a88281e44d212b51dfe198aa20a518499885f42368e46d78b51dd57b24402"
+        },
+        {
+          "name": "ImageProjector-win-Setup.exe",
+          "size": 12986365,
+          "url": "https://github.com/kreaton/ImageProjector/releases/download/v1.0.3/ImageProjector-win-Setup.exe",
+          "digest": "sha256:c4f3c02cfbe22c82eea4258648bf24d4295926e6955d4ba4bb886e4faa88bb08"
+        },
+        {
+          "name": "RELEASES",
+          "size": 83,
+          "url": "https://github.com/kreaton/ImageProjector/releases/download/v1.0.3/RELEASES",
+          "digest": "sha256:9403505e61287afedcc45f50ea7bccd14388368a54c7a1e056f7a981e882496e"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 511,
+          "url": "https://github.com/kreaton/ImageProjector/releases/download/v1.0.3/releases.win.json",
+          "digest": "sha256:ba0cd41cdd28bd0a8649647a57ef5cb5f6266a8815f62e9355bd52a1f33b5088"
+        }
+      ]
+    },
+    {
+      "name": "MDLightView",
+      "description": "A light, tabbed Markdown viewer for Windows, with Mermaid diagrams, code highlighting, auto-reload and PDF export. Based on MDViewer by Nicola Carpanese.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/MDLightView",
+      "tag": "v1.0.3",
+      "published": "2026-12-16T11:29:44Z",
+      "assets": [
+        {
+          "name": "MDLightView-1.0.3-delta.nupkg",
+          "size": 108329,
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.3/MDLightView-1.0.3-delta.nupkg",
+          "digest": "sha256:07f2234c5ea1131d983256d3127ed307685184f7d4dd9ac2d8d9832460e6182b"
+        },
+        {
+          "name": "MDLightView-1.0.3-full.nupkg",
+          "size": 5823935,
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.3/MDLightView-1.0.3-full.nupkg",
+          "digest": "sha256:e520d0644a5492f177402ac00a3d67f3d480792ef455e20c64e96583d999afbf"
+        },
+        {
+          "name": "MDLightView-win-Portable.zip",
+          "size": 5806925,
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.3/MDLightView-win-Portable.zip",
+          "digest": "sha256:14c4296751c779bc6169d696b93d767f0e51c9aa0c33deaa9edcdca05d0799b5"
+        },
+        {
+          "name": "MDLightView-win-Setup.exe",
+          "size": 14273471,
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.3/MDLightView-win-Setup.exe",
+          "digest": "sha256:cee88cf34512538508fa00cc274b4c3c1a4eb4a25606d2a569854adbaa084113"
+        },
+        {
+          "name": "RELEASES",
+          "size": 80,
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.3/RELEASES",
+          "digest": "sha256:d3300603e5e1173ee3550848b905677c915f18216d0e964f9ab1554d9882b0f9"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 499,
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.3/releases.win.json",
+          "digest": "sha256:7c648a876caa0dbaccc9b06af0348a02792d6d1d59b115e2beb3c2c9a715f97f"
+        }
+      ]
+    },
+    {
+      "name": "Mp3TagFromApi",
+      "description": "Releases of Mp3TagFromApi, a Windows app that tags a folder of mp3 files as an album from Spotify or Discogs. Source: kreaton/Mp3TagUpdater",
+      "language": "",
+      "url": "https://github.com/kreaton/Mp3TagFromApi",
+      "tag": "v1.0.0",
+      "published": "2026-11-18T10:46:41Z",
+      "assets": [
+        {
+          "name": "Mp3TagFromApi-1.0.0-full.nupkg",
+          "size": 3294968,
+          "url": "https://github.com/kreaton/Mp3TagFromApi/releases/download/v1.0.0/Mp3TagFromApi-1.0.0-full.nupkg",
+          "digest": "sha256:e1ca167bcef3523adf62248b034025a51dd8434b0763a6de6e450fa1005cc0de"
+        },
+        {
+          "name": "Mp3TagFromApi-win-Portable.zip",
+          "size": 3234172,
+          "url": "https://github.com/kreaton/Mp3TagFromApi/releases/download/v1.0.0/Mp3TagFromApi-win-Portable.zip",
+          "digest": "sha256:fa8f88ef05d4f5da4fe932ec18b691e390e6f90753eba7134e442b51ece1441d"
+        },
+        {
+          "name": "Mp3TagFromApi-win-Setup.exe",
+          "size": 10870008,
+          "url": "https://github.com/kreaton/Mp3TagFromApi/releases/download/v1.0.0/Mp3TagFromApi-win-Setup.exe",
+          "digest": "sha256:3833963f2c844c422d43fa95c0f268c751ac43351b12c2984bf26525001e3a4e"
+        },
+        {
+          "name": "RELEASES",
+          "size": 82,
+          "url": "https://github.com/kreaton/Mp3TagFromApi/releases/download/v1.0.0/RELEASES",
+          "digest": "sha256:552af4f1a3c9ac0cf2d61808c1785915ceb687d7e8e13edcaf8a2b3b8defe089"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 259,
+          "url": "https://github.com/kreaton/Mp3TagFromApi/releases/download/v1.0.0/releases.win.json",
+          "digest": "sha256:0e225fb69c417c4c36b3b47d7f38df2641bc904ba8f9ccc3233a1c245484b4b2"
+        }
+      ]
+    },
+    {
+      "name": "Mp3TagUpdater",
+      "description": "",
+      "language": "C#",
+      "url": "https://github.com/kreaton/Mp3TagUpdater",
+      "tag": "v1.0.6",
+      "published": "2026-12-15T16:46:32Z",
+      "assets": [
+        {
+          "name": "Mp3TagUpdater-1.0.6-delta.nupkg",
+          "size": 2028164,
+          "url": "https://github.com/kreaton/Mp3TagUpdater/releases/download/v1.0.6/Mp3TagUpdater-1.0.6-delta.nupkg",
+          "digest": "sha256:ace516ce9ed7a97f8444b89eec374f792ce094874c4bc76435113a41b4862128"
+        },
+        {
+          "name": "Mp3TagUpdater-1.0.6-full.nupkg",
+          "size": 3711862,
+          "url": "https://github.com/kreaton/Mp3TagUpdater/releases/download/v1.0.6/Mp3TagUpdater-1.0.6-full.nupkg",
+          "digest": "sha256:6b208b749d0fb969d76877bf9630ab25400fc455e49b5930e6767325c6e57d5e"
+        },
+        {
+          "name": "Mp3TagUpdater-win-Portable.zip",
+          "size": 3647770,
+          "url": "https://github.com/kreaton/Mp3TagUpdater/releases/download/v1.0.6/Mp3TagUpdater-win-Portable.zip",
+          "digest": "sha256:a74bb1b2e4048d22df45a05f8488e0a036aa33d7c8f87f9741aee34085dcb6c9"
+        },
+        {
+          "name": "Mp3TagUpdater-win-Setup.exe",
+          "size": 12207990,
+          "url": "https://github.com/kreaton/Mp3TagUpdater/releases/download/v1.0.6/Mp3TagUpdater-win-Setup.exe",
+          "digest": "sha256:4de4afe801b593e8408b9173ac571c405f42f2bc4ee9aa514d09438a5ec0bcc6"
+        },
+        {
+          "name": "RELEASES",
+          "size": 82,
+          "url": "https://github.com/kreaton/Mp3TagUpdater/releases/download/v1.0.6/RELEASES",
+          "digest": "sha256:2fe1d67546371b4c2c5dabec5f1a682c854bae3f5c136e89ff27c7e49fac5b1c"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 508,
+          "url": "https://github.com/kreaton/Mp3TagUpdater/releases/download/v1.0.6/releases.win.json",
+          "digest": "sha256:389cbca46de73eef69eedeb661babbd296ee043dbd66eca1c1b453b48e399767"
+        }
+      ]
+    },
+    {
+      "name": "OverlayClock",
+      "description": "A transparent, always-on-top analog clock for Windows, with replaceable clock faces and several time systems.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/OverlayClock",
+      "tag": "v1.1.11",
+      "published": "2026-12-03T08:27:12Z",
+      "assets": [
+        {
+          "name": "OverlayClock-1.1.11-delta.nupkg",
+          "size": 45034,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.11/OverlayClock-1.1.11-delta.nupkg",
+          "digest": "sha256:3038ee9bce2888a5895647b0d7cb3ac19a436d9155e1b7c9154fe879e8333933"
+        },
+        {
+          "name": "OverlayClock-1.1.11-full.nupkg",
+          "size": 3192560,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.11/OverlayClock-1.1.11-full.nupkg",
+          "digest": "sha256:50e3d734b205b250fdb05d6d77a5dcd6fa35895e01b5766d92645b8ff454aa32"
+        },
+        {
+          "name": "OverlayClock-win-Portable.zip",
+          "size": 3169902,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.11/OverlayClock-win-Portable.zip",
+          "digest": "sha256:57dadfc8d46c80c24497de4af9c0a609dfb81d80c4eec2d63cda63dca38c4876"
+        },
+        {
+          "name": "OverlayClock-win-Setup.exe",
+          "size": 11736304,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.11/OverlayClock-win-Setup.exe",
+          "digest": "sha256:1e847431fa59f1418f8d7823b439ea34402ede12e0671870ea60feb9749697a2"
+        },
+        {
+          "name": "RELEASES",
+          "size": 82,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.11/RELEASES",
+          "digest": "sha256:a1babc090cee74c1a44afd0d8c0926cabda79ab4ed0db2f170615980f0d91b6e"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 506,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.11/releases.win.json",
+          "digest": "sha256:1019dba165f11e31828a1e7851b763a630ae89d8862f6e92dbfebf487999d6aa"
+        }
+      ]
+    },
+    {
+      "name": "PomodoroTray",
+      "description": "A Pomodoro timer in the Windows notification area: the tray icon counts down and tells you when to take a break.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/PomodoroTray",
+      "tag": "v1.0.6",
+      "published": "2026-11-30T07:13:18Z",
+      "assets": [
+        {
+          "name": "PomodoroTray-1.0.6-delta.nupkg",
+          "size": 84319,
+          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.6/PomodoroTray-1.0.6-delta.nupkg",
+          "digest": "sha256:4bf9898850f91cebad0becaca02904514e90a4038bf43f7bdb28db78b887cee5"
+        },
+        {
+          "name": "PomodoroTray-1.0.6-full.nupkg",
+          "size": 5191099,
+          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.6/PomodoroTray-1.0.6-full.nupkg",
+          "digest": "sha256:6393e0f78e00b5b613abae098d3dbc77846cd71eef47085fd9bf81a4328e9d0a"
+        },
+        {
+          "name": "PomodoroTray-win-Portable.zip",
+          "size": 5120649,
+          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.6/PomodoroTray-win-Portable.zip",
+          "digest": "sha256:ea91c389b01631b2b6036e2c6961d926f6e0806e4204fb414c790edcb9c7e857"
+        },
+        {
+          "name": "PomodoroTray-win-Setup.exe",
+          "size": 14056379,
+          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.6/PomodoroTray-win-Setup.exe",
+          "digest": "sha256:1b25fa74bf5c326361c4412f8adbd6b854a193c11e9689cabc657b97ded98b0c"
+        },
+        {
+          "name": "RELEASES",
+          "size": 81,
+          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.6/RELEASES",
+          "digest": "sha256:bc8a1fb13505a0f862ce09f701cb5f77cde81db80b8747f7e9a83b0702fdcbeb"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 502,
+          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.6/releases.win.json",
+          "digest": "sha256:ba7d3210eb0aea54f7245c37d177da265fe8f48c735768f439b2fd805a0536c9"
+        }
+      ]
+    },
+    {
+      "name": "PowerConsumption",
+      "description": "WPF app: household electricity use, cost, EV charging and weather from a local electricity_db",
+      "language": "C#",
+      "url": "https://github.com/kreaton/PowerConsumption",
+      "tag": "v1.0.3",
+      "published": "2026-11-30T07:13:18Z",
+      "assets": [
+        {
+          "name": "PowerConsumption-1.0.3-delta.nupkg",
+          "size": 51147,
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.3/PowerConsumption-1.0.3-delta.nupkg",
+          "digest": "sha256:8a2de50a1bf8e8d78a15742ae2fade83dc9066cf634ee8fcf41441ee80020165"
+        },
+        {
+          "name": "PowerConsumption-1.0.3-full.nupkg",
+          "size": 3828330,
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.3/PowerConsumption-1.0.3-full.nupkg",
+          "digest": "sha256:103a01786004f7de7684e76e11bed787d1267f8712d6d83bf4e8afb79053f51b"
+        },
+        {
+          "name": "PowerConsumption-win-Portable.zip",
+          "size": 3805951,
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.3/PowerConsumption-win-Portable.zip",
+          "digest": "sha256:2f4a6aa5f68737d0b38efd9b8eca96f35f9f26f4ed84433c51b8b1ff54219498"
+        },
+        {
+          "name": "PowerConsumption-win-Setup.exe",
+          "size": 12284010,
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.3/PowerConsumption-win-Setup.exe",
+          "digest": "sha256:a2d90aa1c4b3acf807054da40cf67b26ae3a2ed7e42fc3d2efbd292c72007f3b"
+        },
+        {
+          "name": "RELEASES",
+          "size": 85,
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.3/RELEASES",
+          "digest": "sha256:3096a311c062a2adcbdb25aa0abbb5218cd08bcc592ff1d6156ab89675bd4d0f"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 518,
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.3/releases.win.json",
+          "digest": "sha256:0d5fba5e8d707e340b4e606d7932626b8e89d5f986f89366d40a70fc7ddcff74"
+        }
+      ]
+    },
+    {
+      "name": "SaveLink",
+      "description": "Turn any web address into a Windows desktop shortcut that carries the site's own icon.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/SaveLink",
+      "tag": "v1.0.2",
+      "published": "2026-11-30T07:13:04Z",
+      "assets": [
+        {
+          "name": "RELEASES",
+          "size": 77,
+          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.2/RELEASES",
+          "digest": "sha256:5e15b7c3a25f4a7a1d800627c1f7db7403e81a1b5526dad6dec542feff8a19b3"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 486,
+          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.2/releases.win.json",
+          "digest": "sha256:d12f1b586e6f7f9889167e8479ec78deb5f67717b6b5871c9b548fe770ef32a8"
+        },
+        {
+          "name": "SaveLink-1.0.2-delta.nupkg",
+          "size": 83975,
+          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.2/SaveLink-1.0.2-delta.nupkg",
+          "digest": "sha256:6424a0138c0bfbe9791bc1476be73ff839c086b3d5c7da7deb071ad82e058633"
+        },
+        {
+          "name": "SaveLink-1.0.2-full.nupkg",
+          "size": 3371303,
+          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.2/SaveLink-1.0.2-full.nupkg",
+          "digest": "sha256:d79ffa42d150d3a71123577a4dfe3a4c8e7ca839e7bc0b107fb4da616297b2de"
+        },
+        {
+          "name": "SaveLink-win-Portable.zip",
+          "size": 3311526,
+          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.2/SaveLink-win-Portable.zip",
+          "digest": "sha256:59a4dbb1c0633670c7be94dcb39aa0574e603230b52d20c6c787fdfe44994430"
+        },
+        {
+          "name": "SaveLink-win-Setup.exe",
+          "size": 11863335,
+          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.2/SaveLink-win-Setup.exe",
+          "digest": "sha256:b86c9fa06f01d5070b1c869491d789a48311bc3cdb266430f7c0308cea91eb4d"
+        }
+      ]
+    },
+    {
+      "name": "StockTray",
+      "description": "Watch your stocks from the Windows notification area, with the biggest move on the tray icon and alerts you set.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/StockTray",
+      "tag": "v1.0.5",
+      "published": "2026-11-30T07:12:44Z",
+      "assets": [
+        {
+          "name": "RELEASES",
+          "size": 78,
+          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.5/RELEASES",
+          "digest": "sha256:4e9667f8f133b5b8718b83f5c9d5c5631378ac8319b485ed6f480e7a4739cc7e"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 491,
+          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.5/releases.win.json",
+          "digest": "sha256:80e329719562671cfd2d5c5038e294ead4ba82de589408320cebb11e9e7c7bfe"
+        },
+        {
+          "name": "StockTray-1.0.5-delta.nupkg",
+          "size": 482790,
+          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.5/StockTray-1.0.5-delta.nupkg",
+          "digest": "sha256:93b70a5dd06c4579f529e5d837b698190acf3a13bbf152234cba11ed4e878167"
+        },
+        {
+          "name": "StockTray-1.0.5-full.nupkg",
+          "size": 4707935,
+          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.5/StockTray-1.0.5-full.nupkg",
+          "digest": "sha256:0837dd0c4296f815df46c509ab009f32bb8bc5f0430b0af961caaea5be7856c5"
+        },
+        {
+          "name": "StockTray-win-Portable.zip",
+          "size": 4598377,
+          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.5/StockTray-win-Portable.zip",
+          "digest": "sha256:0a3603823e3e15f7e606b57412af8844594b27f30252c8160198aa3eb0fcdd16"
+        },
+        {
+          "name": "StockTray-win-Setup.exe",
+          "size": 13573215,
+          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.5/StockTray-win-Setup.exe",
+          "digest": "sha256:546e2c8e6e1dbb9a6e2e98df89ab4a7ec8c5bc719bf347520c2ec84d80e4d327"
+        }
+      ]
+    },
+    {
+      "name": "TextEncoding",
+      "description": "Find out what encoding a text file is in, and convert it: UTF-8, UTF-16, Windows-1252 and more. Window and command line, for Windows.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/TextEncoding",
+      "tag": "v1.0.1",
+      "published": "2026-11-30T07:12:49Z",
+      "assets": [
+        {
+          "name": "RELEASES",
+          "size": 81,
+          "url": "https://github.com/kreaton/TextEncoding/releases/download/v1.0.1/RELEASES",
+          "digest": "sha256:1281a356395c86bb50f8ee9b927d843ff8b8656debaae9c0a5938496e17d3997"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 502,
+          "url": "https://github.com/kreaton/TextEncoding/releases/download/v1.0.1/releases.win.json",
+          "digest": "sha256:49696e1a7c9c682abc95d131e4c78114dd1581814654c5d7306a30dbc3c04964"
+        },
+        {
+          "name": "TextEncoding-1.0.1-delta.nupkg",
+          "size": 35877,
+          "url": "https://github.com/kreaton/TextEncoding/releases/download/v1.0.1/TextEncoding-1.0.1-delta.nupkg",
+          "digest": "sha256:36118406ef32338178ad9bc3ee8dd57263683adc1b226a0c7ea7a6b7899c1ba7"
+        },
+        {
+          "name": "TextEncoding-1.0.1-full.nupkg",
+          "size": 3182143,
+          "url": "https://github.com/kreaton/TextEncoding/releases/download/v1.0.1/TextEncoding-1.0.1-full.nupkg",
+          "digest": "sha256:71ceb50193ab166c8a27c490054101fba1a1763cfcc3abdee18dd8b9b2d31f51"
+        },
+        {
+          "name": "TextEncoding-win-Portable.zip",
+          "size": 3162055,
+          "url": "https://github.com/kreaton/TextEncoding/releases/download/v1.0.1/TextEncoding-win-Portable.zip",
+          "digest": "sha256:13ee5112208d4468e6338e504bd092268525cb8f9f755cda8d13d03dc1323b56"
+        },
+        {
+          "name": "TextEncoding-win-Setup.exe",
+          "size": 11635775,
+          "url": "https://github.com/kreaton/TextEncoding/releases/download/v1.0.1/TextEncoding-win-Setup.exe",
+          "digest": "sha256:55580f0843558fa258049091ac10d28102b48bbdfab6f3a93b4311f2040eca2b"
+        }
+      ]
+    },
+    {
+      "name": "WeekNumberTray",
+      "description": "The current ISO week number in the Windows notification area, with a popup calendar. Built with WPF on .NET 10.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/WeekNumberTray",
+      "tag": "v1.0.2",
+      "published": "2026-11-30T07:12:23Z",
+      "assets": [
+        {
+          "name": "RELEASES",
+          "size": 83,
+          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.2/RELEASES",
+          "digest": "sha256:c17c570664d295284a6e1cbb328ec880daf99813eeabc2183bb72c8998802306"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 511,
+          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.2/releases.win.json",
+          "digest": "sha256:79465bbd139cd022c59a945b0c8cefd4473af499d4403dd2612b182a26b28a77"
+        },
+        {
+          "name": "WeekNumberTray-1.0.2-delta.nupkg",
+          "size": 310800,
+          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.2/WeekNumberTray-1.0.2-delta.nupkg",
+          "digest": "sha256:f6cd80081e4a4f24eac80204fa7fa3281bf66efca9c2c7e3b2c217d1db2ef14b"
+        },
+        {
+          "name": "WeekNumberTray-1.0.2-full.nupkg",
+          "size": 3182098,
+          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.2/WeekNumberTray-1.0.2-full.nupkg",
+          "digest": "sha256:d1da4d3e67a6b8d36a6ebbc63c5f243d400d1e18cd0d4ef1f5d9ec6040f637ee"
+        },
+        {
+          "name": "WeekNumberTray-win-Portable.zip",
+          "size": 3155444,
+          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.2/WeekNumberTray-win-Portable.zip",
+          "digest": "sha256:61e99cd05bc8ed401f687714f44b6cf96c465433c358f645397a1d79b8c7fb6b"
+        },
+        {
+          "name": "WeekNumberTray-win-Setup.exe",
+          "size": 11641874,
+          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.2/WeekNumberTray-win-Setup.exe",
+          "digest": "sha256:b70a1f9d85ace244b0319124779824dc76fd3a5be675723ed0180f63f83c874b"
+        }
+      ]
+    },
+    {
+      "name": "ZaptecCharger",
+      "description": "",
+      "language": "C#",
+      "url": "https://github.com/kreaton/ZaptecCharger",
+      "tag": "v1.1.3",
+      "published": "2026-11-30T07:12:48Z",
+      "assets": [
+        {
+          "name": "RELEASES",
+          "size": 82,
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.3/RELEASES",
+          "digest": "sha256:6cd24ba1156539ff425f9d461bb08cb3eb26d08edd41fea6f84156b344e231fe"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 506,
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.3/releases.win.json",
+          "digest": "sha256:81618dbebae82dd99eb36c3d96284bc69cbbbf3639d9e0098e9a2bfd562639e2"
+        },
+        {
+          "name": "ZaptecMonitor-1.1.3-delta.nupkg",
+          "size": 96689,
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.3/ZaptecMonitor-1.1.3-delta.nupkg",
+          "digest": "sha256:d91f3843b36f67a63972c02ed6cab04d4c7970cec89b1621c21aa4495bba9bcf"
+        },
+        {
+          "name": "ZaptecMonitor-1.1.3-full.nupkg",
+          "size": 3531873,
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.3/ZaptecMonitor-1.1.3-full.nupkg",
+          "digest": "sha256:0470d39fa0a39b28c3f639fecda0e4d04ab924d732e365a3e0c914f7ffdc36f3"
+        },
+        {
+          "name": "ZaptecMonitor-win-Portable.zip",
+          "size": 3460248,
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.3/ZaptecMonitor-win-Portable.zip",
+          "digest": "sha256:dc4b5eb3caa0de06a828d2b2ca073d4a1b2d71b7c4625aaccc583fdb9b7ead86"
+        },
+        {
+          "name": "ZaptecMonitor-win-Setup.exe",
+          "size": 12036705,
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.3/ZaptecMonitor-win-Setup.exe",
+          "digest": "sha256:8760a399e9523592bf7945772a62f4ea6cb4eddbd00ce7650b44b1b314a24869"
+        }
+      ]
+    }
+  ]
+}
