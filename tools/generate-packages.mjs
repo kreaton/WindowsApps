@@ -1,4 +1,5 @@
-// Generates packages.json: every public, non-fork, non-archived repo of OWNER that has a latest release.
+// Generates packages.json: every public, non-fork, non-archived repo of OWNER that has a release:
+// its latest stable release, or its newest pre-release when it has no stable one (marked prerelease: true).
 // Runs inside GitHub Actions (built-in GITHUB_TOKEN, Node is preinstalled) – nothing to install anywhere.
 //
 //   OWNER=kreaton OUT=packages.json GITHUB_TOKEN=... node tools/generate-packages.mjs
@@ -37,14 +38,20 @@ export async function generate({ owner, token, outPath, fetchImpl = fetch, log =
   async function worker() {
     while (next < candidates.length) {
       const r = candidates[next++];
-      const rel = await api(`/repos/${owner}/${r.name}/releases/latest`);
-      if (!rel || rel.draft || rel.prerelease || !rel.assets?.length) continue;
+      // The latest stable release; a repo that has only pre-releases (a beta) gets its newest one.
+      let rel = await api(`/repos/${owner}/${r.name}/releases/latest`);
+      if (!rel?.assets?.length) {
+        const recent = await api(`/repos/${owner}/${r.name}/releases?per_page=10`);
+        rel = (recent ?? []).find(x => !x.draft && x.assets?.length) ?? null;
+      }
+      if (!rel || rel.draft || !rel.assets?.length) continue;
       packages.push({
         name: r.name,
         description: r.description ?? '',
         language: r.language ?? '',
         url: r.html_url,
         tag: rel.tag_name,
+        prerelease: !!rel.prerelease,
         published: rel.published_at,
         assets: rel.assets.map(a => ({
           name: a.name, size: a.size, url: a.browser_download_url, digest: a.digest ?? null,
