@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-17T09:02:10.968Z",
+  "generated": "2026-12-17T10:34:57.227Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -141,6 +141,53 @@
           "size": 515,
           "url": "https://github.com/kreaton/CloudFileManage/releases/download/v1.0.1/releases.win.json",
           "digest": "sha256:7ab90b714c231f0d09689c5be3f7049dec3f8e98acd704f48c9404cfd030acc6"
+        }
+      ]
+    },
+    {
+      "name": "CopySyncGUI",
+      "description": "Build, understand, save and run robocopy commands on Windows: every option explained, live command preview, dry run and favorites.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/CopySyncGUI",
+      "tag": "v0.0.2",
+      "prerelease": false,
+      "published": "2026-12-17T10:15:12Z",
+      "assets": [
+        {
+          "name": "CopySyncGUI-0.0.2-delta.nupkg",
+          "size": 19597,
+          "url": "https://github.com/kreaton/CopySyncGUI/releases/download/v0.0.2/CopySyncGUI-0.0.2-delta.nupkg",
+          "digest": "sha256:af5859682cae60598b4f703226ed0723b3fa4ab58a775fd2136e283f4ae8e580"
+        },
+        {
+          "name": "CopySyncGUI-0.0.2-full.nupkg",
+          "size": 3303869,
+          "url": "https://github.com/kreaton/CopySyncGUI/releases/download/v0.0.2/CopySyncGUI-0.0.2-full.nupkg",
+          "digest": "sha256:f8c258cd9cc1504c2e362d388d2fdb6b93f8bd2ed0622acbc69060f058e84179"
+        },
+        {
+          "name": "CopySyncGUI-win-Portable.zip",
+          "size": 3288633,
+          "url": "https://github.com/kreaton/CopySyncGUI/releases/download/v0.0.2/CopySyncGUI-win-Portable.zip",
+          "digest": "sha256:4162c569b380b42df6fcab34a8b400620b983ae76f57c6a0c181e6024dc99efb"
+        },
+        {
+          "name": "CopySyncGUI-win-Setup.exe",
+          "size": 11751869,
+          "url": "https://github.com/kreaton/CopySyncGUI/releases/download/v0.0.2/CopySyncGUI-win-Setup.exe",
+          "digest": "sha256:8ae4aa2416312cf0881c3fef75477c13df78c56dd32890a650d1c61acee89dc9"
+        },
+        {
+          "name": "RELEASES",
+          "size": 80,
+          "url": "https://github.com/kreaton/CopySyncGUI/releases/download/v0.0.2/RELEASES",
+          "digest": "sha256:cff8cd971ec834c925c00357209be3e0bede007c9d98d37d517b56e589250ddf"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 498,
+          "url": "https://github.com/kreaton/CopySyncGUI/releases/download/v0.0.2/releases.win.json",
+          "digest": "sha256:2b485b08c03bf5306d801a546520025ac6a58470e74afd5b85d00a98a83ca38d"
         }
       ]
     },
