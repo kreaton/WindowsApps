@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-17T11:04:15.633Z",
+  "generated": "2026-12-18T06:54:39.712Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -374,6 +374,53 @@
       ]
     },
     {
+      "name": "ImageDescriber",
+      "description": "Describe photos in words with a small AI model that runs locally on your PC (Windows, .NET 10, WPF)",
+      "language": "C#",
+      "url": "https://github.com/kreaton/ImageDescriber",
+      "tag": "v0.0.2",
+      "prerelease": false,
+      "published": "2026-12-18T06:50:57Z",
+      "assets": [
+        {
+          "name": "ImageDescriber-0.0.2-delta.nupkg",
+          "size": 75011,
+          "url": "https://github.com/kreaton/ImageDescriber/releases/download/v0.0.2/ImageDescriber-0.0.2-delta.nupkg",
+          "digest": "sha256:0abbde70d9fdc9b742e59e064749b279e214bc2b0c5a2dc18181b50698e2641c"
+        },
+        {
+          "name": "ImageDescriber-0.0.2-full.nupkg",
+          "size": 42578168,
+          "url": "https://github.com/kreaton/ImageDescriber/releases/download/v0.0.2/ImageDescriber-0.0.2-full.nupkg",
+          "digest": "sha256:f40c2166c2cfc79169c92fb52659d0712b1df7d02f028573cdff28e142500694"
+        },
+        {
+          "name": "ImageDescriber-win-Portable.zip",
+          "size": 42537827,
+          "url": "https://github.com/kreaton/ImageDescriber/releases/download/v0.0.2/ImageDescriber-win-Portable.zip",
+          "digest": "sha256:a4635950b708dc1e53a9f3d36054f4334bd6cbc6e08b8f25526f4dbde7a7e99e"
+        },
+        {
+          "name": "ImageDescriber-win-Setup.exe",
+          "size": 51050744,
+          "url": "https://github.com/kreaton/ImageDescriber/releases/download/v0.0.2/ImageDescriber-win-Setup.exe",
+          "digest": "sha256:1458a5d08064799f106b6e44c5d988046674fa28323b56b7bcec86229566de98"
+        },
+        {
+          "name": "RELEASES",
+          "size": 84,
+          "url": "https://github.com/kreaton/ImageDescriber/releases/download/v0.0.2/RELEASES",
+          "digest": "sha256:bcaa122067e614624cb021937e3e7d2fb11481c1b36479cd661da56f4f3ed497"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 511,
+          "url": "https://github.com/kreaton/ImageDescriber/releases/download/v0.0.2/releases.win.json",
+          "digest": "sha256:74823bdae3f7bc3687954abfae1b48ded018351ac57595e10c661c2e294938ff"
+        }
+      ]
+    },
+    {
       "name": "ImageLightBox",
       "description": "Clean up a pile of photos fast: page through thumbnails of a whole folder tree, and delete, move or copy with one key. For Windows.",
       "language": "C#",
@@ -472,45 +519,45 @@
       "description": "A two-panel file manager for Windows continuing the Norton Commander tradition. WPF with modern .NET",
       "language": "C#",
       "url": "https://github.com/kreaton/KreatonCommander",
-      "tag": "v0.0.49-beta",
+      "tag": "v0.0.50-beta",
       "prerelease": true,
-      "published": "2026-12-16T16:00:48Z",
+      "published": "2026-12-18T05:21:10Z",
       "assets": [
         {
-          "name": "KreatonCommander-0.0.49-beta-delta.nupkg",
-          "size": 109029,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.49-beta/KreatonCommander-0.0.49-beta-delta.nupkg",
-          "digest": "sha256:50511e1bbd84b66362c2c83db9713cef08d6802227d415ae13747594b992a5ae"
+          "name": "KreatonCommander-0.0.50-beta-delta.nupkg",
+          "size": 91869,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.50-beta/KreatonCommander-0.0.50-beta-delta.nupkg",
+          "digest": "sha256:f3289faab3dcf1a8d4e8b68d526c666841caebe76af8700c26cfb6d7ad990b71"
         },
         {
-          "name": "KreatonCommander-0.0.49-beta-full.nupkg",
-          "size": 4107369,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.49-beta/KreatonCommander-0.0.49-beta-full.nupkg",
-          "digest": "sha256:ababccdd1e49f97313d3cc62261511467293de10fcdd1099a17aed15f9dd8498"
+          "name": "KreatonCommander-0.0.50-beta-full.nupkg",
+          "size": 4108292,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.50-beta/KreatonCommander-0.0.50-beta-full.nupkg",
+          "digest": "sha256:65c4e407559cca16821759fae8d83a42bea3c9dfdac0a926b8df71e2adf8c9cb"
         },
         {
           "name": "KreatonCommander-win-Portable.zip",
-          "size": 4089877,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.49-beta/KreatonCommander-win-Portable.zip",
-          "digest": "sha256:cd3acc6c5fd659d350458ca6a6b32906916e0081443b1a073aea670076b10bd4"
+          "size": 4090800,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.50-beta/KreatonCommander-win-Portable.zip",
+          "digest": "sha256:25ca4b9f889945cd9defac54313bd7439119016f8f6084321a9590036fe8a996"
         },
         {
           "name": "KreatonCommander-win-Setup.exe",
-          "size": 12557929,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.49-beta/KreatonCommander-win-Setup.exe",
-          "digest": "sha256:01d0ee92186b4652a600b21f16afb8422748bb23392504843fad2ee934a23907"
+          "size": 12558852,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.50-beta/KreatonCommander-win-Setup.exe",
+          "digest": "sha256:1de6cdec4a56b85754f3086ecb209f8e514de2c7c8743e1169a0e16e4c284b7a"
         },
         {
           "name": "RELEASES",
           "size": 91,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.49-beta/RELEASES",
-          "digest": "sha256:9fe05866a34ed8346d16c183063eede46d35bc01a837dee46587573efaf8f49b"
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.50-beta/RELEASES",
+          "digest": "sha256:7c693e41aa24fab0fbdf5fbea5263cb6fde3ba31c3a41175d6647c6c8dfd4510"
         },
         {
           "name": "releases.win.json",
-          "size": 543,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.49-beta/releases.win.json",
-          "digest": "sha256:8b4ea016b80ed372b1542baae10fe45cd37f8585fb800fcab89b11347635aa02"
+          "size": 542,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.50-beta/releases.win.json",
+          "digest": "sha256:af9fe880329469a43ede955d2eb6cdf81ff0b258cb47221d14ee47695a9a94d4"
         }
       ]
     },
