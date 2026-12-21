@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-21T14:28:17.147Z",
+  "generated": "2026-12-21T14:43:30.721Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -323,6 +323,47 @@
           "size": 526,
           "url": "https://github.com/kreaton/GitHubReleaseStats/releases/download/v1.0.4/releases.win.json",
           "digest": "sha256:98342083f4d0501347a1c4f3a75f56e58fc73b6195e3680baac222532c1b78d7"
+        }
+      ]
+    },
+    {
+      "name": "IconForge",
+      "description": "Turns one PNG into a full icon set for Windows and the web: multi-size app.ico, favicons, Apple and Android icons and a web manifest, with live previews.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/IconForge",
+      "tag": "v1.0.0",
+      "prerelease": false,
+      "published": "2026-12-21T14:42:36Z",
+      "assets": [
+        {
+          "name": "IconForge-1.0.0-full.nupkg",
+          "size": 3442226,
+          "url": "https://github.com/kreaton/IconForge/releases/download/v1.0.0/IconForge-1.0.0-full.nupkg",
+          "digest": "sha256:881c4fe2d03129687cc6f601c347fa18caa487c2db9c1c32832a9abd89ee4782"
+        },
+        {
+          "name": "IconForge-win-Portable.zip",
+          "size": 3383570,
+          "url": "https://github.com/kreaton/IconForge/releases/download/v1.0.0/IconForge-win-Portable.zip",
+          "digest": "sha256:7d1a097a88827de88ae66544e9e96765150947c24570c2dae44485b1bcc3fa67"
+        },
+        {
+          "name": "IconForge-win-Setup.exe",
+          "size": 11933234,
+          "url": "https://github.com/kreaton/IconForge/releases/download/v1.0.0/IconForge-win-Setup.exe",
+          "digest": "sha256:6f9aa325149e762210b5f5df525c45543702ce4b1b8ac6b7b378a7bae1f0106f"
+        },
+        {
+          "name": "RELEASES",
+          "size": 78,
+          "url": "https://github.com/kreaton/IconForge/releases/download/v1.0.0/RELEASES",
+          "digest": "sha256:2a0d54561a1a87d2790fba4754e2923960120f6081263aa4ecfcd00760032ffd"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 251,
+          "url": "https://github.com/kreaton/IconForge/releases/download/v1.0.0/releases.win.json",
+          "digest": "sha256:04f9c7310e3a56d0bb069859509fae3525c0025920629381739553c1e8c9aeb3"
         }
       ]
     },
@@ -1065,39 +1106,45 @@
       "description": "A vector editor for logos and icons, for Windows: shapes, text, emoji and pen paths, saved as SVG and exported as PNG, .ico or a set of app-icon sizes.",
       "language": "C#",
       "url": "https://github.com/kreaton/Vectorite",
-      "tag": "v1.0.0",
+      "tag": "v1.0.1",
       "prerelease": false,
-      "published": "2026-12-21T14:27:15Z",
+      "published": "2026-12-21T14:38:42Z",
       "assets": [
         {
           "name": "RELEASES",
           "size": 79,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.0/RELEASES",
-          "digest": "sha256:e8073e031a818c812907e9d4832d57d2f474ea0be212968b4cad412f42b39c35"
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.1/RELEASES",
+          "digest": "sha256:97dd62e3f906fb355d105b2812a424c06b2576a15b8f128c53962260eec95671"
         },
         {
           "name": "releases.win.json",
-          "size": 252,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.0/releases.win.json",
-          "digest": "sha256:66256537c14629bd5306938afb9fbae69b76b6563d8f6635fcf10f4421f12821"
+          "size": 491,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.1/releases.win.json",
+          "digest": "sha256:fe2d60ea9b7138dbf6d35277d8b38b77e14c8272ddb315f18bacae995a16a77e"
         },
         {
-          "name": "Vectorite-1.0.0-full.nupkg",
-          "size": 12058053,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.0/Vectorite-1.0.0-full.nupkg",
-          "digest": "sha256:bcd3eb8222081d545e544fbcebcb4c082c207c13182d6397e7fa55ec49c88d15"
+          "name": "Vectorite-1.0.1-delta.nupkg",
+          "size": 34830,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.1/Vectorite-1.0.1-delta.nupkg",
+          "digest": "sha256:14655e09870b7348c173427f5ac75444b4015bc5e744c7de6d91a5f1779fb3ff"
+        },
+        {
+          "name": "Vectorite-1.0.1-full.nupkg",
+          "size": 12058090,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.1/Vectorite-1.0.1-full.nupkg",
+          "digest": "sha256:fc60259c4d63c5e6b89d7a42b02c7c486b90b8f384db4aaee8c89dcc036b1f8c"
         },
         {
           "name": "Vectorite-win-Portable.zip",
-          "size": 12030984,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.0/Vectorite-win-Portable.zip",
-          "digest": "sha256:6b239ffd2c054c28b1b4f708f709cb2f60652cc024c2711051702e953cf82cda"
+          "size": 12031021,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.1/Vectorite-win-Portable.zip",
+          "digest": "sha256:692d1fa18f18766703df1de1ec7f260a8c7afbf560ecfacf2bf5dd1ee213b216"
         },
         {
           "name": "Vectorite-win-Setup.exe",
-          "size": 20517829,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.0/Vectorite-win-Setup.exe",
-          "digest": "sha256:14b8ed4635e1afaaf39d838b92240fb03d22f65a5fe0b5ce9726a1860f72ac63"
+          "size": 20517866,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.1/Vectorite-win-Setup.exe",
+          "digest": "sha256:19b694c25fcc90c3763b8f002edfa1fecdac903a01734a0b4231dc8a32e4284c"
         }
       ]
     },
