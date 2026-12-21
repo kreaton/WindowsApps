@@ -136,7 +136,6 @@
     }
     .extra:hover, .extra:focus-visible { text-decoration: underline; }
     .extra svg { width: 20px; height: 20px; flex: none; }
-    .extra .yt { width: 22px; height: 22px; color: #e03131; }
 
     .c1 { --accent: #e03131; } .c2 { --accent: #1c7ed6; } .c3 { --accent: #2f9e44; }
     .c4 { --accent: #e67700; } .c5 { --accent: #7950f2; } .c6 { --accent: #e8590c; }
@@ -167,20 +166,6 @@
     }
     .warn svg { width: 22px; height: 22px; flex: none; color: var(--gold); margin-top: 2px; }
     .warn p { margin: 0; }
-    .video-card {
-      display: flex; flex-wrap: wrap; align-items: center; gap: 18px; padding: 16px; margin: 0 0 30px; max-width: 48rem;
-      border: 1px solid var(--line); border-radius: 18px; text-decoration: none; color: inherit; background: var(--bg);
-      transition: border-color .15s ease, transform .15s ease;
-    }
-    .video-card:hover, .video-card:focus-visible { border-color: #e03131; transform: translateY(-2px); }
-    .video-card .thumb {
-      width: 168px; aspect-ratio: 16 / 9; border-radius: 12px; flex: none; display: grid; place-items: center;
-      background: linear-gradient(160deg, #1d3050, #10192b);
-    }
-    .video-card .thumb svg { width: 54px; height: 54px; }
-    .video-card strong { display: block; font-size: 1.1rem; }
-    .video-card span { color: var(--ink-soft); }
-    .video-card div { flex: 1; min-width: 14rem; }
 
     .steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 18px; counter-reset: step;
       grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
@@ -204,8 +189,8 @@
     footer a { color: inherit; font-weight: 700; }
 
     @media (prefers-reduced-motion: reduce) {
-      .card, .icon, .play span, .video-card { transition: none; }
-      .card:hover, .card:hover .icon, .video-card:hover { transform: none; }
+      .card, .icon, .play span { transition: none; }
+      .card:hover, .card:hover .icon { transform: none; }
     }
   </style>
 </head>
@@ -225,10 +210,6 @@
         <a class="guide-link" href="#install">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
           How to install – and get past the warnings
-        </a>
-        <a class="guide-link" href="https://youtu.be/wcp-zVX89v4" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#e03131"/><path d="M10 8.5v7l6-3.5z" fill="#fff"/></svg>
-          Watch the install video
         </a>
         <a class="guide-link" href="https://kreaton.github.io/WebApplications/">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
@@ -252,10 +233,6 @@
         <ul class="tags"><li>Music</li><li>Folders</li><li>Clean up as you listen</li></ul>
         <div class="actions">
           <span class="play" aria-hidden="true">Install <span>➜</span></span>
-          <a class="extra" href="https://youtu.be/4q4kQakzi_c" target="_blank" rel="noopener">
-            <svg class="yt" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M10 8.5v7l6-3.5z" fill="#fff"/></svg>
-            Watch the video
-          </a>
           <a class="extra" href="https://github.com/kreaton/AudiofilePlayer">Read more</a>
         </div>
       </article>
@@ -347,10 +324,6 @@
         <ul class="tags"><li>Photos</li><li>Clean-up</li><li>Duplicates</li></ul>
         <div class="actions">
           <span class="play" aria-hidden="true">Install <span>➜</span></span>
-          <a class="extra" href="https://youtu.be/5C_7f7iljIc" target="_blank" rel="noopener">
-            <svg class="yt" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M10 8.5v7l6-3.5z" fill="#fff"/></svg>
-            Watch the video
-          </a>
           <a class="extra" href="https://github.com/kreaton/ImageLightBox">Read more</a>
         </div>
       </article>
@@ -378,10 +351,6 @@
         <ul class="tags"><li>Files</li><li>Two panels</li><li>Beta</li></ul>
         <div class="actions">
           <span class="play" aria-hidden="true">Install <span>➜</span></span>
-          <a class="extra" href="https://youtu.be/Ujs6VGYjmXE" target="_blank" rel="noopener">
-            <svg class="yt" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M10 8.5v7l6-3.5z" fill="#fff"/></svg>
-            Watch the video
-          </a>
           <a class="extra" href="https://github.com/kreaton/KreatonCommander/blob/main/booklet/Guide%20to%20Kreaton%20Commander.pdf" target="_blank" rel="noopener">User guide (PDF)</a>
           <a class="extra" href="https://github.com/kreaton/KreatonCommander">Read more</a>
         </div>
@@ -474,10 +443,6 @@
         <ul class="tags"><li>Desktop</li><li>Shortcuts</li><li>Privacy</li></ul>
         <div class="actions">
           <span class="play" aria-hidden="true">Install <span>➜</span></span>
-          <a class="extra" href="https://youtu.be/bnFzlCXYfUo" target="_blank" rel="noopener">
-            <svg class="yt" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M10 8.5v7l6-3.5z" fill="#fff"/></svg>
-            Watch the video
-          </a>
           <a class="extra" href="https://github.com/kreaton/SaveLink">Read more</a>
         </div>
       </article>
@@ -544,14 +509,6 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17h.01"/></svg>
         <p><strong>Only bypass the warnings for programs you trust.</strong> Check that you came from this page or the project's own GitHub page, that the file is the project's <em>-win-Setup.exe</em>, and that the name in each warning matches the file you downloaded.</p>
       </div>
-
-      <a class="video-card" href="https://youtu.be/wcp-zVX89v4" target="_blank" rel="noopener">
-        <span class="thumb"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#e03131"/><path d="M9.8 7.8v8.4l7-4.2z" fill="#fff"/></svg></span>
-        <div>
-          <strong>Watch it done in under a minute</strong>
-          <span>The video shows every warning and what to click, using Pomodoro Tray as the example. It works the same for every program here.</span>
-        </div>
-      </a>
 
       <ol class="steps">
         <li>
