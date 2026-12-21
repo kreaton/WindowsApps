@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-18T06:54:39.712Z",
+  "generated": "2026-12-21T14:28:17.147Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -519,45 +519,45 @@
       "description": "A two-panel file manager for Windows continuing the Norton Commander tradition. WPF with modern .NET",
       "language": "C#",
       "url": "https://github.com/kreaton/KreatonCommander",
-      "tag": "v0.0.50-beta",
+      "tag": "v0.0.51-beta",
       "prerelease": true,
-      "published": "2026-12-18T05:21:10Z",
+      "published": "2026-12-21T06:28:39Z",
       "assets": [
         {
-          "name": "KreatonCommander-0.0.50-beta-delta.nupkg",
-          "size": 91869,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.50-beta/KreatonCommander-0.0.50-beta-delta.nupkg",
-          "digest": "sha256:f3289faab3dcf1a8d4e8b68d526c666841caebe76af8700c26cfb6d7ad990b71"
+          "name": "KreatonCommander-0.0.51-beta-delta.nupkg",
+          "size": 23993,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.51-beta/KreatonCommander-0.0.51-beta-delta.nupkg",
+          "digest": "sha256:4dbe597ff902814d12bfeb968e63fd4e97393beb11aee6afac8095e048d6c8ae"
         },
         {
-          "name": "KreatonCommander-0.0.50-beta-full.nupkg",
-          "size": 4108292,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.50-beta/KreatonCommander-0.0.50-beta-full.nupkg",
-          "digest": "sha256:65c4e407559cca16821759fae8d83a42bea3c9dfdac0a926b8df71e2adf8c9cb"
+          "name": "KreatonCommander-0.0.51-beta-full.nupkg",
+          "size": 4108304,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.51-beta/KreatonCommander-0.0.51-beta-full.nupkg",
+          "digest": "sha256:35efe4a73c57928cba5879c1fec29222fc81bccc3ea42c8ac1d38f9a849274e1"
         },
         {
           "name": "KreatonCommander-win-Portable.zip",
-          "size": 4090800,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.50-beta/KreatonCommander-win-Portable.zip",
-          "digest": "sha256:25ca4b9f889945cd9defac54313bd7439119016f8f6084321a9590036fe8a996"
+          "size": 4090812,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.51-beta/KreatonCommander-win-Portable.zip",
+          "digest": "sha256:de5f32a6161c040e601ca95cfc1919431aa21f048044867865af47c34afc63cd"
         },
         {
           "name": "KreatonCommander-win-Setup.exe",
-          "size": 12558852,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.50-beta/KreatonCommander-win-Setup.exe",
-          "digest": "sha256:1de6cdec4a56b85754f3086ecb209f8e514de2c7c8743e1169a0e16e4c284b7a"
+          "size": 12558864,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.51-beta/KreatonCommander-win-Setup.exe",
+          "digest": "sha256:1edf1dd0214b00f3b008d0bff89e8c9f5ae64079130844210b3dbe8d778beee2"
         },
         {
           "name": "RELEASES",
           "size": 91,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.50-beta/RELEASES",
-          "digest": "sha256:7c693e41aa24fab0fbdf5fbea5263cb6fde3ba31c3a41175d6647c6c8dfd4510"
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.51-beta/RELEASES",
+          "digest": "sha256:6a17651e37a3bfab195e6eaa777bafcdd7fca66ef1f60fe85f733bbb576f080a"
         },
         {
           "name": "releases.win.json",
           "size": 542,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.50-beta/releases.win.json",
-          "digest": "sha256:af9fe880329469a43ede955d2eb6cdf81ff0b258cb47221d14ee47695a9a94d4"
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.51-beta/releases.win.json",
+          "digest": "sha256:f27df86bb5b70afe44614276a76513089752fc36bbf5489b24ef866c228d03da"
         }
       ]
     },
@@ -1057,6 +1057,47 @@
           "size": 11635775,
           "url": "https://github.com/kreaton/TextEncoding/releases/download/v1.0.1/TextEncoding-win-Setup.exe",
           "digest": "sha256:55580f0843558fa258049091ac10d28102b48bbdfab6f3a93b4311f2040eca2b"
+        }
+      ]
+    },
+    {
+      "name": "Vectorite",
+      "description": "A vector editor for logos and icons, for Windows: shapes, text, emoji and pen paths, saved as SVG and exported as PNG, .ico or a set of app-icon sizes.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/Vectorite",
+      "tag": "v1.0.0",
+      "prerelease": false,
+      "published": "2026-12-21T14:27:15Z",
+      "assets": [
+        {
+          "name": "RELEASES",
+          "size": 79,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.0/RELEASES",
+          "digest": "sha256:e8073e031a818c812907e9d4832d57d2f474ea0be212968b4cad412f42b39c35"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 252,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.0/releases.win.json",
+          "digest": "sha256:66256537c14629bd5306938afb9fbae69b76b6563d8f6635fcf10f4421f12821"
+        },
+        {
+          "name": "Vectorite-1.0.0-full.nupkg",
+          "size": 12058053,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.0/Vectorite-1.0.0-full.nupkg",
+          "digest": "sha256:bcd3eb8222081d545e544fbcebcb4c082c207c13182d6397e7fa55ec49c88d15"
+        },
+        {
+          "name": "Vectorite-win-Portable.zip",
+          "size": 12030984,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.0/Vectorite-win-Portable.zip",
+          "digest": "sha256:6b239ffd2c054c28b1b4f708f709cb2f60652cc024c2711051702e953cf82cda"
+        },
+        {
+          "name": "Vectorite-win-Setup.exe",
+          "size": 20517829,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.0/Vectorite-win-Setup.exe",
+          "digest": "sha256:14b8ed4635e1afaaf39d838b92240fb03d22f65a5fe0b5ce9726a1860f72ac63"
         }
       ]
     },
