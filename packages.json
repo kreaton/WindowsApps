@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-22T04:22:49.774Z",
+  "generated": "2026-12-22T05:31:43.224Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -509,6 +509,53 @@
       ]
     },
     {
+      "name": "ImageManager",
+      "description": "Index a folder tree into a SQLite database of files, metadata and GeoNames places, then find duplicates, fix dates and extensions, and filter, copy, move and rename files from it. For Windows.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/ImageManager",
+      "tag": "v2.0.0",
+      "prerelease": false,
+      "published": "2026-12-22T05:31:15Z",
+      "assets": [
+        {
+          "name": "ImageManager-2.0.0-delta.nupkg",
+          "size": 991922,
+          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.0/ImageManager-2.0.0-delta.nupkg",
+          "digest": "sha256:5f0519d332de7f30d703b102247ec79e8ed0a9c6aa228092b3112ee8e48dc4c8"
+        },
+        {
+          "name": "ImageManager-2.0.0-full.nupkg",
+          "size": 20553397,
+          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.0/ImageManager-2.0.0-full.nupkg",
+          "digest": "sha256:b59ac2561d4b9716d1cc68448a0e65898a865a12bc04e996f03d7ef6f0db1435"
+        },
+        {
+          "name": "ImageManager-win-Portable.zip",
+          "size": 20472659,
+          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.0/ImageManager-win-Portable.zip",
+          "digest": "sha256:9e153494e7a165fab621f983c9b59175475c57516a92c8ba4b2368d3a9498d0d"
+        },
+        {
+          "name": "ImageManager-win-Setup.exe",
+          "size": 29066933,
+          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.0/ImageManager-win-Setup.exe",
+          "digest": "sha256:58cb67df582e33d14f5a915aae1f6a175c542eac2f218cb9e1ca93a44753b878"
+        },
+        {
+          "name": "RELEASES",
+          "size": 82,
+          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.0/RELEASES",
+          "digest": "sha256:e2d9a2603569f558a1dd8bdeb49cebdac31a1c8c8050952d445097ef75278a13"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 504,
+          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.0/releases.win.json",
+          "digest": "sha256:feb5479c46e2538f04ff399a3f927329f9b71c92c54dfd2d12b922367fa1bca2"
+        }
+      ]
+    },
+    {
       "name": "ImageProjector",
       "description": "A slide show the old-fashioned way: fill a slide tray with photos and project them full screen, with slide-changer transitions, projector sound, notes and maps. For Windows.",
       "language": "C#",
@@ -687,53 +734,6 @@
           "size": 498,
           "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.4/releases.win.json",
           "digest": "sha256:2c091edef75e077f41474c850ada1171a0108e19775ea7eb9110630c8e19dba9"
-        }
-      ]
-    },
-    {
-      "name": "MetaFileIndexer",
-      "description": "Index a folder tree into a SQLite database of files, metadata and GeoNames places, then find duplicates, fix dates and extensions, and filter, copy, move and rename files from it. For Windows.",
-      "language": "C#",
-      "url": "https://github.com/kreaton/MetaFileIndexer",
-      "tag": "v1.0.1",
-      "prerelease": false,
-      "published": "2026-12-21T17:59:43Z",
-      "assets": [
-        {
-          "name": "MetaFileIndexer-1.0.1-delta.nupkg",
-          "size": 12678652,
-          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v1.0.1/MetaFileIndexer-1.0.1-delta.nupkg",
-          "digest": "sha256:60c8f8b0880a5db1cdbcad3f625afb80e46dcac34fe9834fa792e6ba98c3076c"
-        },
-        {
-          "name": "MetaFileIndexer-1.0.1-full.nupkg",
-          "size": 20553311,
-          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v1.0.1/MetaFileIndexer-1.0.1-full.nupkg",
-          "digest": "sha256:afc313d3b81e74f0b267a78dcea34718e6e8517f00001035574b121a4a361c85"
-        },
-        {
-          "name": "MetaFileIndexer-win-Portable.zip",
-          "size": 20472559,
-          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v1.0.1/MetaFileIndexer-win-Portable.zip",
-          "digest": "sha256:95da470139aec23ab197af92cca8ecee46bcdb5330fe950e93623f7c4178cc71"
-        },
-        {
-          "name": "MetaFileIndexer-win-Setup.exe",
-          "size": 29066847,
-          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v1.0.1/MetaFileIndexer-win-Setup.exe",
-          "digest": "sha256:2d42a988e6eb0ef61cf1c8ee32def73e34a18a4d2199508570fec5e94976d08a"
-        },
-        {
-          "name": "RELEASES",
-          "size": 85,
-          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v1.0.1/RELEASES",
-          "digest": "sha256:a2c03825d8cafd799914c8c4183e251cdf67314263021e2d58fd73fafae65f66"
-        },
-        {
-          "name": "releases.win.json",
-          "size": 518,
-          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v1.0.1/releases.win.json",
-          "digest": "sha256:720998a59d7b6fd1e790722015a71b0e753155381674c8fde783634ddf04fa76"
         }
       ]
     },
