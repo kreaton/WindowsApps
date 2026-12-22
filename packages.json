@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-22T08:11:17.535Z",
+  "generated": "2026-12-22T11:29:36.182Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -55,45 +55,45 @@
       "description": "Gather everything you copy into one document, then edit it and save as Markdown or PDF. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/ClipboardCollector",
-      "tag": "v1.0.3",
+      "tag": "v1.0.4",
       "prerelease": false,
-      "published": "2026-11-30T07:11:42Z",
+      "published": "2026-12-22T08:13:11Z",
       "assets": [
         {
-          "name": "ClipboardCollector-1.0.3-delta.nupkg",
-          "size": 293162,
-          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.3/ClipboardCollector-1.0.3-delta.nupkg",
-          "digest": "sha256:fa2e3b19ff8d6488da26e2280596c515bd99dc67ecd081200534ba8265b4492a"
+          "name": "ClipboardCollector-1.0.4-delta.nupkg",
+          "size": 34512,
+          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.4/ClipboardCollector-1.0.4-delta.nupkg",
+          "digest": "sha256:4aab8c459ac3e41f030da6c9089060a3734736d325fb4c2f43b869160fc812ff"
         },
         {
-          "name": "ClipboardCollector-1.0.3-full.nupkg",
-          "size": 3875363,
-          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.3/ClipboardCollector-1.0.3-full.nupkg",
-          "digest": "sha256:e5e0109c34d2bfa468d9b47afb24c3ba34d237a2f3bedaa3709cb4625e985710"
+          "name": "ClipboardCollector-1.0.4-full.nupkg",
+          "size": 3901993,
+          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.4/ClipboardCollector-1.0.4-full.nupkg",
+          "digest": "sha256:601e4f05937f2e0df328a51b79e515444a893de23571ede8d9491ee18163ca45"
         },
         {
           "name": "ClipboardCollector-win-Portable.zip",
-          "size": 3860355,
-          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.3/ClipboardCollector-win-Portable.zip",
-          "digest": "sha256:796c01df061267b7b6c9057f6b0f6c99d2e7c32a0bd597979358e4ce0dbb99d8"
+          "size": 3886985,
+          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.4/ClipboardCollector-win-Portable.zip",
+          "digest": "sha256:16f795eb7d17a78f219c6567e0695b77b72f540af7c12fc117535997eb5cc940"
         },
         {
           "name": "ClipboardCollector-win-Setup.exe",
-          "size": 12322851,
-          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.3/ClipboardCollector-win-Setup.exe",
-          "digest": "sha256:7867eaddb2ad5a173c4f215ebf8a3fcf4fd24f1a53330f009f56852167055ece"
+          "size": 12349481,
+          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.4/ClipboardCollector-win-Setup.exe",
+          "digest": "sha256:a1aa38f406b58fde5ae14f0834df8d1abff69d14bd651569cd5d686496693d67"
         },
         {
           "name": "RELEASES",
           "size": 87,
-          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.3/RELEASES",
-          "digest": "sha256:8cbc45199f4b885f43c1f5fd170597b1b615a61c0d2dc3ea7184463c94f443e0"
+          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.4/RELEASES",
+          "digest": "sha256:48af167f701b60ede44aa28497dc2a4e1c10a79d0579b345e56ff0f96e88f92c"
         },
         {
           "name": "releases.win.json",
-          "size": 527,
-          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.3/releases.win.json",
-          "digest": "sha256:0cb6a6a5a340a5de99078dc6b03c26ce6124f06e2870489ff0890d94ae9985d7"
+          "size": 526,
+          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.4/releases.win.json",
+          "digest": "sha256:8e39803ebd0db07973f3653a5e901aa9ec6c00a294ca70a79e7cb8eb7c6505e3"
         }
       ]
     },
@@ -331,45 +331,45 @@
       "description": "Save clipboard images as you go",
       "language": "C#",
       "url": "https://github.com/kreaton/ImageClipSaver",
-      "tag": "v1.0.3",
+      "tag": "v1.0.4",
       "prerelease": false,
-      "published": "2026-11-30T07:11:45Z",
+      "published": "2026-12-22T08:13:08Z",
       "assets": [
         {
-          "name": "ImageClipSaver-1.0.3-delta.nupkg",
-          "size": 323519,
-          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.3/ImageClipSaver-1.0.3-delta.nupkg",
-          "digest": "sha256:40cabbe673f266724fb16d25e87c761ae834348245c367ac65353da0a23b08ad"
+          "name": "ImageClipSaver-1.0.4-delta.nupkg",
+          "size": 49780,
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.4/ImageClipSaver-1.0.4-delta.nupkg",
+          "digest": "sha256:0c6b5fd1f6e69882edaafa67204eb98c133a486dacecd9cdbdd74222843d90e0"
         },
         {
-          "name": "ImageClipSaver-1.0.3-full.nupkg",
-          "size": 3250717,
-          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.3/ImageClipSaver-1.0.3-full.nupkg",
-          "digest": "sha256:51d52d8f5112d57c03cee4d393ecdc99d4edc10e4c8e209e3d339d44fb2fb740"
+          "name": "ImageClipSaver-1.0.4-full.nupkg",
+          "size": 3263092,
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.4/ImageClipSaver-1.0.4-full.nupkg",
+          "digest": "sha256:c412af26140963f380e5a1440f33597b0de5aedae3cdd645d63ad8074e42fcd7"
         },
         {
           "name": "ImageClipSaver-win-Portable.zip",
-          "size": 3217338,
-          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.3/ImageClipSaver-win-Portable.zip",
-          "digest": "sha256:58ba71fcf4a8ed74492d5aa9f51aa4e51e26616f68ae1f3c1f71017b47f1d9f5"
+          "size": 3229714,
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.4/ImageClipSaver-win-Portable.zip",
+          "digest": "sha256:9a9cacd4f20151174f5d78759cd62e84fc0bb3597ea6ee5570d3e1e2a196bea6"
         },
         {
           "name": "ImageClipSaver-win-Setup.exe",
-          "size": 11716637,
-          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.3/ImageClipSaver-win-Setup.exe",
-          "digest": "sha256:3b3bc557e34b606a79c4c236bf77c0c5e4e02483901b7cddb0a70b55fa3d6039"
+          "size": 11729012,
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.4/ImageClipSaver-win-Setup.exe",
+          "digest": "sha256:4d08abf406de8519df04253fb66091829696c5b97dd3b8cd4298b20132666f29"
         },
         {
           "name": "RELEASES",
           "size": 83,
-          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.3/RELEASES",
-          "digest": "sha256:aa78011102a9fe63c7a3641a981b65d76809be59ad1ed0a4d2dff0f75d5a185a"
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.4/RELEASES",
+          "digest": "sha256:da67dd371ccfcbf417ad37281f7f82237b3f09d5122a794b035f3c4419759fca"
         },
         {
           "name": "releases.win.json",
-          "size": 511,
-          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.3/releases.win.json",
-          "digest": "sha256:dc54deff8468ae92ede3045339d76bd56944e9f15c73b7ddaf600a36c0a0e6ff"
+          "size": 510,
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.4/releases.win.json",
+          "digest": "sha256:e9051d74557d3f054e8399e282c07f60f189164eadcf6a266f0dfd717abd325b"
         }
       ]
     },
@@ -836,45 +836,45 @@
       "description": "WPF app: household electricity use, cost, EV charging and weather from a local electricity_db",
       "language": "C#",
       "url": "https://github.com/kreaton/PowerConsumption",
-      "tag": "v1.0.3",
+      "tag": "v1.0.4",
       "prerelease": false,
-      "published": "2026-11-30T07:13:18Z",
+      "published": "2026-12-22T08:13:16Z",
       "assets": [
         {
-          "name": "PowerConsumption-1.0.3-delta.nupkg",
-          "size": 51147,
-          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.3/PowerConsumption-1.0.3-delta.nupkg",
-          "digest": "sha256:8a2de50a1bf8e8d78a15742ae2fade83dc9066cf634ee8fcf41441ee80020165"
+          "name": "PowerConsumption-1.0.4-delta.nupkg",
+          "size": 41431,
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.4/PowerConsumption-1.0.4-delta.nupkg",
+          "digest": "sha256:02dc229f6dc0863247965b56eb2ab1588cdc3b7161d1642b7bee5d8f4ecc57bb"
         },
         {
-          "name": "PowerConsumption-1.0.3-full.nupkg",
-          "size": 3828330,
-          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.3/PowerConsumption-1.0.3-full.nupkg",
-          "digest": "sha256:103a01786004f7de7684e76e11bed787d1267f8712d6d83bf4e8afb79053f51b"
+          "name": "PowerConsumption-1.0.4-full.nupkg",
+          "size": 3841507,
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.4/PowerConsumption-1.0.4-full.nupkg",
+          "digest": "sha256:6fea7a869bdab3269044fd1d69da16a711968494d841cbaec8c829b0c5375be1"
         },
         {
           "name": "PowerConsumption-win-Portable.zip",
-          "size": 3805951,
-          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.3/PowerConsumption-win-Portable.zip",
-          "digest": "sha256:2f4a6aa5f68737d0b38efd9b8eca96f35f9f26f4ed84433c51b8b1ff54219498"
+          "size": 3819129,
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.4/PowerConsumption-win-Portable.zip",
+          "digest": "sha256:50f5876b18a659b16b0d1b5ceb39ac8782b94d1505b1d629e923fd888d030059"
         },
         {
           "name": "PowerConsumption-win-Setup.exe",
-          "size": 12284010,
-          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.3/PowerConsumption-win-Setup.exe",
-          "digest": "sha256:a2d90aa1c4b3acf807054da40cf67b26ae3a2ed7e42fc3d2efbd292c72007f3b"
+          "size": 12297187,
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.4/PowerConsumption-win-Setup.exe",
+          "digest": "sha256:7953b3b0e56b4656e649c25e004db79a4b605b6a1540dab159ad00aba7244931"
         },
         {
           "name": "RELEASES",
           "size": 85,
-          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.3/RELEASES",
-          "digest": "sha256:3096a311c062a2adcbdb25aa0abbb5218cd08bcc592ff1d6156ab89675bd4d0f"
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.4/RELEASES",
+          "digest": "sha256:c463e666ba83a114a6a8853510a859f3e95d12751e59a43881f0b2058119c9c2"
         },
         {
           "name": "releases.win.json",
           "size": 518,
-          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.3/releases.win.json",
-          "digest": "sha256:0d5fba5e8d707e340b4e606d7932626b8e89d5f986f89366d40a70fc7ddcff74"
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.4/releases.win.json",
+          "digest": "sha256:46da43a2a75ea1aef462659c2144a8b86b0072526034b9eaf70e6cea8957c7bc"
         }
       ]
     },
@@ -883,45 +883,45 @@
       "description": "Turn any web address into a Windows desktop shortcut that carries the site's own icon.",
       "language": "C#",
       "url": "https://github.com/kreaton/SaveLink",
-      "tag": "v1.0.2",
+      "tag": "v1.0.3",
       "prerelease": false,
-      "published": "2026-11-30T07:13:04Z",
+      "published": "2026-12-22T08:13:27Z",
       "assets": [
         {
           "name": "RELEASES",
           "size": 77,
-          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.2/RELEASES",
-          "digest": "sha256:5e15b7c3a25f4a7a1d800627c1f7db7403e81a1b5526dad6dec542feff8a19b3"
+          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.3/RELEASES",
+          "digest": "sha256:4538e94754ffbdef719b21cfbc3d984900293510631fc2459eca83338bfa11db"
         },
         {
           "name": "releases.win.json",
           "size": 486,
-          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.2/releases.win.json",
-          "digest": "sha256:d12f1b586e6f7f9889167e8479ec78deb5f67717b6b5871c9b548fe770ef32a8"
+          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.3/releases.win.json",
+          "digest": "sha256:55f7d9f09a146f281b18f39fbafe0c77d00b966d9f3308c104d4d4aaba8329c2"
         },
         {
-          "name": "SaveLink-1.0.2-delta.nupkg",
-          "size": 83975,
-          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.2/SaveLink-1.0.2-delta.nupkg",
-          "digest": "sha256:6424a0138c0bfbe9791bc1476be73ff839c086b3d5c7da7deb071ad82e058633"
+          "name": "SaveLink-1.0.3-delta.nupkg",
+          "size": 63237,
+          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.3/SaveLink-1.0.3-delta.nupkg",
+          "digest": "sha256:14420bbc04c869e1dac7b5d26777547935ada7d4e293a19da3583473501ebb4e"
         },
         {
-          "name": "SaveLink-1.0.2-full.nupkg",
-          "size": 3371303,
-          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.2/SaveLink-1.0.2-full.nupkg",
-          "digest": "sha256:d79ffa42d150d3a71123577a4dfe3a4c8e7ca839e7bc0b107fb4da616297b2de"
+          "name": "SaveLink-1.0.3-full.nupkg",
+          "size": 3371294,
+          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.3/SaveLink-1.0.3-full.nupkg",
+          "digest": "sha256:1c2fc08bb2049b3f1dc0a46aff3a8f7a09d1838ae6b5be4b709387a59218a223"
         },
         {
           "name": "SaveLink-win-Portable.zip",
-          "size": 3311526,
-          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.2/SaveLink-win-Portable.zip",
-          "digest": "sha256:59a4dbb1c0633670c7be94dcb39aa0574e603230b52d20c6c787fdfe44994430"
+          "size": 3311517,
+          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.3/SaveLink-win-Portable.zip",
+          "digest": "sha256:76e8cc59632a37246ea868acf395d638f6e00e973344c925c60bc4440d60c15f"
         },
         {
           "name": "SaveLink-win-Setup.exe",
-          "size": 11863335,
-          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.2/SaveLink-win-Setup.exe",
-          "digest": "sha256:b86c9fa06f01d5070b1c869491d789a48311bc3cdb266430f7c0308cea91eb4d"
+          "size": 11863326,
+          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.3/SaveLink-win-Setup.exe",
+          "digest": "sha256:a41fef6cd625bf7bf2c75bc2080fdd41f70f3f5e36c100d366db86f2cb0a8ed2"
         }
       ]
     },
@@ -977,45 +977,45 @@
       "description": "Find out what encoding a text file is in, and convert it: UTF-8, UTF-16, Windows-1252 and more. Window and command line, for Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/TextEncoding",
-      "tag": "v1.0.1",
+      "tag": "v1.0.2",
       "prerelease": false,
-      "published": "2026-11-30T07:12:49Z",
+      "published": "2026-12-22T08:13:29Z",
       "assets": [
         {
           "name": "RELEASES",
           "size": 81,
-          "url": "https://github.com/kreaton/TextEncoding/releases/download/v1.0.1/RELEASES",
-          "digest": "sha256:1281a356395c86bb50f8ee9b927d843ff8b8656debaae9c0a5938496e17d3997"
+          "url": "https://github.com/kreaton/TextEncoding/releases/download/v1.0.2/RELEASES",
+          "digest": "sha256:f21ab32704acd7b4c077ca1b367f76719636ce4732ff396d31c829665d790b57"
         },
         {
           "name": "releases.win.json",
           "size": 502,
-          "url": "https://github.com/kreaton/TextEncoding/releases/download/v1.0.1/releases.win.json",
-          "digest": "sha256:49696e1a7c9c682abc95d131e4c78114dd1581814654c5d7306a30dbc3c04964"
+          "url": "https://github.com/kreaton/TextEncoding/releases/download/v1.0.2/releases.win.json",
+          "digest": "sha256:a1adc07182c367845fc080e8aa7cbbccc4dde7631f85d6b8ac11a72a6eadad58"
         },
         {
-          "name": "TextEncoding-1.0.1-delta.nupkg",
-          "size": 35877,
-          "url": "https://github.com/kreaton/TextEncoding/releases/download/v1.0.1/TextEncoding-1.0.1-delta.nupkg",
-          "digest": "sha256:36118406ef32338178ad9bc3ee8dd57263683adc1b226a0c7ea7a6b7899c1ba7"
+          "name": "TextEncoding-1.0.2-delta.nupkg",
+          "size": 49980,
+          "url": "https://github.com/kreaton/TextEncoding/releases/download/v1.0.2/TextEncoding-1.0.2-delta.nupkg",
+          "digest": "sha256:929cc1a32e66725976d113c40dea2e2c252fa4a8345f3883311005460c353e01"
         },
         {
-          "name": "TextEncoding-1.0.1-full.nupkg",
-          "size": 3182143,
-          "url": "https://github.com/kreaton/TextEncoding/releases/download/v1.0.1/TextEncoding-1.0.1-full.nupkg",
-          "digest": "sha256:71ceb50193ab166c8a27c490054101fba1a1763cfcc3abdee18dd8b9b2d31f51"
+          "name": "TextEncoding-1.0.2-full.nupkg",
+          "size": 3213275,
+          "url": "https://github.com/kreaton/TextEncoding/releases/download/v1.0.2/TextEncoding-1.0.2-full.nupkg",
+          "digest": "sha256:094dbec1b1aa7342d2d285e7f5784f68e6948553cf7d371c8bd832d03366115a"
         },
         {
           "name": "TextEncoding-win-Portable.zip",
-          "size": 3162055,
-          "url": "https://github.com/kreaton/TextEncoding/releases/download/v1.0.1/TextEncoding-win-Portable.zip",
-          "digest": "sha256:13ee5112208d4468e6338e504bd092268525cb8f9f755cda8d13d03dc1323b56"
+          "size": 3193187,
+          "url": "https://github.com/kreaton/TextEncoding/releases/download/v1.0.2/TextEncoding-win-Portable.zip",
+          "digest": "sha256:42e2f0168cebc837df16a83a726eb411bdace9dd0f6173fc0f583ff62871876b"
         },
         {
           "name": "TextEncoding-win-Setup.exe",
-          "size": 11635775,
-          "url": "https://github.com/kreaton/TextEncoding/releases/download/v1.0.1/TextEncoding-win-Setup.exe",
-          "digest": "sha256:55580f0843558fa258049091ac10d28102b48bbdfab6f3a93b4311f2040eca2b"
+          "size": 11666907,
+          "url": "https://github.com/kreaton/TextEncoding/releases/download/v1.0.2/TextEncoding-win-Setup.exe",
+          "digest": "sha256:1cde8fb3e8765ce47c85c5f843048982a2ddbfa885c1203323833e06b9929b82"
         }
       ]
     },
@@ -1118,45 +1118,45 @@
       "description": "",
       "language": "C#",
       "url": "https://github.com/kreaton/ZaptecCharger",
-      "tag": "v1.1.3",
+      "tag": "v1.1.4",
       "prerelease": false,
-      "published": "2026-11-30T07:12:48Z",
+      "published": "2026-12-22T08:13:21Z",
       "assets": [
         {
           "name": "RELEASES",
           "size": 82,
-          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.3/RELEASES",
-          "digest": "sha256:6cd24ba1156539ff425f9d461bb08cb3eb26d08edd41fea6f84156b344e231fe"
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.4/RELEASES",
+          "digest": "sha256:841345acc901c666d4686016c6ca4eca5830a5fbd36db7d8a5199d23420d15da"
         },
         {
           "name": "releases.win.json",
           "size": 506,
-          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.3/releases.win.json",
-          "digest": "sha256:81618dbebae82dd99eb36c3d96284bc69cbbbf3639d9e0098e9a2bfd562639e2"
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.4/releases.win.json",
+          "digest": "sha256:13056cbf78ec2bb82936d77b8a7b557f1947884f4831090d25ef3f7e3fcf565f"
         },
         {
-          "name": "ZaptecMonitor-1.1.3-delta.nupkg",
-          "size": 96689,
-          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.3/ZaptecMonitor-1.1.3-delta.nupkg",
-          "digest": "sha256:d91f3843b36f67a63972c02ed6cab04d4c7970cec89b1621c21aa4495bba9bcf"
+          "name": "ZaptecMonitor-1.1.4-delta.nupkg",
+          "size": 89617,
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.4/ZaptecMonitor-1.1.4-delta.nupkg",
+          "digest": "sha256:3ecff7ede32612557ceca7a8ecc73ca0cc4a9c3f0addbb9133ae8e7167713fc3"
         },
         {
-          "name": "ZaptecMonitor-1.1.3-full.nupkg",
-          "size": 3531873,
-          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.3/ZaptecMonitor-1.1.3-full.nupkg",
-          "digest": "sha256:0470d39fa0a39b28c3f639fecda0e4d04ab924d732e365a3e0c914f7ffdc36f3"
+          "name": "ZaptecMonitor-1.1.4-full.nupkg",
+          "size": 3544464,
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.4/ZaptecMonitor-1.1.4-full.nupkg",
+          "digest": "sha256:27f27fecdf008d4f2aed82cf36c1c52529fba3b5a807b7bd69278a69fb331978"
         },
         {
           "name": "ZaptecMonitor-win-Portable.zip",
-          "size": 3460248,
-          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.3/ZaptecMonitor-win-Portable.zip",
-          "digest": "sha256:dc4b5eb3caa0de06a828d2b2ca073d4a1b2d71b7c4625aaccc583fdb9b7ead86"
+          "size": 3472840,
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.4/ZaptecMonitor-win-Portable.zip",
+          "digest": "sha256:157d2ae8a49835199668c2029fc0b20e67b144d6773bd1e6247b01c765bcf46c"
         },
         {
           "name": "ZaptecMonitor-win-Setup.exe",
-          "size": 12036705,
-          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.3/ZaptecMonitor-win-Setup.exe",
-          "digest": "sha256:8760a399e9523592bf7945772a62f4ea6cb4eddbd00ce7650b44b1b314a24869"
+          "size": 12049296,
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.4/ZaptecMonitor-win-Setup.exe",
+          "digest": "sha256:4a45c7be94946642d595716b06cb56616fe8b11a9b87b3413ec3db45603dc846"
         }
       ]
     }
