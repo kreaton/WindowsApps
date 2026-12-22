@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-22T11:29:36.182Z",
+  "generated": "2026-12-22T13:39:24.630Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -290,39 +290,45 @@
       "description": "Turns one PNG into a full icon set for Windows and the web: multi-size app.ico, favicons, Apple and Android icons and a web manifest, with live previews.",
       "language": "C#",
       "url": "https://github.com/kreaton/IconForge",
-      "tag": "v1.0.0",
+      "tag": "v1.0.1",
       "prerelease": false,
-      "published": "2026-12-21T14:42:36Z",
+      "published": "2026-12-22T11:30:20Z",
       "assets": [
         {
-          "name": "IconForge-1.0.0-full.nupkg",
-          "size": 3442226,
-          "url": "https://github.com/kreaton/IconForge/releases/download/v1.0.0/IconForge-1.0.0-full.nupkg",
-          "digest": "sha256:881c4fe2d03129687cc6f601c347fa18caa487c2db9c1c32832a9abd89ee4782"
+          "name": "IconForge-1.0.1-delta.nupkg",
+          "size": 370435,
+          "url": "https://github.com/kreaton/IconForge/releases/download/v1.0.1/IconForge-1.0.1-delta.nupkg",
+          "digest": "sha256:7edf216519c40e180cbd375db105a0235ed617c4d2fcb863ccfcbd155118b0b2"
+        },
+        {
+          "name": "IconForge-1.0.1-full.nupkg",
+          "size": 3442255,
+          "url": "https://github.com/kreaton/IconForge/releases/download/v1.0.1/IconForge-1.0.1-full.nupkg",
+          "digest": "sha256:ecfbbe73ecafb73099e298d46cb2600e0f3fe3a6221b1336b35cbe9a44d5ffd0"
         },
         {
           "name": "IconForge-win-Portable.zip",
-          "size": 3383570,
-          "url": "https://github.com/kreaton/IconForge/releases/download/v1.0.0/IconForge-win-Portable.zip",
-          "digest": "sha256:7d1a097a88827de88ae66544e9e96765150947c24570c2dae44485b1bcc3fa67"
+          "size": 3383597,
+          "url": "https://github.com/kreaton/IconForge/releases/download/v1.0.1/IconForge-win-Portable.zip",
+          "digest": "sha256:bdb3eb9e6577d6b1124468edebd3e58a50a42693fd93b6c477aaf2a3109ce63a"
         },
         {
           "name": "IconForge-win-Setup.exe",
-          "size": 11933234,
-          "url": "https://github.com/kreaton/IconForge/releases/download/v1.0.0/IconForge-win-Setup.exe",
-          "digest": "sha256:6f9aa325149e762210b5f5df525c45543702ce4b1b8ac6b7b378a7bae1f0106f"
+          "size": 11933263,
+          "url": "https://github.com/kreaton/IconForge/releases/download/v1.0.1/IconForge-win-Setup.exe",
+          "digest": "sha256:1926788f883dbdbc7385f259e5cf1e39a0131d5d23978a3aeed93725354f81be"
         },
         {
           "name": "RELEASES",
           "size": 78,
-          "url": "https://github.com/kreaton/IconForge/releases/download/v1.0.0/RELEASES",
-          "digest": "sha256:2a0d54561a1a87d2790fba4754e2923960120f6081263aa4ecfcd00760032ffd"
+          "url": "https://github.com/kreaton/IconForge/releases/download/v1.0.1/RELEASES",
+          "digest": "sha256:183317c01c89066e9bee63883a127d7b710f976de7c9dfdf8be091a4a293f3f1"
         },
         {
           "name": "releases.win.json",
-          "size": 251,
-          "url": "https://github.com/kreaton/IconForge/releases/download/v1.0.0/releases.win.json",
-          "digest": "sha256:04f9c7310e3a56d0bb069859509fae3525c0025920629381739553c1e8c9aeb3"
+          "size": 491,
+          "url": "https://github.com/kreaton/IconForge/releases/download/v1.0.1/releases.win.json",
+          "digest": "sha256:550b398fe585cb4d9663afb5fe7c81ed94ca1d6ec91de55d4f595197d321c436"
         }
       ]
     },
@@ -331,45 +337,45 @@
       "description": "Save clipboard images as you go",
       "language": "C#",
       "url": "https://github.com/kreaton/ImageClipSaver",
-      "tag": "v1.0.4",
+      "tag": "v1.0.5",
       "prerelease": false,
-      "published": "2026-12-22T08:13:08Z",
+      "published": "2026-12-22T11:30:29Z",
       "assets": [
         {
-          "name": "ImageClipSaver-1.0.4-delta.nupkg",
-          "size": 49780,
-          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.4/ImageClipSaver-1.0.4-delta.nupkg",
-          "digest": "sha256:0c6b5fd1f6e69882edaafa67204eb98c133a486dacecd9cdbdd74222843d90e0"
+          "name": "ImageClipSaver-1.0.5-delta.nupkg",
+          "size": 36815,
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.5/ImageClipSaver-1.0.5-delta.nupkg",
+          "digest": "sha256:1e987f690fbe872dca21a18f4ee8b9baf5b300ae108f685bfdb994d8baee7034"
         },
         {
-          "name": "ImageClipSaver-1.0.4-full.nupkg",
-          "size": 3263092,
-          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.4/ImageClipSaver-1.0.4-full.nupkg",
-          "digest": "sha256:c412af26140963f380e5a1440f33597b0de5aedae3cdd645d63ad8074e42fcd7"
+          "name": "ImageClipSaver-1.0.5-full.nupkg",
+          "size": 3263079,
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.5/ImageClipSaver-1.0.5-full.nupkg",
+          "digest": "sha256:83e38ceacb82fa6f1eb87b4e503998f2b1700cb331b4f0d63625f3932672d8da"
         },
         {
           "name": "ImageClipSaver-win-Portable.zip",
-          "size": 3229714,
-          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.4/ImageClipSaver-win-Portable.zip",
-          "digest": "sha256:9a9cacd4f20151174f5d78759cd62e84fc0bb3597ea6ee5570d3e1e2a196bea6"
+          "size": 3229701,
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.5/ImageClipSaver-win-Portable.zip",
+          "digest": "sha256:c6149860192fc0141af799521e153fd716751c5ffce63f627b7fc77915741dcd"
         },
         {
           "name": "ImageClipSaver-win-Setup.exe",
-          "size": 11729012,
-          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.4/ImageClipSaver-win-Setup.exe",
-          "digest": "sha256:4d08abf406de8519df04253fb66091829696c5b97dd3b8cd4298b20132666f29"
+          "size": 11728999,
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.5/ImageClipSaver-win-Setup.exe",
+          "digest": "sha256:62af4b3ecaacd545a87c74d4ff4ff55a1f49f8e50dd8f5763045b68b326f4ddf"
         },
         {
           "name": "RELEASES",
           "size": 83,
-          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.4/RELEASES",
-          "digest": "sha256:da67dd371ccfcbf417ad37281f7f82237b3f09d5122a794b035f3c4419759fca"
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.5/RELEASES",
+          "digest": "sha256:7fc5550fc5672f8f51aab8c4eaff0ff2b487bcbf5aa527fb49982c6da35d5e77"
         },
         {
           "name": "releases.win.json",
           "size": 510,
-          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.4/releases.win.json",
-          "digest": "sha256:e9051d74557d3f054e8399e282c07f60f189164eadcf6a266f0dfd717abd325b"
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.5/releases.win.json",
+          "digest": "sha256:7675e25894c3104f8eabad64c9c76d5ac9e484c062ef70af3968bc002bca0ac6"
         }
       ]
     },
@@ -566,39 +572,45 @@
       "description": "A small personal store for Kreaton's Windows apps: install, update, launch and uninstall each one, with filters, tags and sorting by release.",
       "language": "C#",
       "url": "https://github.com/kreaton/KreatonPackages",
-      "tag": "v1.0.0",
+      "tag": "v1.0.1",
       "prerelease": false,
-      "published": "2026-12-16T16:09:55Z",
+      "published": "2026-12-22T11:30:53Z",
       "assets": [
         {
-          "name": "KreatonPackages-1.0.0-full.nupkg",
-          "size": 3356269,
-          "url": "https://github.com/kreaton/KreatonPackages/releases/download/v1.0.0/KreatonPackages-1.0.0-full.nupkg",
-          "digest": "sha256:7cfa28124d2adf8a6c25ba5da49cd54ece88b97c148d3b90a0dec35530a016be"
+          "name": "KreatonPackages-1.0.1-delta.nupkg",
+          "size": 75093,
+          "url": "https://github.com/kreaton/KreatonPackages/releases/download/v1.0.1/KreatonPackages-1.0.1-delta.nupkg",
+          "digest": "sha256:e80d920acc9e39e6e40f780b5cc6a5862bd142c08c5dc6af7d81a67725a05a22"
+        },
+        {
+          "name": "KreatonPackages-1.0.1-full.nupkg",
+          "size": 3358015,
+          "url": "https://github.com/kreaton/KreatonPackages/releases/download/v1.0.1/KreatonPackages-1.0.1-full.nupkg",
+          "digest": "sha256:fad5b49d9e01d3c850840f2e3fdd1c391320da8e98f34d92d3749ea38349108b"
         },
         {
           "name": "KreatonPackages-win-Portable.zip",
-          "size": 3316756,
-          "url": "https://github.com/kreaton/KreatonPackages/releases/download/v1.0.0/KreatonPackages-win-Portable.zip",
-          "digest": "sha256:bde1e057a1c4210ff851800935c2fb416a2a4834b0e8eb8f3d6dfda3b89c3ac2"
+          "size": 3318501,
+          "url": "https://github.com/kreaton/KreatonPackages/releases/download/v1.0.1/KreatonPackages-win-Portable.zip",
+          "digest": "sha256:74ed1dcd3076c1b3dabe472351c04e08b4dd24948cd11543f3bde4218d94c2d2"
         },
         {
           "name": "KreatonPackages-win-Setup.exe",
-          "size": 11952237,
-          "url": "https://github.com/kreaton/KreatonPackages/releases/download/v1.0.0/KreatonPackages-win-Setup.exe",
-          "digest": "sha256:2240c5b5219f9116e699105e8e72fa77f52547660bc3b0fb3bfba43c4b7d990f"
+          "size": 11953983,
+          "url": "https://github.com/kreaton/KreatonPackages/releases/download/v1.0.1/KreatonPackages-win-Setup.exe",
+          "digest": "sha256:b2a51839b5943393bfeb7c35e2fe9920528695ff6b25401ea09a96c541ac6b51"
         },
         {
           "name": "RELEASES",
           "size": 84,
-          "url": "https://github.com/kreaton/KreatonPackages/releases/download/v1.0.0/RELEASES",
-          "digest": "sha256:383e211f743291f25ee7454f6eb5f43e2308060c525bba6e28ec69ac3acbbefd"
+          "url": "https://github.com/kreaton/KreatonPackages/releases/download/v1.0.1/RELEASES",
+          "digest": "sha256:c2b751d35eefdfc21dc2f7f71694c0deee325f4fb54ccc8aaaa9ab75d1f28ae4"
         },
         {
           "name": "releases.win.json",
-          "size": 263,
-          "url": "https://github.com/kreaton/KreatonPackages/releases/download/v1.0.0/releases.win.json",
-          "digest": "sha256:be41e25d507f256ad8bb5795ca5b7e51fbd8e73cab13bcc3bc66090d60d53713"
+          "size": 514,
+          "url": "https://github.com/kreaton/KreatonPackages/releases/download/v1.0.1/releases.win.json",
+          "digest": "sha256:2f428191ff8d82233733ae98e3350c69e06ff7c9f4cdc8d5a0f03389dc05e36e"
         }
       ]
     },
