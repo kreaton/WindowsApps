@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-22T06:24:58.170Z",
+  "generated": "2026-12-22T08:11:17.535Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -149,45 +149,45 @@
       "description": "Build, understand, save and run robocopy commands on Windows: every option explained, live command preview, dry run and favorites.",
       "language": "C#",
       "url": "https://github.com/kreaton/CopySyncGUI",
-      "tag": "v0.0.4",
+      "tag": "v0.0.5",
       "prerelease": false,
-      "published": "2026-12-17T11:03:53Z",
+      "published": "2026-12-22T06:58:58Z",
       "assets": [
         {
-          "name": "CopySyncGUI-0.0.4-delta.nupkg",
-          "size": 33653,
-          "url": "https://github.com/kreaton/CopySyncGUI/releases/download/v0.0.4/CopySyncGUI-0.0.4-delta.nupkg",
-          "digest": "sha256:ae7c181c51454b6c211779a25f9bf590866ac2d59d11deced19cd4d91fb067b1"
+          "name": "CopySyncGUI-0.0.5-delta.nupkg",
+          "size": 20716,
+          "url": "https://github.com/kreaton/CopySyncGUI/releases/download/v0.0.5/CopySyncGUI-0.0.5-delta.nupkg",
+          "digest": "sha256:8e23e7a03407b939fc812d192f15d658698eec9b53a18b9fea1e71693955ba63"
         },
         {
-          "name": "CopySyncGUI-0.0.4-full.nupkg",
-          "size": 3303605,
-          "url": "https://github.com/kreaton/CopySyncGUI/releases/download/v0.0.4/CopySyncGUI-0.0.4-full.nupkg",
-          "digest": "sha256:0fc67e97db6e3e05387d9e2eb64e9e7c516690bb430e07a365560a754c95d334"
+          "name": "CopySyncGUI-0.0.5-full.nupkg",
+          "size": 3303604,
+          "url": "https://github.com/kreaton/CopySyncGUI/releases/download/v0.0.5/CopySyncGUI-0.0.5-full.nupkg",
+          "digest": "sha256:db93d00086a83f6f885b622402580213162d3319195e493763897387ab31aa29"
         },
         {
           "name": "CopySyncGUI-win-Portable.zip",
-          "size": 3288370,
-          "url": "https://github.com/kreaton/CopySyncGUI/releases/download/v0.0.4/CopySyncGUI-win-Portable.zip",
-          "digest": "sha256:47f10a5b2ee5b4f3bf4b04868d499159142de5147dcc2e72ca288a497cbae19b"
+          "size": 3288369,
+          "url": "https://github.com/kreaton/CopySyncGUI/releases/download/v0.0.5/CopySyncGUI-win-Portable.zip",
+          "digest": "sha256:83a35c47c3b952452f73b18db09e01ac45a7d29bc242aab482ee173e68e3d18c"
         },
         {
           "name": "CopySyncGUI-win-Setup.exe",
-          "size": 11751605,
-          "url": "https://github.com/kreaton/CopySyncGUI/releases/download/v0.0.4/CopySyncGUI-win-Setup.exe",
-          "digest": "sha256:184b1a09b307922b40447a414dd74f20c23e31ef03fb0848c0a9faa7278bb50e"
+          "size": 11751604,
+          "url": "https://github.com/kreaton/CopySyncGUI/releases/download/v0.0.5/CopySyncGUI-win-Setup.exe",
+          "digest": "sha256:f3b1ab59926c1ef3fb9cdd57f3e0e6a913d5c7666f3b6ce865b04630c42980a3"
         },
         {
           "name": "RELEASES",
           "size": 80,
-          "url": "https://github.com/kreaton/CopySyncGUI/releases/download/v0.0.4/RELEASES",
-          "digest": "sha256:cb4bc340168d0de2564ccc5a971fc621387da61fa3ba08d6c174f8209a5e8b07"
+          "url": "https://github.com/kreaton/CopySyncGUI/releases/download/v0.0.5/RELEASES",
+          "digest": "sha256:63479498dabe7a5bf3fa2e1c353f92e8077a6cc6c35a980633adc821caf496fd"
         },
         {
           "name": "releases.win.json",
           "size": 498,
-          "url": "https://github.com/kreaton/CopySyncGUI/releases/download/v0.0.4/releases.win.json",
-          "digest": "sha256:cffc472bb80078a2da1e207324b1c1e4cb7acd723187c8f6a702be01b6709631"
+          "url": "https://github.com/kreaton/CopySyncGUI/releases/download/v0.0.5/releases.win.json",
+          "digest": "sha256:17866ddde888e82232b184190ac811813c3fef19d14559f3ae9329f375561d89"
         }
       ]
     },
@@ -789,45 +789,45 @@
       "description": "A Pomodoro timer in the Windows notification area: the tray icon counts down and tells you when to take a break.",
       "language": "C#",
       "url": "https://github.com/kreaton/PomodoroTray",
-      "tag": "v1.0.6",
+      "tag": "v1.0.7",
       "prerelease": false,
-      "published": "2026-11-30T07:13:18Z",
+      "published": "2026-12-22T06:59:13Z",
       "assets": [
         {
-          "name": "PomodoroTray-1.0.6-delta.nupkg",
-          "size": 84319,
-          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.6/PomodoroTray-1.0.6-delta.nupkg",
-          "digest": "sha256:4bf9898850f91cebad0becaca02904514e90a4038bf43f7bdb28db78b887cee5"
+          "name": "PomodoroTray-1.0.7-delta.nupkg",
+          "size": 97503,
+          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.7/PomodoroTray-1.0.7-delta.nupkg",
+          "digest": "sha256:a1a0efd0972319c0bf9943d4981612160771967d61192d9b95712b10497bb63c"
         },
         {
-          "name": "PomodoroTray-1.0.6-full.nupkg",
-          "size": 5191099,
-          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.6/PomodoroTray-1.0.6-full.nupkg",
-          "digest": "sha256:6393e0f78e00b5b613abae098d3dbc77846cd71eef47085fd9bf81a4328e9d0a"
+          "name": "PomodoroTray-1.0.7-full.nupkg",
+          "size": 5204062,
+          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.7/PomodoroTray-1.0.7-full.nupkg",
+          "digest": "sha256:f67b76374b7506248af2a7ee57a5046b634a2e56844f029b01fa813db6125aa6"
         },
         {
           "name": "PomodoroTray-win-Portable.zip",
-          "size": 5120649,
-          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.6/PomodoroTray-win-Portable.zip",
-          "digest": "sha256:ea91c389b01631b2b6036e2c6961d926f6e0806e4204fb414c790edcb9c7e857"
+          "size": 5133612,
+          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.7/PomodoroTray-win-Portable.zip",
+          "digest": "sha256:2ff1a467cfb8ed672246043f024e65f38a16a6c1bb930758766c9667e1bf0e0b"
         },
         {
           "name": "PomodoroTray-win-Setup.exe",
-          "size": 14056379,
-          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.6/PomodoroTray-win-Setup.exe",
-          "digest": "sha256:1b25fa74bf5c326361c4412f8adbd6b854a193c11e9689cabc657b97ded98b0c"
+          "size": 14069342,
+          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.7/PomodoroTray-win-Setup.exe",
+          "digest": "sha256:7824d0b8b4253615cc380fb4daa723e04723124bf8b22f0fa69f5d2a4766a9f5"
         },
         {
           "name": "RELEASES",
           "size": 81,
-          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.6/RELEASES",
-          "digest": "sha256:bc8a1fb13505a0f862ce09f701cb5f77cde81db80b8747f7e9a83b0702fdcbeb"
+          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.7/RELEASES",
+          "digest": "sha256:2085622487d5305ca485b4182c08a5ac4bdc445e989f4590e3bf9eb48751db24"
         },
         {
           "name": "releases.win.json",
           "size": 502,
-          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.6/releases.win.json",
-          "digest": "sha256:ba7d3210eb0aea54f7245c37d177da265fe8f48c735768f439b2fd805a0536c9"
+          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.7/releases.win.json",
+          "digest": "sha256:56f89adfc1959ec37d8c06bc9f242550352e3caafdcb92e76ab3754439e3c4a6"
         }
       ]
     },
@@ -930,45 +930,45 @@
       "description": "Watch your stocks from the Windows notification area, with the biggest move on the tray icon and alerts you set.",
       "language": "C#",
       "url": "https://github.com/kreaton/StockTray",
-      "tag": "v1.0.5",
+      "tag": "v1.0.6",
       "prerelease": false,
-      "published": "2026-11-30T07:12:44Z",
+      "published": "2026-12-22T06:59:09Z",
       "assets": [
         {
           "name": "RELEASES",
           "size": 78,
-          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.5/RELEASES",
-          "digest": "sha256:4e9667f8f133b5b8718b83f5c9d5c5631378ac8319b485ed6f480e7a4739cc7e"
+          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.6/RELEASES",
+          "digest": "sha256:59803592fdb71b8c324354882eaf1ead7e9fc207bb0ba037271d85783798905e"
         },
         {
           "name": "releases.win.json",
           "size": 491,
-          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.5/releases.win.json",
-          "digest": "sha256:80e329719562671cfd2d5c5038e294ead4ba82de589408320cebb11e9e7c7bfe"
+          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.6/releases.win.json",
+          "digest": "sha256:3bf242d1ed327c1c7fe33808c3fc31aaceb6253b8ff581ece3deabaff755c4a0"
         },
         {
-          "name": "StockTray-1.0.5-delta.nupkg",
-          "size": 482790,
-          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.5/StockTray-1.0.5-delta.nupkg",
-          "digest": "sha256:93b70a5dd06c4579f529e5d837b698190acf3a13bbf152234cba11ed4e878167"
+          "name": "StockTray-1.0.6-delta.nupkg",
+          "size": 139663,
+          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.6/StockTray-1.0.6-delta.nupkg",
+          "digest": "sha256:6abaab01634431fb40707bc7208bf222d2e78dd011101628a942a173c233274d"
         },
         {
-          "name": "StockTray-1.0.5-full.nupkg",
-          "size": 4707935,
-          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.5/StockTray-1.0.5-full.nupkg",
-          "digest": "sha256:0837dd0c4296f815df46c509ab009f32bb8bc5f0430b0af961caaea5be7856c5"
+          "name": "StockTray-1.0.6-full.nupkg",
+          "size": 4720867,
+          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.6/StockTray-1.0.6-full.nupkg",
+          "digest": "sha256:98506edd82d45510fe5f0eeb7dbd461bd1c4df3aacf6101e86b7f36aa8b8aa75"
         },
         {
           "name": "StockTray-win-Portable.zip",
-          "size": 4598377,
-          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.5/StockTray-win-Portable.zip",
-          "digest": "sha256:0a3603823e3e15f7e606b57412af8844594b27f30252c8160198aa3eb0fcdd16"
+          "size": 4611309,
+          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.6/StockTray-win-Portable.zip",
+          "digest": "sha256:5b9a5feff3b5ba76d667473717a14f1d911d85187c89d326bb988b77cc0f9a68"
         },
         {
           "name": "StockTray-win-Setup.exe",
-          "size": 13573215,
-          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.5/StockTray-win-Setup.exe",
-          "digest": "sha256:546e2c8e6e1dbb9a6e2e98df89ab4a7ec8c5bc719bf347520c2ec84d80e4d327"
+          "size": 13586147,
+          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.6/StockTray-win-Setup.exe",
+          "digest": "sha256:028f223e9af039aa33cd0356fb2e3b6b784985e95b2d1cb3127e74121498914f"
         }
       ]
     },
@@ -1071,45 +1071,45 @@
       "description": "The current ISO week number in the Windows notification area, with a popup calendar. Built with WPF on .NET 10.",
       "language": "C#",
       "url": "https://github.com/kreaton/WeekNumberTray",
-      "tag": "v1.0.2",
+      "tag": "v1.0.3",
       "prerelease": false,
-      "published": "2026-11-30T07:12:23Z",
+      "published": "2026-12-22T06:59:05Z",
       "assets": [
         {
           "name": "RELEASES",
           "size": 83,
-          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.2/RELEASES",
-          "digest": "sha256:c17c570664d295284a6e1cbb328ec880daf99813eeabc2183bb72c8998802306"
+          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.3/RELEASES",
+          "digest": "sha256:91501a663655249efcb8ab0c20e071dbc3f9c441ca0990eef23d52853933ae20"
         },
         {
           "name": "releases.win.json",
-          "size": 511,
-          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.2/releases.win.json",
-          "digest": "sha256:79465bbd139cd022c59a945b0c8cefd4473af499d4403dd2612b182a26b28a77"
+          "size": 510,
+          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.3/releases.win.json",
+          "digest": "sha256:06ee56516ab1e535c30c0be1cf9823137e168c1498f67a16b2e14fbda607685c"
         },
         {
-          "name": "WeekNumberTray-1.0.2-delta.nupkg",
-          "size": 310800,
-          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.2/WeekNumberTray-1.0.2-delta.nupkg",
-          "digest": "sha256:f6cd80081e4a4f24eac80204fa7fa3281bf66efca9c2c7e3b2c217d1db2ef14b"
+          "name": "WeekNumberTray-1.0.3-delta.nupkg",
+          "size": 48834,
+          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.3/WeekNumberTray-1.0.3-delta.nupkg",
+          "digest": "sha256:dd61f3f1990feab7b1faa519df02bd4e03166bc2662579cc1f999d8eb93dadeb"
         },
         {
-          "name": "WeekNumberTray-1.0.2-full.nupkg",
-          "size": 3182098,
-          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.2/WeekNumberTray-1.0.2-full.nupkg",
-          "digest": "sha256:d1da4d3e67a6b8d36a6ebbc63c5f243d400d1e18cd0d4ef1f5d9ec6040f637ee"
+          "name": "WeekNumberTray-1.0.3-full.nupkg",
+          "size": 3220368,
+          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.3/WeekNumberTray-1.0.3-full.nupkg",
+          "digest": "sha256:1c2200232611b412f742dd47f0c2d23717f6b7c1440ae0dd9352c5b6d4e169fd"
         },
         {
           "name": "WeekNumberTray-win-Portable.zip",
-          "size": 3155444,
-          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.2/WeekNumberTray-win-Portable.zip",
-          "digest": "sha256:61e99cd05bc8ed401f687714f44b6cf96c465433c358f645397a1d79b8c7fb6b"
+          "size": 3193714,
+          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.3/WeekNumberTray-win-Portable.zip",
+          "digest": "sha256:17501eb56f08e4115946e6f333363421467a541898ceead3956572788ae3771f"
         },
         {
           "name": "WeekNumberTray-win-Setup.exe",
-          "size": 11641874,
-          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.2/WeekNumberTray-win-Setup.exe",
-          "digest": "sha256:b70a1f9d85ace244b0319124779824dc76fd3a5be675723ed0180f63f83c874b"
+          "size": 11680144,
+          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.3/WeekNumberTray-win-Setup.exe",
+          "digest": "sha256:a71aa2f4e8169aeee80d222dd6e736e8e5f8c3d4b5745a5da975a4b8c493b2f8"
         }
       ]
     },
