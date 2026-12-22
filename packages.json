@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-21T14:43:30.721Z",
+  "generated": "2026-12-22T04:22:49.774Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -695,39 +695,45 @@
       "description": "Index a folder tree into a SQLite database of files, metadata and GeoNames places, then find duplicates, fix dates and extensions, and filter, copy, move and rename files from it. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/MetaFileIndexer",
-      "tag": "v1.0.0",
+      "tag": "v1.0.1",
       "prerelease": false,
-      "published": "2026-12-17T08:26:43Z",
+      "published": "2026-12-21T17:59:43Z",
       "assets": [
         {
-          "name": "MetaFileIndexer-1.0.0-full.nupkg",
-          "size": 8096607,
-          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v1.0.0/MetaFileIndexer-1.0.0-full.nupkg",
-          "digest": "sha256:26c4a05d368b4ed8f24fd8a2949e7e6c05aaccbae7c2ef1f76e18056e8610ec8"
+          "name": "MetaFileIndexer-1.0.1-delta.nupkg",
+          "size": 12678652,
+          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v1.0.1/MetaFileIndexer-1.0.1-delta.nupkg",
+          "digest": "sha256:60c8f8b0880a5db1cdbcad3f625afb80e46dcac34fe9834fa792e6ba98c3076c"
+        },
+        {
+          "name": "MetaFileIndexer-1.0.1-full.nupkg",
+          "size": 20553311,
+          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v1.0.1/MetaFileIndexer-1.0.1-full.nupkg",
+          "digest": "sha256:afc313d3b81e74f0b267a78dcea34718e6e8517f00001035574b121a4a361c85"
         },
         {
           "name": "MetaFileIndexer-win-Portable.zip",
-          "size": 8015855,
-          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v1.0.0/MetaFileIndexer-win-Portable.zip",
-          "digest": "sha256:0038a075a630b45213321468b88000c1405068ba7d2a206864f3ae9566e6d2e2"
+          "size": 20472559,
+          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v1.0.1/MetaFileIndexer-win-Portable.zip",
+          "digest": "sha256:95da470139aec23ab197af92cca8ecee46bcdb5330fe950e93623f7c4178cc71"
         },
         {
           "name": "MetaFileIndexer-win-Setup.exe",
-          "size": 16610143,
-          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v1.0.0/MetaFileIndexer-win-Setup.exe",
-          "digest": "sha256:b6649f422bb2ffa6839c0bb6204f8dda3527c53f9f3f603bae38b7085965647a"
+          "size": 29066847,
+          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v1.0.1/MetaFileIndexer-win-Setup.exe",
+          "digest": "sha256:2d42a988e6eb0ef61cf1c8ee32def73e34a18a4d2199508570fec5e94976d08a"
         },
         {
           "name": "RELEASES",
-          "size": 84,
-          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v1.0.0/RELEASES",
-          "digest": "sha256:66179e417e1c586c46dbe8b8c4022270698ddb1673d3b7926e96b7e5ce4802b1"
+          "size": 85,
+          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v1.0.1/RELEASES",
+          "digest": "sha256:a2c03825d8cafd799914c8c4183e251cdf67314263021e2d58fd73fafae65f66"
         },
         {
           "name": "releases.win.json",
-          "size": 263,
-          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v1.0.0/releases.win.json",
-          "digest": "sha256:5f6392b536acd89abea6425d4be5987391f091c0cfe5d68ec05d90869f51366c"
+          "size": 518,
+          "url": "https://github.com/kreaton/MetaFileIndexer/releases/download/v1.0.1/releases.win.json",
+          "digest": "sha256:720998a59d7b6fd1e790722015a71b0e753155381674c8fde783634ddf04fa76"
         }
       ]
     },
