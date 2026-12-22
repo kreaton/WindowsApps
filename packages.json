@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-22T05:31:43.224Z",
+  "generated": "2026-12-22T06:24:58.170Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -239,47 +239,6 @@
       ]
     },
     {
-      "name": "GeoLookup",
-      "description": "Place names to coordinates and back, with a k-d tree over GeoNames, and where your photos were taken: nearest place for every photo in a folder, with filters and a map. For Windows.",
-      "language": "C#",
-      "url": "https://github.com/kreaton/GeoLookup",
-      "tag": "v1.0.0",
-      "prerelease": false,
-      "published": "2026-12-14T12:22:28Z",
-      "assets": [
-        {
-          "name": "GeoLookup-1.0.0-full.nupkg",
-          "size": 4583428,
-          "url": "https://github.com/kreaton/GeoLookup/releases/download/v1.0.0/GeoLookup-1.0.0-full.nupkg",
-          "digest": "sha256:6da8bbc28065eebcc4629ed1f8c8a7e374758e69315ef28fd36c0189a19a9c85"
-        },
-        {
-          "name": "GeoLookup-win-Portable.zip",
-          "size": 4511950,
-          "url": "https://github.com/kreaton/GeoLookup/releases/download/v1.0.0/GeoLookup-win-Portable.zip",
-          "digest": "sha256:6e9c4d1b5fd39ff2601db06dcaf7ee6978551aeb6e9240eae37f94610201d13c"
-        },
-        {
-          "name": "GeoLookup-win-Setup.exe",
-          "size": 13087236,
-          "url": "https://github.com/kreaton/GeoLookup/releases/download/v1.0.0/GeoLookup-win-Setup.exe",
-          "digest": "sha256:3ea99fd82f61176cbf484545fb1f1a4a2aa268bce5fc2c3b3761a3fa0d73cd58"
-        },
-        {
-          "name": "RELEASES",
-          "size": 78,
-          "url": "https://github.com/kreaton/GeoLookup/releases/download/v1.0.0/RELEASES",
-          "digest": "sha256:964b66b0205d99fc6f157f53af4148b0f5faf5470fafaa691caf5542be434977"
-        },
-        {
-          "name": "releases.win.json",
-          "size": 251,
-          "url": "https://github.com/kreaton/GeoLookup/releases/download/v1.0.0/releases.win.json",
-          "digest": "sha256:b1d8d155d8e39f1cece394605bafee903572565a522e6b2a801e8369c0926044"
-        }
-      ]
-    },
-    {
       "name": "GitHubReleaseStats",
       "description": "Download statistics for every release in every repository of a GitHub account, in a Windows app.",
       "language": "C#",
@@ -411,53 +370,6 @@
           "size": 511,
           "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.3/releases.win.json",
           "digest": "sha256:dc54deff8468ae92ede3045339d76bd56944e9f15c73b7ddaf600a36c0a0e6ff"
-        }
-      ]
-    },
-    {
-      "name": "ImageDescriber",
-      "description": "Describe photos in words with a small AI model that runs locally on your PC (Windows, .NET 10, WPF)",
-      "language": "C#",
-      "url": "https://github.com/kreaton/ImageDescriber",
-      "tag": "v0.0.2",
-      "prerelease": false,
-      "published": "2026-12-18T06:50:57Z",
-      "assets": [
-        {
-          "name": "ImageDescriber-0.0.2-delta.nupkg",
-          "size": 75011,
-          "url": "https://github.com/kreaton/ImageDescriber/releases/download/v0.0.2/ImageDescriber-0.0.2-delta.nupkg",
-          "digest": "sha256:0abbde70d9fdc9b742e59e064749b279e214bc2b0c5a2dc18181b50698e2641c"
-        },
-        {
-          "name": "ImageDescriber-0.0.2-full.nupkg",
-          "size": 42578168,
-          "url": "https://github.com/kreaton/ImageDescriber/releases/download/v0.0.2/ImageDescriber-0.0.2-full.nupkg",
-          "digest": "sha256:f40c2166c2cfc79169c92fb52659d0712b1df7d02f028573cdff28e142500694"
-        },
-        {
-          "name": "ImageDescriber-win-Portable.zip",
-          "size": 42537827,
-          "url": "https://github.com/kreaton/ImageDescriber/releases/download/v0.0.2/ImageDescriber-win-Portable.zip",
-          "digest": "sha256:a4635950b708dc1e53a9f3d36054f4334bd6cbc6e08b8f25526f4dbde7a7e99e"
-        },
-        {
-          "name": "ImageDescriber-win-Setup.exe",
-          "size": 51050744,
-          "url": "https://github.com/kreaton/ImageDescriber/releases/download/v0.0.2/ImageDescriber-win-Setup.exe",
-          "digest": "sha256:1458a5d08064799f106b6e44c5d988046674fa28323b56b7bcec86229566de98"
-        },
-        {
-          "name": "RELEASES",
-          "size": 84,
-          "url": "https://github.com/kreaton/ImageDescriber/releases/download/v0.0.2/RELEASES",
-          "digest": "sha256:bcaa122067e614624cb021937e3e7d2fb11481c1b36479cd661da56f4f3ed497"
-        },
-        {
-          "name": "releases.win.json",
-          "size": 511,
-          "url": "https://github.com/kreaton/ImageDescriber/releases/download/v0.0.2/releases.win.json",
-          "digest": "sha256:74823bdae3f7bc3687954abfae1b48ded018351ac57595e10c661c2e294938ff"
         }
       ]
     },
