@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-22T13:39:24.630Z",
+  "generated": "2026-12-23T04:23:27.758Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -384,45 +384,45 @@
       "description": "Clean up a pile of photos fast: page through thumbnails of a whole folder tree, and delete, move or copy with one key. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/ImageLightBox",
-      "tag": "v1.0.19",
+      "tag": "v1.0.20",
       "prerelease": false,
-      "published": "2026-12-14T09:03:05Z",
+      "published": "2026-12-22T16:46:31Z",
       "assets": [
         {
-          "name": "ImageLightBox-1.0.19-delta.nupkg",
-          "size": 93863,
-          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.19/ImageLightBox-1.0.19-delta.nupkg",
-          "digest": "sha256:d2af33e1ffae9bf007b58fb62c584f2fa630b6996283599c0bf313ca270a4a35"
+          "name": "ImageLightBox-1.0.20-delta.nupkg",
+          "size": 86486,
+          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.20/ImageLightBox-1.0.20-delta.nupkg",
+          "digest": "sha256:d1b1cc6fee2ace9cdfcaa05f09e48e7481e2309e68586a9e3a6d07dccdc58ca6"
         },
         {
-          "name": "ImageLightBox-1.0.19-full.nupkg",
-          "size": 23400501,
-          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.19/ImageLightBox-1.0.19-full.nupkg",
-          "digest": "sha256:cbea4bdfe3748985fe17ef151445c2f639e532add363bc243feb675863bd7b91"
+          "name": "ImageLightBox-1.0.20-full.nupkg",
+          "size": 23401870,
+          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.20/ImageLightBox-1.0.20-full.nupkg",
+          "digest": "sha256:b0cf0c6afd5d1f7499a20c98a51ff7c4520efe0c1ee0f0d0318c341c9d1ad0af"
         },
         {
           "name": "ImageLightBox-win-Portable.zip",
-          "size": 23362076,
-          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.19/ImageLightBox-win-Portable.zip",
-          "digest": "sha256:f6fb20138da8c0ac7edcd40df019d35bfd5b9e6d3b29688b3200b243dd731134"
+          "size": 23363445,
+          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.20/ImageLightBox-win-Portable.zip",
+          "digest": "sha256:9ec0f301b209f8fcf864fff21c619e3feeac1649ec2e17072df7f3134bd6ad8e"
         },
         {
           "name": "ImageLightBox-win-Setup.exe",
-          "size": 31871541,
-          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.19/ImageLightBox-win-Setup.exe",
-          "digest": "sha256:b6ff54cfc56dbd19dce3b9ede69b6f7e8ec2860d0200c06f6ef921f99d04cd86"
+          "size": 31872910,
+          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.20/ImageLightBox-win-Setup.exe",
+          "digest": "sha256:23ce7f8e49c68d5da2d592f7cf98b5ba1bd0edb872fa91fe45eb52f63cd58561"
         },
         {
           "name": "RELEASES",
           "size": 84,
-          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.19/RELEASES",
-          "digest": "sha256:e141ed24424804e1090a4fc26c695ae18b28e75dd04fc99702d56847621926bd"
+          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.20/RELEASES",
+          "digest": "sha256:5930144a3bdd3fc5148beb43f808866e0015b3117121f122e39b7577d514f046"
         },
         {
           "name": "releases.win.json",
           "size": 511,
-          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.19/releases.win.json",
-          "digest": "sha256:b1781c238b838df4961d7b0bc4a98a427b920b687b5433609a3ab34c047a083e"
+          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.20/releases.win.json",
+          "digest": "sha256:dd792ef4afabc79bb820aef157673ddddc4f862df3ca92de0b375569d7ef177b"
         }
       ]
     },
@@ -431,45 +431,45 @@
       "description": "Index a folder tree into a SQLite database of files, metadata and GeoNames places, then find duplicates, fix dates and extensions, and filter, copy, move and rename files from it. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/ImageManager",
-      "tag": "v2.0.0",
+      "tag": "v2.0.1",
       "prerelease": false,
-      "published": "2026-12-22T05:31:15Z",
+      "published": "2026-12-22T14:21:05Z",
       "assets": [
         {
-          "name": "ImageManager-2.0.0-delta.nupkg",
-          "size": 991922,
-          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.0/ImageManager-2.0.0-delta.nupkg",
-          "digest": "sha256:5f0519d332de7f30d703b102247ec79e8ed0a9c6aa228092b3112ee8e48dc4c8"
+          "name": "ImageManager-2.0.1-delta.nupkg",
+          "size": 183369,
+          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.1/ImageManager-2.0.1-delta.nupkg",
+          "digest": "sha256:6d4c8b091552f8bd48fc888ec8cb5870e3a4c0313160dfae2813c2ea2e434a1f"
         },
         {
-          "name": "ImageManager-2.0.0-full.nupkg",
-          "size": 20553397,
-          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.0/ImageManager-2.0.0-full.nupkg",
-          "digest": "sha256:b59ac2561d4b9716d1cc68448a0e65898a865a12bc04e996f03d7ef6f0db1435"
+          "name": "ImageManager-2.0.1-full.nupkg",
+          "size": 20555571,
+          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.1/ImageManager-2.0.1-full.nupkg",
+          "digest": "sha256:25e96b65c785c2e800f480b5395ec167da2b9890455fcc45b1dc00a232f15a16"
         },
         {
           "name": "ImageManager-win-Portable.zip",
-          "size": 20472659,
-          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.0/ImageManager-win-Portable.zip",
-          "digest": "sha256:9e153494e7a165fab621f983c9b59175475c57516a92c8ba4b2368d3a9498d0d"
+          "size": 20474833,
+          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.1/ImageManager-win-Portable.zip",
+          "digest": "sha256:3711e40a8107a3651df3b78826cc2f902ea131dc99ea1b5203a15e724a576f76"
         },
         {
           "name": "ImageManager-win-Setup.exe",
-          "size": 29066933,
-          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.0/ImageManager-win-Setup.exe",
-          "digest": "sha256:58cb67df582e33d14f5a915aae1f6a175c542eac2f218cb9e1ca93a44753b878"
+          "size": 29069107,
+          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.1/ImageManager-win-Setup.exe",
+          "digest": "sha256:beec654a768196100899eabd0373d9a15cd7b7b44df82fe85787a594d944560c"
         },
         {
           "name": "RELEASES",
           "size": 82,
-          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.0/RELEASES",
-          "digest": "sha256:e2d9a2603569f558a1dd8bdeb49cebdac31a1c8c8050952d445097ef75278a13"
+          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.1/RELEASES",
+          "digest": "sha256:d4912482ce9d915c09f3f44e310179b25a788dc9f63d627610b68e39ac0dc5d0"
         },
         {
           "name": "releases.win.json",
           "size": 504,
-          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.0/releases.win.json",
-          "digest": "sha256:feb5479c46e2538f04ff399a3f927329f9b71c92c54dfd2d12b922367fa1bca2"
+          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.1/releases.win.json",
+          "digest": "sha256:de298328af5019b7948ed8619d306b61e7df5bc2c521303567cbb5718235d2ff"
         }
       ]
     },
