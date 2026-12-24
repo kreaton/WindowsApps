@@ -1,52 +1,52 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-24T07:14:36.640Z",
+  "generated": "2026-12-24T10:08:29.569Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
       "description": "A Windows music player that plays every audio file in a folder (MP3, M4A, FLAC, WMA, WAV and more), with shuffle, crossfade, search and clean-up while you listen.",
       "language": "C#",
       "url": "https://github.com/kreaton/AudiofilePlayer",
-      "tag": "v1.1.21",
+      "tag": "v1.1.22",
       "prerelease": false,
-      "published": "2026-12-24T06:11:39Z",
+      "published": "2026-12-24T08:06:58Z",
       "assets": [
         {
-          "name": "AudiofilePlayer-1.1.21-delta.nupkg",
-          "size": 525003,
-          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.21/AudiofilePlayer-1.1.21-delta.nupkg",
-          "digest": "sha256:fab2dc69b1ce54d6892a504835e25c4d9b17195a4adad85f9ee1d61464e7dd20"
+          "name": "AudiofilePlayer-1.1.22-delta.nupkg",
+          "size": 61476,
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.22/AudiofilePlayer-1.1.22-delta.nupkg",
+          "digest": "sha256:b687704077e9d59923bbff7591899a619d1cf00feaa09529d642c966b1ee57ac"
         },
         {
-          "name": "AudiofilePlayer-1.1.21-full.nupkg",
-          "size": 10708212,
-          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.21/AudiofilePlayer-1.1.21-full.nupkg",
-          "digest": "sha256:f793d4b1d806d8ff70dec59158bda8b39a75d0f158e7f700d77185f32998fc69"
+          "name": "AudiofilePlayer-1.1.22-full.nupkg",
+          "size": 10710121,
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.22/AudiofilePlayer-1.1.22-full.nupkg",
+          "digest": "sha256:16ab30fe0d6aa98fb0bc066a60f72df097919fc4c9dc0e3c69ae8b2cf0488ce7"
         },
         {
           "name": "AudiofilePlayer-win-Portable.zip",
-          "size": 10681207,
-          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.21/AudiofilePlayer-win-Portable.zip",
-          "digest": "sha256:973a3be206ac23d8394601f5c33aef78cfb2d1d9d0d5b56d78fb25775419be1a"
+          "size": 10683116,
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.22/AudiofilePlayer-win-Portable.zip",
+          "digest": "sha256:c2a67e4502507d1028f40bbaf4ba5d9f310cc8ddc86bb68d37e05d34c6369670"
         },
         {
           "name": "AudiofilePlayer-win-Setup.exe",
-          "size": 19167476,
-          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.21/AudiofilePlayer-win-Setup.exe",
-          "digest": "sha256:a6f03f577281ccf607acc5a835a6b53005d5cfc7aa8cb7138d63a229b99d5225"
+          "size": 19169385,
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.22/AudiofilePlayer-win-Setup.exe",
+          "digest": "sha256:5925dbc635e0ab68fb2ce28773377307c31badad42e157a69bd9fb60cd631807"
         },
         {
           "name": "RELEASES",
           "size": 86,
-          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.21/RELEASES",
-          "digest": "sha256:36a5c9eeb819460f4c43ae061e395e63ab6a4d84dcf4bf9d30dd015893b3e89f"
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.22/RELEASES",
+          "digest": "sha256:2c70df176da511cfbff9cc3c39dc27111e2953d14440eb4d1b766c4da8ba354d"
         },
         {
           "name": "releases.win.json",
-          "size": 520,
-          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.21/releases.win.json",
-          "digest": "sha256:b66070768cd1dc6723a3dbd6064a699fb9627a69497bee6fa015d5c704bcc3f1"
+          "size": 519,
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.22/releases.win.json",
+          "digest": "sha256:0ff40656e3a0f9ed46aead9a456264657f25b5daa31204d81a7deaa96b3acffc"
         }
       ]
     },
@@ -1036,45 +1036,45 @@
       "description": "A vector editor for logos and icons, for Windows: shapes, text, emoji and pen paths, saved as SVG and exported as PNG, .ico or a set of app-icon sizes.",
       "language": "C#",
       "url": "https://github.com/kreaton/Vectorite",
-      "tag": "v1.0.2",
+      "tag": "v1.0.3",
       "prerelease": false,
-      "published": "2026-12-24T05:59:32Z",
+      "published": "2026-12-24T08:52:25Z",
       "assets": [
         {
           "name": "RELEASES",
           "size": 79,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.2/RELEASES",
-          "digest": "sha256:1d0d63fed9dc1d49631af6bd4eea590a775689430ba71e380edd70fe739070d6"
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.3/RELEASES",
+          "digest": "sha256:250c8ea06bdd06d2a4390745f535a5ab36ca0c5b8a2dd5717c76d3b865ff1acb"
         },
         {
           "name": "releases.win.json",
           "size": 491,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.2/releases.win.json",
-          "digest": "sha256:904989eefbef883ddfbf47cf769ece2215e7c621bd7dbe7c4bbe77261d55d14d"
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.3/releases.win.json",
+          "digest": "sha256:6a9ef7e810a0edce910e6162e3fa891b9025e7873da8685cfb5ce08117b8ef01"
         },
         {
-          "name": "Vectorite-1.0.2-delta.nupkg",
-          "size": 60213,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.2/Vectorite-1.0.2-delta.nupkg",
-          "digest": "sha256:9cf0b50c0c8f50a82a4ba662c56d8d5471eaf8e33cc98f360378bd7011a0f9b3"
+          "name": "Vectorite-1.0.3-delta.nupkg",
+          "size": 62599,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.3/Vectorite-1.0.3-delta.nupkg",
+          "digest": "sha256:ec6fe57cbdce01c81e570875eb174ce3d38b634b9e87f279b8f885f689194002"
         },
         {
-          "name": "Vectorite-1.0.2-full.nupkg",
-          "size": 12058524,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.2/Vectorite-1.0.2-full.nupkg",
-          "digest": "sha256:61d51f9ab75f0143db0213b8478deebb1bb3e8649531ffa928006a8babac0f20"
+          "name": "Vectorite-1.0.3-full.nupkg",
+          "size": 12060212,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.3/Vectorite-1.0.3-full.nupkg",
+          "digest": "sha256:249be1d84793cfbbec7a8ebca6984b01800d0475aec691a9b61ef9c7c68765bf"
         },
         {
           "name": "Vectorite-win-Portable.zip",
-          "size": 12031455,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.2/Vectorite-win-Portable.zip",
-          "digest": "sha256:538df3e6912d8c76c67135f80aced916f9d8569ca4b88406e61101a3b5d1972d"
+          "size": 12033142,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.3/Vectorite-win-Portable.zip",
+          "digest": "sha256:f523aacc99976f8a99282319ecc38d31ab86000d2ddb77ef3a0209aec7ed78ba"
         },
         {
           "name": "Vectorite-win-Setup.exe",
-          "size": 20518300,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.2/Vectorite-win-Setup.exe",
-          "digest": "sha256:a89f82490b1a0a1630f57f616119dd6d4c66df7a3e73ed07a84a0ece3e6ec5b9"
+          "size": 20519988,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.3/Vectorite-win-Setup.exe",
+          "digest": "sha256:6f102070c0602436121f5b91fd655ab68ea73dca9764f73516b3919b33d385c5"
         }
       ]
     },
