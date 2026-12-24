@@ -1,52 +1,52 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-23T04:23:27.758Z",
+  "generated": "2026-12-24T04:23:15.547Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
       "description": "A Windows music player that plays every audio file in a folder (MP3, M4A, FLAC, WMA, WAV and more), with shuffle, crossfade, search and clean-up while you listen.",
       "language": "C#",
       "url": "https://github.com/kreaton/AudiofilePlayer",
-      "tag": "v1.1.12",
+      "tag": "v1.1.17",
       "prerelease": false,
-      "published": "2026-12-04T06:32:51Z",
+      "published": "2026-12-23T21:01:09Z",
       "assets": [
         {
-          "name": "AudiofilePlayer-1.1.12-delta.nupkg",
-          "size": 101272,
-          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.12/AudiofilePlayer-1.1.12-delta.nupkg",
-          "digest": "sha256:d37b740a0c0bdcd4c774c7a99503a915e071f3ccaa014aef78e89d49eae341dc"
+          "name": "AudiofilePlayer-1.1.17-delta.nupkg",
+          "size": 57556,
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.17/AudiofilePlayer-1.1.17-delta.nupkg",
+          "digest": "sha256:99d2eae4551a03e2ae781ba3583c472bf45695418858ee837f4baf312a788fff"
         },
         {
-          "name": "AudiofilePlayer-1.1.12-full.nupkg",
-          "size": 10433112,
-          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.12/AudiofilePlayer-1.1.12-full.nupkg",
-          "digest": "sha256:97f6ce9431b3ba94469b1d7709c3d0cc237f0dd39ab3b711aefd0b423405836d"
+          "name": "AudiofilePlayer-1.1.17-full.nupkg",
+          "size": 10437946,
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.17/AudiofilePlayer-1.1.17-full.nupkg",
+          "digest": "sha256:4c66d1b4d2c60def40e8f818b0782ad7a359987d86e80adb766e8cb18214a0ca"
         },
         {
           "name": "AudiofilePlayer-win-Portable.zip",
-          "size": 10406107,
-          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.12/AudiofilePlayer-win-Portable.zip",
-          "digest": "sha256:2c08fce4b44a9832ef9c83010a598bf9c4024f62ac39d7ce20f4c69826a6e30c"
+          "size": 10410941,
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.17/AudiofilePlayer-win-Portable.zip",
+          "digest": "sha256:ea637ea80e6201b3ee1397b124893aaada110029c0222cf9ff3d14a89e457366"
         },
         {
           "name": "AudiofilePlayer-win-Setup.exe",
-          "size": 18892376,
-          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.12/AudiofilePlayer-win-Setup.exe",
-          "digest": "sha256:a54141dc74d26be4253debc0b03113fc0b777f3c58dd06d410f5a89134d6a7fc"
+          "size": 18897210,
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.17/AudiofilePlayer-win-Setup.exe",
+          "digest": "sha256:14044aa6f0b792b481f396063b21243c609b0e06d8f7b4b51353920af22712f0"
         },
         {
           "name": "RELEASES",
           "size": 86,
-          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.12/RELEASES",
-          "digest": "sha256:f97b189fb10c35f6486259490f83472903b830d76ef192ddb53c7358412c3a68"
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.17/RELEASES",
+          "digest": "sha256:7b89274c08b6d3d0cba9b07e2b172e749a33e6e3d86ae12ad6542d133394ed2f"
         },
         {
           "name": "releases.win.json",
-          "size": 520,
-          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.12/releases.win.json",
-          "digest": "sha256:df51c6c79367f29a3eabb72631aedbed9879c0dbe3da6e77388f263a035acc78"
+          "size": 519,
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.17/releases.win.json",
+          "digest": "sha256:4db62912f11b5cd72df2cd4b2f8dd8786d823c4304253345d44528d21f81e731"
         }
       ]
     },
@@ -384,45 +384,45 @@
       "description": "Clean up a pile of photos fast: page through thumbnails of a whole folder tree, and delete, move or copy with one key. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/ImageLightBox",
-      "tag": "v1.0.20",
+      "tag": "v1.0.21",
       "prerelease": false,
-      "published": "2026-12-22T16:46:31Z",
+      "published": "2026-12-23T20:37:11Z",
       "assets": [
         {
-          "name": "ImageLightBox-1.0.20-delta.nupkg",
-          "size": 86486,
-          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.20/ImageLightBox-1.0.20-delta.nupkg",
-          "digest": "sha256:d1b1cc6fee2ace9cdfcaa05f09e48e7481e2309e68586a9e3a6d07dccdc58ca6"
+          "name": "ImageLightBox-1.0.21-delta.nupkg",
+          "size": 121628,
+          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.21/ImageLightBox-1.0.21-delta.nupkg",
+          "digest": "sha256:3568401bb4143a4d0fea860ee07f94c2b436ad7e7bfe5a6754a1e0af762512bc"
         },
         {
-          "name": "ImageLightBox-1.0.20-full.nupkg",
-          "size": 23401870,
-          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.20/ImageLightBox-1.0.20-full.nupkg",
-          "digest": "sha256:b0cf0c6afd5d1f7499a20c98a51ff7c4520efe0c1ee0f0d0318c341c9d1ad0af"
+          "name": "ImageLightBox-1.0.21-full.nupkg",
+          "size": 23407698,
+          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.21/ImageLightBox-1.0.21-full.nupkg",
+          "digest": "sha256:d71d271d2df7b869356ea8b94c70ff10e4fe8aab7871fa38239a0c61e9c58406"
         },
         {
           "name": "ImageLightBox-win-Portable.zip",
-          "size": 23363445,
-          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.20/ImageLightBox-win-Portable.zip",
-          "digest": "sha256:9ec0f301b209f8fcf864fff21c619e3feeac1649ec2e17072df7f3134bd6ad8e"
+          "size": 23369273,
+          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.21/ImageLightBox-win-Portable.zip",
+          "digest": "sha256:d8d845985c7abb01c9a88393d3e019a7be2c1676674ccc55fe5db43f39efce33"
         },
         {
           "name": "ImageLightBox-win-Setup.exe",
-          "size": 31872910,
-          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.20/ImageLightBox-win-Setup.exe",
-          "digest": "sha256:23ce7f8e49c68d5da2d592f7cf98b5ba1bd0edb872fa91fe45eb52f63cd58561"
+          "size": 31878738,
+          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.21/ImageLightBox-win-Setup.exe",
+          "digest": "sha256:9830dd140a217eb6bbedaf56b09d95ae351c1364b69a8a3fcfedf9389e240d76"
         },
         {
           "name": "RELEASES",
           "size": 84,
-          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.20/RELEASES",
-          "digest": "sha256:5930144a3bdd3fc5148beb43f808866e0015b3117121f122e39b7577d514f046"
+          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.21/RELEASES",
+          "digest": "sha256:433302a3089991a2c2a2f992685ba9b163754d9295dd6b661785c4149c7324fd"
         },
         {
           "name": "releases.win.json",
-          "size": 511,
-          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.20/releases.win.json",
-          "digest": "sha256:dd792ef4afabc79bb820aef157673ddddc4f862df3ca92de0b375569d7ef177b"
+          "size": 512,
+          "url": "https://github.com/kreaton/ImageLightBox/releases/download/v1.0.21/releases.win.json",
+          "digest": "sha256:b9cfbff91f63fffcaa5bfd926d68442d5974dd182111aec674882031be02c1e8"
         }
       ]
     },
@@ -431,45 +431,45 @@
       "description": "Index a folder tree into a SQLite database of files, metadata and GeoNames places, then find duplicates, fix dates and extensions, and filter, copy, move and rename files from it. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/ImageManager",
-      "tag": "v2.0.1",
+      "tag": "v2.0.8",
       "prerelease": false,
-      "published": "2026-12-22T14:21:05Z",
+      "published": "2026-12-23T21:01:08Z",
       "assets": [
         {
-          "name": "ImageManager-2.0.1-delta.nupkg",
-          "size": 183369,
-          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.1/ImageManager-2.0.1-delta.nupkg",
-          "digest": "sha256:6d4c8b091552f8bd48fc888ec8cb5870e3a4c0313160dfae2813c2ea2e434a1f"
+          "name": "ImageManager-2.0.8-delta.nupkg",
+          "size": 200836,
+          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.8/ImageManager-2.0.8-delta.nupkg",
+          "digest": "sha256:1ef86339dda4d9b0c8a0c1dc1bd95de2603b498d84453ccfe27181df39d0c751"
         },
         {
-          "name": "ImageManager-2.0.1-full.nupkg",
-          "size": 20555571,
-          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.1/ImageManager-2.0.1-full.nupkg",
-          "digest": "sha256:25e96b65c785c2e800f480b5395ec167da2b9890455fcc45b1dc00a232f15a16"
+          "name": "ImageManager-2.0.8-full.nupkg",
+          "size": 20575827,
+          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.8/ImageManager-2.0.8-full.nupkg",
+          "digest": "sha256:ce1f1b43213a60a2420a9971dd668dae174978cdf4aeb12c6cd93ccd794f207f"
         },
         {
           "name": "ImageManager-win-Portable.zip",
-          "size": 20474833,
-          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.1/ImageManager-win-Portable.zip",
-          "digest": "sha256:3711e40a8107a3651df3b78826cc2f902ea131dc99ea1b5203a15e724a576f76"
+          "size": 20495088,
+          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.8/ImageManager-win-Portable.zip",
+          "digest": "sha256:6b76ec84e15e4168fed21ae1e53de7225e93e2154bc0b7769516b041c95b384c"
         },
         {
           "name": "ImageManager-win-Setup.exe",
-          "size": 29069107,
-          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.1/ImageManager-win-Setup.exe",
-          "digest": "sha256:beec654a768196100899eabd0373d9a15cd7b7b44df82fe85787a594d944560c"
+          "size": 29089363,
+          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.8/ImageManager-win-Setup.exe",
+          "digest": "sha256:1f5f68880252427cc1926c65f1a6d7a5606c014d2dadce3701dcc4f7582f7c94"
         },
         {
           "name": "RELEASES",
           "size": 82,
-          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.1/RELEASES",
-          "digest": "sha256:d4912482ce9d915c09f3f44e310179b25a788dc9f63d627610b68e39ac0dc5d0"
+          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.8/RELEASES",
+          "digest": "sha256:6e767edf9938f372e0b9e829550e9b4489bb5728f12ac0040388588e91d78d90"
         },
         {
           "name": "releases.win.json",
           "size": 504,
-          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.1/releases.win.json",
-          "digest": "sha256:de298328af5019b7948ed8619d306b61e7df5bc2c521303567cbb5718235d2ff"
+          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.8/releases.win.json",
+          "digest": "sha256:37f28bd4cb4452ca293988b91ccef4c2790e4ed5198c1428c7863f8d28b4004e"
         }
       ]
     },
@@ -525,45 +525,45 @@
       "description": "A two-panel file manager for Windows continuing the Norton Commander tradition. WPF with modern .NET",
       "language": "C#",
       "url": "https://github.com/kreaton/KreatonCommander",
-      "tag": "v0.0.51-beta",
+      "tag": "v0.0.60-beta",
       "prerelease": true,
-      "published": "2026-12-21T06:28:39Z",
+      "published": "2026-12-23T11:00:11Z",
       "assets": [
         {
-          "name": "KreatonCommander-0.0.51-beta-delta.nupkg",
-          "size": 23993,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.51-beta/KreatonCommander-0.0.51-beta-delta.nupkg",
-          "digest": "sha256:4dbe597ff902814d12bfeb968e63fd4e97393beb11aee6afac8095e048d6c8ae"
+          "name": "KreatonCommander-0.0.60-beta-delta.nupkg",
+          "size": 126764,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.60-beta/KreatonCommander-0.0.60-beta-delta.nupkg",
+          "digest": "sha256:cf47b81e54f311a5acd9135297e050d2f663acf349eebd94e8c7ebf610f9dd87"
         },
         {
-          "name": "KreatonCommander-0.0.51-beta-full.nupkg",
-          "size": 4108304,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.51-beta/KreatonCommander-0.0.51-beta-full.nupkg",
-          "digest": "sha256:35efe4a73c57928cba5879c1fec29222fc81bccc3ea42c8ac1d38f9a849274e1"
+          "name": "KreatonCommander-0.0.60-beta-full.nupkg",
+          "size": 4139717,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.60-beta/KreatonCommander-0.0.60-beta-full.nupkg",
+          "digest": "sha256:6c77fb6398ad30520583bb19e12f393b6b76d9f4f8943588a81ba3ea5cec2326"
         },
         {
           "name": "KreatonCommander-win-Portable.zip",
-          "size": 4090812,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.51-beta/KreatonCommander-win-Portable.zip",
-          "digest": "sha256:de5f32a6161c040e601ca95cfc1919431aa21f048044867865af47c34afc63cd"
+          "size": 4122225,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.60-beta/KreatonCommander-win-Portable.zip",
+          "digest": "sha256:5382b40ab7e3b032270b8b601a53f04d928df15118792510c5653843b9c47b1e"
         },
         {
           "name": "KreatonCommander-win-Setup.exe",
-          "size": 12558864,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.51-beta/KreatonCommander-win-Setup.exe",
-          "digest": "sha256:1edf1dd0214b00f3b008d0bff89e8c9f5ae64079130844210b3dbe8d778beee2"
+          "size": 12590277,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.60-beta/KreatonCommander-win-Setup.exe",
+          "digest": "sha256:3579846ef11af1d42a5266ba11d06a8d87df65cefe6087361c126a55871bc9d0"
         },
         {
           "name": "RELEASES",
           "size": 91,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.51-beta/RELEASES",
-          "digest": "sha256:6a17651e37a3bfab195e6eaa777bafcdd7fca66ef1f60fe85f733bbb576f080a"
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.60-beta/RELEASES",
+          "digest": "sha256:4deb19fb83f5706b76c20b872b306f3ef8283b3fd634d27a2cff477805a754ce"
         },
         {
           "name": "releases.win.json",
-          "size": 542,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.51-beta/releases.win.json",
-          "digest": "sha256:f27df86bb5b70afe44614276a76513089752fc36bbf5489b24ef866c228d03da"
+          "size": 543,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.60-beta/releases.win.json",
+          "digest": "sha256:fe7341970072f15c57c87f2af7f34b4205c9932f2366d792e3d99b038351e0ad"
         }
       ]
     },
