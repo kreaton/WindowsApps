@@ -5,7 +5,8 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '17 4 * * *'      # daily, 04:17 UTC
+    # Every 6 hours, in UTC: 00:17, 06:17, 12:17 and 18:17 Danish winter time, an hour later in summer.
+    - cron: '17 5,11,17,23 * * *'
   workflow_dispatch:           # "Run workflow" button for an on-demand refresh
 permissions:
   contents: write
