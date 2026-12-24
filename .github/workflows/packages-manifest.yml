@@ -5,8 +5,9 @@ on:
   push:
     branches: [main]
   schedule:
-    # Every 6 hours, in UTC: 00:17, 06:17, 12:17 and 18:17 Danish winter time, an hour later in summer.
-    - cron: '17 5,11,17,23 * * *'
+    # 0:17, 6:17, 12:17 and 18:17 CET/CEST. Kreaton Packages mentions these hours, so change them there too.
+    - cron: '17 0,6,12,18 * * *'
+      timezone: "Europe/Copenhagen"
   workflow_dispatch:           # "Run workflow" button for an on-demand refresh
 permissions:
   contents: write
