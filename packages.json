@@ -1,52 +1,52 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-24T10:08:29.569Z",
+  "generated": "2026-12-24T11:21:41.728Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
       "description": "A Windows music player that plays every audio file in a folder (MP3, M4A, FLAC, WMA, WAV and more), with shuffle, crossfade, search and clean-up while you listen.",
       "language": "C#",
       "url": "https://github.com/kreaton/AudiofilePlayer",
-      "tag": "v1.1.22",
+      "tag": "v1.1.24",
       "prerelease": false,
-      "published": "2026-12-24T08:06:58Z",
+      "published": "2026-12-24T10:51:22Z",
       "assets": [
         {
-          "name": "AudiofilePlayer-1.1.22-delta.nupkg",
-          "size": 61476,
-          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.22/AudiofilePlayer-1.1.22-delta.nupkg",
-          "digest": "sha256:b687704077e9d59923bbff7591899a619d1cf00feaa09529d642c966b1ee57ac"
+          "name": "AudiofilePlayer-1.1.24-delta.nupkg",
+          "size": 57312,
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.24/AudiofilePlayer-1.1.24-delta.nupkg",
+          "digest": "sha256:c75cfdae2cd235e0434e763cb5cdc1c6d9acc0f2138258e7868c94d5385d48d0"
         },
         {
-          "name": "AudiofilePlayer-1.1.22-full.nupkg",
-          "size": 10710121,
-          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.22/AudiofilePlayer-1.1.22-full.nupkg",
-          "digest": "sha256:16ab30fe0d6aa98fb0bc066a60f72df097919fc4c9dc0e3c69ae8b2cf0488ce7"
+          "name": "AudiofilePlayer-1.1.24-full.nupkg",
+          "size": 10714480,
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.24/AudiofilePlayer-1.1.24-full.nupkg",
+          "digest": "sha256:86070a69f40f3467ad025381022c70667c2b3a8e24b2d1814b1fb5829755ce66"
         },
         {
           "name": "AudiofilePlayer-win-Portable.zip",
-          "size": 10683116,
-          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.22/AudiofilePlayer-win-Portable.zip",
-          "digest": "sha256:c2a67e4502507d1028f40bbaf4ba5d9f310cc8ddc86bb68d37e05d34c6369670"
+          "size": 10687475,
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.24/AudiofilePlayer-win-Portable.zip",
+          "digest": "sha256:09908f3d5711191ee18f590205b1bd4f0d6d4144f8e333e6f0b5ad8c5552a6c3"
         },
         {
           "name": "AudiofilePlayer-win-Setup.exe",
-          "size": 19169385,
-          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.22/AudiofilePlayer-win-Setup.exe",
-          "digest": "sha256:5925dbc635e0ab68fb2ce28773377307c31badad42e157a69bd9fb60cd631807"
+          "size": 19173744,
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.24/AudiofilePlayer-win-Setup.exe",
+          "digest": "sha256:4275aad7626b2ddee382c150667ac02f0dd7fc64bce4e881787247ed0bd63c90"
         },
         {
           "name": "RELEASES",
           "size": 86,
-          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.22/RELEASES",
-          "digest": "sha256:2c70df176da511cfbff9cc3c39dc27111e2953d14440eb4d1b766c4da8ba354d"
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.24/RELEASES",
+          "digest": "sha256:ebc8b1b743a91a01e7075cd4c578e20f5ace7e80ecb04c77f5b4ff56a45b5ed7"
         },
         {
           "name": "releases.win.json",
           "size": 519,
-          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.22/releases.win.json",
-          "digest": "sha256:0ff40656e3a0f9ed46aead9a456264657f25b5daa31204d81a7deaa96b3acffc"
+          "url": "https://github.com/kreaton/AudiofilePlayer/releases/download/v1.1.24/releases.win.json",
+          "digest": "sha256:a4263336f4d4c319a5548e4a141e597a787bbbea10b65811a32c85513331055b"
         }
       ]
     },
