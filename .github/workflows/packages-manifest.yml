@@ -1,5 +1,5 @@
 # Rebuilds packages.json from the latest releases of all public kreaton repos, with tools/generate-packages.mjs,
-# and commits it only if it changed. Its own commit uses GITHUB_TOKEN, so it doesn't start the workflow again.
+# and commits it every time: its "generated" time is shown in Kreaton Packages. Its own commit uses GITHUB_TOKEN, so it doesn't start the workflow again.
 name: packages-manifest
 on:
   push:
@@ -22,15 +22,11 @@ jobs:
           OWNER: ${{ github.repository_owner }}
           OUT: packages.json
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Commit if changed
+      - name: Commit
         run: |
-          if [ -n "$(git status --porcelain packages.json)" ]; then
-            git config user.name  "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add packages.json
-            git commit -m "Update packages.json"
-            git pull --rebase --quiet
-            git push
-          else
-            echo "packages.json unchanged"
-          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add packages.json
+          git commit -m "Update packages.json"
+          git pull --rebase --quiet
+          git push

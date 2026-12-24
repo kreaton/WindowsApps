@@ -62,18 +62,11 @@ export async function generate({ owner, token, outPath, fetchImpl = fetch, log =
   await Promise.all(Array.from({ length: 5 }, worker));
   packages.sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
 
-  // 3) only touch the file when something really changed (no daily noise commits)
-  let previous = null;
-  try { previous = JSON.parse(fs.readFileSync(outPath, 'utf8')); } catch { /* first run */ }
-  if (previous && JSON.stringify(previous.packages) === JSON.stringify(packages) && previous.owner === owner) {
-    log(`unchanged (${packages.length} packages)`);
-    return { changed: false, count: packages.length };
-  }
-
+  // 3) always write it: "generated" tells Kreaton Packages when the list was last rebuilt
   const manifest = { schema: 1, owner, generated: new Date().toISOString(), packages };
   fs.writeFileSync(outPath, JSON.stringify(manifest, null, 2) + '\n');
   log(`wrote ${outPath} with ${packages.length} packages`);
-  return { changed: true, count: packages.length };
+  return { count: packages.length };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
