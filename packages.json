@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-25T05:22:40.051Z",
+  "generated": "2026-12-25T08:25:16.752Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -427,10 +427,10 @@
       ]
     },
     {
-      "name": "ImageManager",
+      "name": "ImageOrganizer",
       "description": "Index a folder tree into a SQLite database of files, metadata and GeoNames places, then find duplicates, fix dates and extensions, and filter, copy, move and rename files from it. For Windows.",
       "language": "C#",
-      "url": "https://github.com/kreaton/ImageManager",
+      "url": "https://github.com/kreaton/ImageOrganizer",
       "tag": "v2.0.12",
       "prerelease": false,
       "published": "2026-12-24T06:03:07Z",
@@ -438,37 +438,37 @@
         {
           "name": "ImageManager-2.0.12-delta.nupkg",
           "size": 205885,
-          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.12/ImageManager-2.0.12-delta.nupkg",
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v2.0.12/ImageManager-2.0.12-delta.nupkg",
           "digest": "sha256:5a8eb7e56ae696865ce76beea5e58450e5592b28154195a9e2121991a3b5a004"
         },
         {
           "name": "ImageManager-2.0.12-full.nupkg",
           "size": 20577826,
-          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.12/ImageManager-2.0.12-full.nupkg",
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v2.0.12/ImageManager-2.0.12-full.nupkg",
           "digest": "sha256:0a2ec55a77e8400ddcfeee781465d4c9d4f08d3af97571de1b21578804dd21b0"
         },
         {
           "name": "ImageManager-win-Portable.zip",
           "size": 20497087,
-          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.12/ImageManager-win-Portable.zip",
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v2.0.12/ImageManager-win-Portable.zip",
           "digest": "sha256:f4f96be9746fad0f5e82d3064edab158ff2e17aee0ecb2dd26f3fea2f89d90dc"
         },
         {
           "name": "ImageManager-win-Setup.exe",
           "size": 29091362,
-          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.12/ImageManager-win-Setup.exe",
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v2.0.12/ImageManager-win-Setup.exe",
           "digest": "sha256:5d11c54b453edfbe73794cd4597c77c6e3fa78eb5b78c937610ed3133feff791"
         },
         {
           "name": "RELEASES",
           "size": 83,
-          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.12/RELEASES",
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v2.0.12/RELEASES",
           "digest": "sha256:f70867931807af612cb1f82dabe81e89636fb3a8057e7497043707fddb11c30c"
         },
         {
           "name": "releases.win.json",
           "size": 508,
-          "url": "https://github.com/kreaton/ImageManager/releases/download/v2.0.12/releases.win.json",
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v2.0.12/releases.win.json",
           "digest": "sha256:42577c7cad65e8fdb44872775d327d76c23f2b7968a779283b435e8a7114b514"
         }
       ]
