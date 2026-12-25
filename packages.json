@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-25T17:21:23.081Z",
+  "generated": "2026-12-25T18:42:57.667Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -525,45 +525,45 @@
       "description": "A two-panel file manager for Windows continuing the Norton Commander tradition. WPF with modern .NET",
       "language": "C#",
       "url": "https://github.com/kreaton/KreatonCommander",
-      "tag": "v0.0.61-beta",
+      "tag": "v0.0.62-beta",
       "prerelease": true,
-      "published": "2026-12-24T06:12:45Z",
+      "published": "2026-12-25T18:07:27Z",
       "assets": [
         {
-          "name": "KreatonCommander-0.0.61-beta-delta.nupkg",
-          "size": 121266,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.61-beta/KreatonCommander-0.0.61-beta-delta.nupkg",
-          "digest": "sha256:7a3a7fc81fcac5963e94393de4101995d008af75f9343ffe787f421ddb2a6a5c"
+          "name": "KreatonCommander-0.0.62-beta-delta.nupkg",
+          "size": 156671,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.62-beta/KreatonCommander-0.0.62-beta-delta.nupkg",
+          "digest": "sha256:34e37364fef999c4342f4405702b444df207607c575bfbbb62b45db58992639e"
         },
         {
-          "name": "KreatonCommander-0.0.61-beta-full.nupkg",
-          "size": 4139986,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.61-beta/KreatonCommander-0.0.61-beta-full.nupkg",
-          "digest": "sha256:817516cda898d9bd3aa01b2c1d690e320539f5e2258e9b379fc63a26a5e0c441"
+          "name": "KreatonCommander-0.0.62-beta-full.nupkg",
+          "size": 4156537,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.62-beta/KreatonCommander-0.0.62-beta-full.nupkg",
+          "digest": "sha256:e0b597c48cb860597a5bf226b89938db5e42ef49bd5785ed51cbcc1d5329d888"
         },
         {
           "name": "KreatonCommander-win-Portable.zip",
-          "size": 4122494,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.61-beta/KreatonCommander-win-Portable.zip",
-          "digest": "sha256:1cfd26115099c58fed6d84f515895a94aefa00c156c7143d1369c1ca7a6e4dcf"
+          "size": 4139045,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.62-beta/KreatonCommander-win-Portable.zip",
+          "digest": "sha256:3d6be7cc1df60958033c0e19b7f08bd77d984bc9f218f28e6431809fcf017279"
         },
         {
           "name": "KreatonCommander-win-Setup.exe",
-          "size": 12590546,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.61-beta/KreatonCommander-win-Setup.exe",
-          "digest": "sha256:6b6cda7dd185f64fa7cabdf1c7a117fe302c146440b796739b11f8d0732dd1a7"
+          "size": 12607097,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.62-beta/KreatonCommander-win-Setup.exe",
+          "digest": "sha256:7063cd0151eb782f0e5a6ac57edde3ab491fae7a47aa937df3d50f8b2d146e76"
         },
         {
           "name": "RELEASES",
           "size": 91,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.61-beta/RELEASES",
-          "digest": "sha256:40db6f9e1e00f0af18f28f55aa2b91571085ef073547ada4dbfc36e65a3e2392"
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.62-beta/RELEASES",
+          "digest": "sha256:5a62cb8821db2312868613aa7efa794ccfa5e2a6defbe359e0028f13c9c6f431"
         },
         {
           "name": "releases.win.json",
           "size": 543,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.61-beta/releases.win.json",
-          "digest": "sha256:1f97aa2d7506e269af10d74e9a2405cd683deb447b9f310fc7757156be28b518"
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.62-beta/releases.win.json",
+          "digest": "sha256:89b7485135a8cddcb1dab67cb7bb9660417ffa031e8f96c8a1e985ba532bedb8"
         }
       ]
     },
