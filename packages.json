@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-25T08:25:16.752Z",
+  "generated": "2026-12-25T08:59:16.671Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -431,45 +431,45 @@
       "description": "Index a folder tree into a SQLite database of files, metadata and GeoNames places, then find duplicates, fix dates and extensions, and filter, copy, move and rename files from it. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/ImageOrganizer",
-      "tag": "v2.0.12",
+      "tag": "v3.0.0",
       "prerelease": false,
-      "published": "2026-12-24T06:03:07Z",
+      "published": "2026-12-25T08:26:51Z",
       "assets": [
         {
-          "name": "ImageManager-2.0.12-delta.nupkg",
-          "size": 205885,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v2.0.12/ImageManager-2.0.12-delta.nupkg",
-          "digest": "sha256:5a8eb7e56ae696865ce76beea5e58450e5592b28154195a9e2121991a3b5a004"
+          "name": "ImageOrganizer-3.0.0-delta.nupkg",
+          "size": 1019647,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.0/ImageOrganizer-3.0.0-delta.nupkg",
+          "digest": "sha256:ff16a8f8550c01ce31a357819534250d26161fceff0bbb9d85ecc9faff5f7bc5"
         },
         {
-          "name": "ImageManager-2.0.12-full.nupkg",
-          "size": 20577826,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v2.0.12/ImageManager-2.0.12-full.nupkg",
-          "digest": "sha256:0a2ec55a77e8400ddcfeee781465d4c9d4f08d3af97571de1b21578804dd21b0"
+          "name": "ImageOrganizer-3.0.0-full.nupkg",
+          "size": 20583347,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.0/ImageOrganizer-3.0.0-full.nupkg",
+          "digest": "sha256:6c12601d0c734770535b332620b2e740c2fbf9d16dfb96f9acdddee6af285288"
         },
         {
-          "name": "ImageManager-win-Portable.zip",
-          "size": 20497087,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v2.0.12/ImageManager-win-Portable.zip",
-          "digest": "sha256:f4f96be9746fad0f5e82d3064edab158ff2e17aee0ecb2dd26f3fea2f89d90dc"
+          "name": "ImageOrganizer-win-Portable.zip",
+          "size": 20502601,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.0/ImageOrganizer-win-Portable.zip",
+          "digest": "sha256:14d2ec370c78af4140eb8f98dd939a8582823dbf72939e0e2fb0ef5448e34ba5"
         },
         {
-          "name": "ImageManager-win-Setup.exe",
-          "size": 29091362,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v2.0.12/ImageManager-win-Setup.exe",
-          "digest": "sha256:5d11c54b453edfbe73794cd4597c77c6e3fa78eb5b78c937610ed3133feff791"
+          "name": "ImageOrganizer-win-Setup.exe",
+          "size": 29096883,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.0/ImageOrganizer-win-Setup.exe",
+          "digest": "sha256:6a63b4f430c01a6e36c2cb0c2e92a63922bfdb8aaf0bdbee3829b78b70c4f9b0"
         },
         {
           "name": "RELEASES",
-          "size": 83,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v2.0.12/RELEASES",
-          "digest": "sha256:f70867931807af612cb1f82dabe81e89636fb3a8057e7497043707fddb11c30c"
+          "size": 84,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.0/RELEASES",
+          "digest": "sha256:db92642582258457613dd8a221ea75536f995448f0d7792f7d9e1061c87db1c2"
         },
         {
           "name": "releases.win.json",
-          "size": 508,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v2.0.12/releases.win.json",
-          "digest": "sha256:42577c7cad65e8fdb44872775d327d76c23f2b7968a779283b435e8a7114b514"
+          "size": 513,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.0/releases.win.json",
+          "digest": "sha256:a36db491186f4a0c1c0073257e9bf658927895313e745f289a59e0618601698c"
         }
       ]
     },
