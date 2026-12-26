@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-26T11:21:18.130Z",
+  "generated": "2026-12-26T16:27:23.709Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -213,45 +213,63 @@
       "description": "A text editor for your PC that looks and works like ISPF Edit and XEDIT on an IBM 3270 terminal. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/Edit3270",
-      "tag": "v1.0.4",
+      "tag": "v1.0.5",
       "prerelease": false,
-      "published": "2026-12-26T09:27:20Z",
+      "published": "2026-12-26T16:26:45Z",
       "assets": [
         {
-          "name": "Edit3270-1.0.4-delta.nupkg",
-          "size": 112088,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.4/Edit3270-1.0.4-delta.nupkg",
-          "digest": "sha256:3a908270849af65104d938e37bf32bdfaafd376d738daaaa18efb0252daef595"
+          "name": "Edit3270-1.0.5-delta.nupkg",
+          "size": 105381,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.5/Edit3270-1.0.5-delta.nupkg",
+          "digest": "sha256:950fa600fb1df2cf86835403d73c8dc805d5ddbd339dfdbd14e2be92b29417a0"
         },
         {
-          "name": "Edit3270-1.0.4-full.nupkg",
-          "size": 15055653,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.4/Edit3270-1.0.4-full.nupkg",
-          "digest": "sha256:0a6fd012f133908164cc01a419e844b387b9d76d1bd9f27c101dd59215694a42"
+          "name": "Edit3270-1.0.5-full.nupkg",
+          "size": 15056119,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.5/Edit3270-1.0.5-full.nupkg",
+          "digest": "sha256:507f65e9583f721863be7a8bed004ce67afdcf3cc5ecd26c56ad599ed213092a"
+        },
+        {
+          "name": "Edit3270-1.0.5-linux-full.nupkg",
+          "size": 50390616,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.5/Edit3270-1.0.5-linux-full.nupkg",
+          "digest": "sha256:1b1c71ef114d1d6938a95b9a3a2118f3c38891e0c718572befc7027ac147a657"
         },
         {
           "name": "Edit3270-win-Portable.zip",
-          "size": 15004690,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.4/Edit3270-win-Portable.zip",
-          "digest": "sha256:2389e8c64547da1ff1d651f438b7a4290cff9b3c09a25e9224b775745dbbe636"
+          "size": 15005155,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.5/Edit3270-win-Portable.zip",
+          "digest": "sha256:055defad516d7b2746573c8f2161d407fe089f344b6e3ad5686997f8057992da"
         },
         {
           "name": "Edit3270-win-Setup.exe",
-          "size": 23538981,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.4/Edit3270-win-Setup.exe",
-          "digest": "sha256:f7a52dcb221a4f47382f6b402dbd724ebb99644a1c9d34a2108698d78a484dc6"
+          "size": 23539447,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.5/Edit3270-win-Setup.exe",
+          "digest": "sha256:d8bb30e9856da9906ba0130013a904eebc7b607487a9b68f502738bae8104e50"
+        },
+        {
+          "name": "Edit3270.AppImage",
+          "size": 51050858,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.5/Edit3270.AppImage",
+          "digest": "sha256:4bdd43102dc7aa5847f976cb14aea1dcc6d8879b6dd692ca986bf854ab128682"
         },
         {
           "name": "RELEASES",
           "size": 78,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.4/RELEASES",
-          "digest": "sha256:541cd87f74d7c1caf22212aff38f846def7a493fd191cc753dfdaa6689663f7f"
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.5/RELEASES",
+          "digest": "sha256:e4de5ee4e9c006e404e606cc00ecd9c9f8af6392e3e15a6238b071d9fb67a5de"
+        },
+        {
+          "name": "releases.linux.json",
+          "size": 256,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.5/releases.linux.json",
+          "digest": "sha256:43ae4e6e3403cc5280146dc04f7828ed9637b76692565e819becea75b2c89eda"
         },
         {
           "name": "releases.win.json",
           "size": 488,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.4/releases.win.json",
-          "digest": "sha256:07530378e1c48cad093085d548c2f2b35d776079113426e67fe1f6e6944de3e4"
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.5/releases.win.json",
+          "digest": "sha256:2fcd96508087cbbcf1f6cd68717824a38fd0205b872cc5cd6480d2a99bec7550"
         }
       ]
     },
@@ -495,45 +513,45 @@
       "description": "Index a folder tree into a SQLite database of files, metadata and GeoNames places, then find duplicates, fix dates and extensions, and filter, copy, move and rename files from it. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/ImageOrganizer",
-      "tag": "v3.0.4",
+      "tag": "v3.0.6",
       "prerelease": false,
-      "published": "2026-12-26T06:58:32Z",
+      "published": "2026-12-26T16:25:23Z",
       "assets": [
         {
-          "name": "ImageOrganizer-3.0.4-delta.nupkg",
-          "size": 159172,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.4/ImageOrganizer-3.0.4-delta.nupkg",
-          "digest": "sha256:082650eade7487d2643c2400475858f7469f2069f669a64609c377c64fcf5147"
+          "name": "ImageOrganizer-3.0.6-delta.nupkg",
+          "size": 160657,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.6/ImageOrganizer-3.0.6-delta.nupkg",
+          "digest": "sha256:78bf8c13dcba78e5820ba7389123e5d97c48539de7e44183da875d8e0d6114f2"
         },
         {
-          "name": "ImageOrganizer-3.0.4-full.nupkg",
-          "size": 20628264,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.4/ImageOrganizer-3.0.4-full.nupkg",
-          "digest": "sha256:64fdfa601c5601edc36552c9e3d9f02938dd914b9fbad56337c58eb2584adce8"
+          "name": "ImageOrganizer-3.0.6-full.nupkg",
+          "size": 20646855,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.6/ImageOrganizer-3.0.6-full.nupkg",
+          "digest": "sha256:1cd8f80f2f703951833837dc718f8e2291f7853fa5e5288bda3d4fb6b8911221"
         },
         {
           "name": "ImageOrganizer-win-Portable.zip",
-          "size": 20547517,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.4/ImageOrganizer-win-Portable.zip",
-          "digest": "sha256:554126789d9d98ee501ee27173b6c73cb6b31651a0ca4c29a7d11e93db11f8f9"
+          "size": 20566109,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.6/ImageOrganizer-win-Portable.zip",
+          "digest": "sha256:ed98a6e362bd62d836fbd93a6c7f025e0161926ab393e97acc47a3dc59821d79"
         },
         {
           "name": "ImageOrganizer-win-Setup.exe",
-          "size": 29141800,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.4/ImageOrganizer-win-Setup.exe",
-          "digest": "sha256:931a8dd136657cd7a638da071131bba5bcda342279d3efcf550066655bcc831f"
+          "size": 29160391,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.6/ImageOrganizer-win-Setup.exe",
+          "digest": "sha256:1d9e809b43d2daf3db2e9e8a076dc7750cf74ca6c563deb0072f052e98db84de"
         },
         {
           "name": "RELEASES",
           "size": 84,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.4/RELEASES",
-          "digest": "sha256:a2b5b4c02eca7e1ab675bcbf5e21ae630f9d907cac79e7b4e9c823713209a31d"
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.6/RELEASES",
+          "digest": "sha256:4f855f45e0377a35a9e7bf108be246c1b9f9ab7244291b43e169f56e9b71c7bc"
         },
         {
           "name": "releases.win.json",
           "size": 512,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.4/releases.win.json",
-          "digest": "sha256:a380e6bcd938ae19df16c38eee2069454fd63e4373091a66e8773a2d716c7985"
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.6/releases.win.json",
+          "digest": "sha256:f3e8df1863a3ed421d889d1c64fc5b120435bf6fbcf2adf8e0da0509bd4f8793"
         }
       ]
     },
