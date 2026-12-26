@@ -17,6 +17,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # The newest main, not the commit that started the run: a run that waited for another one
+          # would otherwise conflict with the packages.json that one has just committed.
+          ref: main
       - name: Generate packages.json
         run: node tools/generate-packages.mjs
         env:
