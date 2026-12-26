@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-26T08:56:39.155Z",
+  "generated": "2026-12-26T09:11:44.847Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -196,45 +196,45 @@
       "description": "A text editor for your PC that looks and works like ISPF Edit and XEDIT on an IBM 3270 terminal. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/Edit3270",
-      "tag": "v1.0.1",
+      "tag": "v1.0.2",
       "prerelease": false,
-      "published": "2026-12-26T08:49:54Z",
+      "published": "2026-12-26T09:11:00Z",
       "assets": [
         {
-          "name": "Edit3270-1.0.1-delta.nupkg",
-          "size": 101585,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.1/Edit3270-1.0.1-delta.nupkg",
-          "digest": "sha256:e6e31665e349f6a82f4528986843fd4b7217ae4c933a02ee617fe5a8ff4828de"
+          "name": "Edit3270-1.0.2-delta.nupkg",
+          "size": 90226,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.2/Edit3270-1.0.2-delta.nupkg",
+          "digest": "sha256:6f3933eb237f673384bbc6a2bebfcd5faa315d280020e63709782094d6f2be14"
         },
         {
-          "name": "Edit3270-1.0.1-full.nupkg",
-          "size": 15011560,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.1/Edit3270-1.0.1-full.nupkg",
-          "digest": "sha256:65ce491f6237d04097da3ca4677f47f1ee24d6db604896dab4e0b6dfe552e152"
+          "name": "Edit3270-1.0.2-full.nupkg",
+          "size": 15016271,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.2/Edit3270-1.0.2-full.nupkg",
+          "digest": "sha256:6117b48de301d9a658af161fc4d4234f41229925cfc26225f9926dbe24162c77"
         },
         {
           "name": "Edit3270-win-Portable.zip",
-          "size": 14960612,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.1/Edit3270-win-Portable.zip",
-          "digest": "sha256:adce7c0184a901df8311088bb12c53c601111773edd10cdc98c23b1d1f14936a"
+          "size": 14965307,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.2/Edit3270-win-Portable.zip",
+          "digest": "sha256:7334e61b88a96a7534772384351eecd48ef1be4b1e6fcbb2bb68566a96d46629"
         },
         {
           "name": "Edit3270-win-Setup.exe",
-          "size": 23494888,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.1/Edit3270-win-Setup.exe",
-          "digest": "sha256:9427f33719907bce7bf49cbf511663a6e2bce6922f8468180e4b056519ee086f"
+          "size": 23499599,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.2/Edit3270-win-Setup.exe",
+          "digest": "sha256:8e4ff1fa8061847e3958885ec91d641901a60e4289083c9a4085edac76966cf3"
         },
         {
           "name": "RELEASES",
           "size": 78,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.1/RELEASES",
-          "digest": "sha256:0bff86cb7d6f31f2781b0c95eaa2274b22971329c8a8fdba518b91a3ca96e40b"
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.2/RELEASES",
+          "digest": "sha256:c144e511a33baca9cf93f6025f1ca46aab640574910d70b0757897eececeb154"
         },
         {
           "name": "releases.win.json",
-          "size": 488,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.1/releases.win.json",
-          "digest": "sha256:c33795cc74b0f1536e385d85a218c6c885a312ad08fbeda53baf648646064df8"
+          "size": 487,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.2/releases.win.json",
+          "digest": "sha256:62a34625c9a39b3a1f0d1fc58c5413e8657e25f344adcce1656de1bdfdd5de82"
         }
       ]
     },
