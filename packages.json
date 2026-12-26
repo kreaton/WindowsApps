@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-26T05:21:59.018Z",
+  "generated": "2026-12-26T08:53:45.996Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -192,49 +192,96 @@
       ]
     },
     {
+      "name": "Edit3270",
+      "description": "A text editor for your PC that looks and works like ISPF Edit and XEDIT on an IBM 3270 terminal. For Windows.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/Edit3270",
+      "tag": "v1.0.1",
+      "prerelease": false,
+      "published": "2026-12-26T08:49:54Z",
+      "assets": [
+        {
+          "name": "Edit3270-1.0.1-delta.nupkg",
+          "size": 101585,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.1/Edit3270-1.0.1-delta.nupkg",
+          "digest": "sha256:e6e31665e349f6a82f4528986843fd4b7217ae4c933a02ee617fe5a8ff4828de"
+        },
+        {
+          "name": "Edit3270-1.0.1-full.nupkg",
+          "size": 15011560,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.1/Edit3270-1.0.1-full.nupkg",
+          "digest": "sha256:65ce491f6237d04097da3ca4677f47f1ee24d6db604896dab4e0b6dfe552e152"
+        },
+        {
+          "name": "Edit3270-win-Portable.zip",
+          "size": 14960612,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.1/Edit3270-win-Portable.zip",
+          "digest": "sha256:adce7c0184a901df8311088bb12c53c601111773edd10cdc98c23b1d1f14936a"
+        },
+        {
+          "name": "Edit3270-win-Setup.exe",
+          "size": 23494888,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.1/Edit3270-win-Setup.exe",
+          "digest": "sha256:9427f33719907bce7bf49cbf511663a6e2bce6922f8468180e4b056519ee086f"
+        },
+        {
+          "name": "RELEASES",
+          "size": 78,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.1/RELEASES",
+          "digest": "sha256:0bff86cb7d6f31f2781b0c95eaa2274b22971329c8a8fdba518b91a3ca96e40b"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 488,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.1/releases.win.json",
+          "digest": "sha256:c33795cc74b0f1536e385d85a218c6c885a312ad08fbeda53baf648646064df8"
+        }
+      ]
+    },
+    {
       "name": "EtripAnalyzer",
       "description": "Windows app that turns MyPeugeot / Stellantis EV trip exports into km/kWh statistics, with gap detection and battery-based energy estimates",
       "language": "C#",
       "url": "https://github.com/kreaton/EtripAnalyzer",
-      "tag": "v1.4.5",
+      "tag": "v1.4.6",
       "prerelease": false,
-      "published": "2026-12-24T07:14:00Z",
+      "published": "2026-12-26T07:57:10Z",
       "assets": [
         {
-          "name": "EtripAnalyzer-1.4.5-delta.nupkg",
-          "size": 59640,
-          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.5/EtripAnalyzer-1.4.5-delta.nupkg",
-          "digest": "sha256:8618404e1285b45903dcdf0e58a36d9ec60a57e3b8dcd0d3f311509bd5f77b06"
+          "name": "EtripAnalyzer-1.4.6-delta.nupkg",
+          "size": 82191,
+          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.6/EtripAnalyzer-1.4.6-delta.nupkg",
+          "digest": "sha256:82271bf65c0eaa36ef00b2d8186e6596900bb9a78469146ff3baefefb772fc1c"
         },
         {
-          "name": "EtripAnalyzer-1.4.5-full.nupkg",
-          "size": 4530670,
-          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.5/EtripAnalyzer-1.4.5-full.nupkg",
-          "digest": "sha256:91d8577c201d7be6a76662a610befba489d226cb625467818a078751ae9d6cdb"
+          "name": "EtripAnalyzer-1.4.6-full.nupkg",
+          "size": 4573781,
+          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.6/EtripAnalyzer-1.4.6-full.nupkg",
+          "digest": "sha256:334242603a30eedda710f9978df4092db2c6b749622a5aee536bacb41420dfea"
         },
         {
           "name": "EtripAnalyzer-win-Portable.zip",
-          "size": 4497500,
-          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.5/EtripAnalyzer-win-Portable.zip",
-          "digest": "sha256:445c4c2a9a97c8d129be1d0361c7ab8daba87e94d4258ec79338c4e17893be98"
+          "size": 4540611,
+          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.6/EtripAnalyzer-win-Portable.zip",
+          "digest": "sha256:0057705fbe41c60a6ad1914f807808953f6e7255af7b1b3f9bc1fd313d378feb"
         },
         {
           "name": "EtripAnalyzer-win-Setup.exe",
-          "size": 12997102,
-          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.5/EtripAnalyzer-win-Setup.exe",
-          "digest": "sha256:1a14d610209bb02e5d877d93e99d7bcf21f532c655a738839ff245cae2572378"
+          "size": 13040213,
+          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.6/EtripAnalyzer-win-Setup.exe",
+          "digest": "sha256:229a3c66feafc80d2239461aa81c787f2dfdfb8da43fba33cabcb104a8081d09"
         },
         {
           "name": "RELEASES",
           "size": 82,
-          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.5/RELEASES",
-          "digest": "sha256:062fe67b1838fb2b71f11b37c2af077ae3fde83b7deebf6283e6de3cae6973e6"
+          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.6/RELEASES",
+          "digest": "sha256:d10ba6c2daa62e79c6ff2f56a339ea5d84e833219cb29de20979e8c593489646"
         },
         {
           "name": "releases.win.json",
           "size": 506,
-          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.5/releases.win.json",
-          "digest": "sha256:82311464d0e564d67677bb58a51c0850a06bec8315d133eeaf140ea811d013f7"
+          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.6/releases.win.json",
+          "digest": "sha256:5762571510a38d55073408b27b623d7206db285e96d267e78aa23c4380023a9c"
         }
       ]
     },
@@ -431,45 +478,45 @@
       "description": "Index a folder tree into a SQLite database of files, metadata and GeoNames places, then find duplicates, fix dates and extensions, and filter, copy, move and rename files from it. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/ImageOrganizer",
-      "tag": "v3.0.3",
+      "tag": "v3.0.4",
       "prerelease": false,
-      "published": "2026-12-25T16:41:13Z",
+      "published": "2026-12-26T06:58:32Z",
       "assets": [
         {
-          "name": "ImageOrganizer-3.0.3-delta.nupkg",
-          "size": 217694,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.3/ImageOrganizer-3.0.3-delta.nupkg",
-          "digest": "sha256:13c51223dab0ee880daed4fc8a6180055d0392100956dc5397e88fc9b58c2c93"
+          "name": "ImageOrganizer-3.0.4-delta.nupkg",
+          "size": 159172,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.4/ImageOrganizer-3.0.4-delta.nupkg",
+          "digest": "sha256:082650eade7487d2643c2400475858f7469f2069f669a64609c377c64fcf5147"
         },
         {
-          "name": "ImageOrganizer-3.0.3-full.nupkg",
-          "size": 20592750,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.3/ImageOrganizer-3.0.3-full.nupkg",
-          "digest": "sha256:09c541b02fdec82f1313e5e1063a6b1e2cff3947e74521c9e285e289529256b4"
+          "name": "ImageOrganizer-3.0.4-full.nupkg",
+          "size": 20628264,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.4/ImageOrganizer-3.0.4-full.nupkg",
+          "digest": "sha256:64fdfa601c5601edc36552c9e3d9f02938dd914b9fbad56337c58eb2584adce8"
         },
         {
           "name": "ImageOrganizer-win-Portable.zip",
-          "size": 20512003,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.3/ImageOrganizer-win-Portable.zip",
-          "digest": "sha256:f288bd496b5692b6c24d6238ba20d2e537f8bf9b629efabdf92eafcb75c449ab"
+          "size": 20547517,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.4/ImageOrganizer-win-Portable.zip",
+          "digest": "sha256:554126789d9d98ee501ee27173b6c73cb6b31651a0ca4c29a7d11e93db11f8f9"
         },
         {
           "name": "ImageOrganizer-win-Setup.exe",
-          "size": 29106286,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.3/ImageOrganizer-win-Setup.exe",
-          "digest": "sha256:78b122a43d21c11833b764a6e8742515b9b8e8c7dff3c9cbd8f4e76786836353"
+          "size": 29141800,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.4/ImageOrganizer-win-Setup.exe",
+          "digest": "sha256:931a8dd136657cd7a638da071131bba5bcda342279d3efcf550066655bcc831f"
         },
         {
           "name": "RELEASES",
           "size": 84,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.3/RELEASES",
-          "digest": "sha256:257fc8a3f6e67f3988a92293956ca7775ae02f60392f82de4ca22b5023404a86"
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.4/RELEASES",
+          "digest": "sha256:a2b5b4c02eca7e1ab675bcbf5e21ae630f9d907cac79e7b4e9c823713209a31d"
         },
         {
           "name": "releases.win.json",
           "size": 512,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.3/releases.win.json",
-          "digest": "sha256:ee17be70c78e0db1f6a8957d82e3fcba0ffd72dcc8980e702cfa01e262b44792"
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.4/releases.win.json",
+          "digest": "sha256:a380e6bcd938ae19df16c38eee2069454fd63e4373091a66e8773a2d716c7985"
         }
       ]
     },
@@ -525,45 +572,45 @@
       "description": "A two-panel file manager for Windows continuing the Norton Commander tradition. WPF with modern .NET",
       "language": "C#",
       "url": "https://github.com/kreaton/KreatonCommander",
-      "tag": "v0.0.62-beta",
+      "tag": "v0.0.63-beta",
       "prerelease": true,
-      "published": "2026-12-25T18:07:27Z",
+      "published": "2026-12-26T06:57:57Z",
       "assets": [
         {
-          "name": "KreatonCommander-0.0.62-beta-delta.nupkg",
-          "size": 156671,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.62-beta/KreatonCommander-0.0.62-beta-delta.nupkg",
-          "digest": "sha256:34e37364fef999c4342f4405702b444df207607c575bfbbb62b45db58992639e"
+          "name": "KreatonCommander-0.0.63-beta-delta.nupkg",
+          "size": 124970,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.63-beta/KreatonCommander-0.0.63-beta-delta.nupkg",
+          "digest": "sha256:1c3b94dd10ff3b4880a82a06e502d0ae091e2192380b522bdd6667ddb8d689b2"
         },
         {
-          "name": "KreatonCommander-0.0.62-beta-full.nupkg",
-          "size": 4156537,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.62-beta/KreatonCommander-0.0.62-beta-full.nupkg",
-          "digest": "sha256:e0b597c48cb860597a5bf226b89938db5e42ef49bd5785ed51cbcc1d5329d888"
+          "name": "KreatonCommander-0.0.63-beta-full.nupkg",
+          "size": 4192192,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.63-beta/KreatonCommander-0.0.63-beta-full.nupkg",
+          "digest": "sha256:a6eef211a02703721a38c1c572561b3d83062bf6c571820f3193ae385200cd4c"
         },
         {
           "name": "KreatonCommander-win-Portable.zip",
-          "size": 4139045,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.62-beta/KreatonCommander-win-Portable.zip",
-          "digest": "sha256:3d6be7cc1df60958033c0e19b7f08bd77d984bc9f218f28e6431809fcf017279"
+          "size": 4174700,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.63-beta/KreatonCommander-win-Portable.zip",
+          "digest": "sha256:d49c1c3ac7d5308c245f018bd27104479586ae4e709213ee1171bfa038c4a0bb"
         },
         {
           "name": "KreatonCommander-win-Setup.exe",
-          "size": 12607097,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.62-beta/KreatonCommander-win-Setup.exe",
-          "digest": "sha256:7063cd0151eb782f0e5a6ac57edde3ab491fae7a47aa937df3d50f8b2d146e76"
+          "size": 12642752,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.63-beta/KreatonCommander-win-Setup.exe",
+          "digest": "sha256:146f59fd6ebbda83963b9d2738a0a5700c87bda3cfdb7fb4c95ecb7ec033a696"
         },
         {
           "name": "RELEASES",
           "size": 91,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.62-beta/RELEASES",
-          "digest": "sha256:5a62cb8821db2312868613aa7efa794ccfa5e2a6defbe359e0028f13c9c6f431"
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.63-beta/RELEASES",
+          "digest": "sha256:6fc365b7bfc61b53596bcdbaf75110ca4edaa9385f56509cc21be472a0fd43fb"
         },
         {
           "name": "releases.win.json",
           "size": 543,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.62-beta/releases.win.json",
-          "digest": "sha256:89b7485135a8cddcb1dab67cb7bb9660417ffa031e8f96c8a1e985ba532bedb8"
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.63-beta/releases.win.json",
+          "digest": "sha256:36cd154ac3821eb0d7b50fd420137f866131622b7623175e5680b579b36891d2"
         }
       ]
     },
@@ -619,45 +666,45 @@
       "description": "A light, tabbed Markdown viewer for Windows, with Mermaid diagrams, code highlighting, auto-reload and PDF export. Based on MDViewer by Nicola Carpanese.",
       "language": "C#",
       "url": "https://github.com/kreaton/MDLightView",
-      "tag": "v1.0.5",
+      "tag": "v1.0.9",
       "prerelease": false,
-      "published": "2026-12-24T06:12:51Z",
+      "published": "2026-12-26T08:27:04Z",
       "assets": [
         {
-          "name": "MDLightView-1.0.5-delta.nupkg",
-          "size": 58894,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.5/MDLightView-1.0.5-delta.nupkg",
-          "digest": "sha256:88faf99cac89eff19611c2654f94a810871be0471a8e9524a5c7dc2f12808097"
+          "name": "MDLightView-1.0.9-delta.nupkg",
+          "size": 52143,
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.9/MDLightView-1.0.9-delta.nupkg",
+          "digest": "sha256:318790c67f6a36c47836633275eb3442e1ad1a708e73ea143d8d06eb116872f1"
         },
         {
-          "name": "MDLightView-1.0.5-full.nupkg",
-          "size": 5827039,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.5/MDLightView-1.0.5-full.nupkg",
-          "digest": "sha256:8e4bcf57ba28416b4d99ec8ad7392e3871aadf18a02858c2ca1f3c7674bf7d5b"
+          "name": "MDLightView-1.0.9-full.nupkg",
+          "size": 5830204,
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.9/MDLightView-1.0.9-full.nupkg",
+          "digest": "sha256:8fb31ccd4e7a2933a61fdc91c5a367af3c144fa11368ece2fd17d3bb88786ebf"
         },
         {
           "name": "MDLightView-win-Portable.zip",
-          "size": 5810029,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.5/MDLightView-win-Portable.zip",
-          "digest": "sha256:da532a101552ad7c734b6f6f5e25916a2b76c1d4d9c3dd2cc2146e4767934013"
+          "size": 5813194,
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.9/MDLightView-win-Portable.zip",
+          "digest": "sha256:d2d520573a5942e25ae3bc396aecbbe9f8a0d92c85776dfc3cfb01952cc1293d"
         },
         {
           "name": "MDLightView-win-Setup.exe",
-          "size": 14276575,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.5/MDLightView-win-Setup.exe",
-          "digest": "sha256:cdc85f8683396292d4f133b392c811ae282a931ed86496bb09284d223f98d436"
+          "size": 14279740,
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.9/MDLightView-win-Setup.exe",
+          "digest": "sha256:487ee1034080ca41b9feb641380b6f34d720f524c5feacddeee8a0935695577d"
         },
         {
           "name": "RELEASES",
           "size": 80,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.5/RELEASES",
-          "digest": "sha256:094b453c0b583e6875768262a1c7dab4b139562ad91874bc642f7ba29b951495"
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.9/RELEASES",
+          "digest": "sha256:f477e37652391eed45c738fd97a8c912c589cce8c259c401161267d745c7d476"
         },
         {
           "name": "releases.win.json",
           "size": 498,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.5/releases.win.json",
-          "digest": "sha256:7ee99783df9bd12a82ed2a682d166c15536e0087d2c263ab947e8945639a0c44"
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.9/releases.win.json",
+          "digest": "sha256:8cc8c2a57511e0654c09b55f2b66f7487527b61d696c2d2ad0ba8b388abb3366"
         }
       ]
     },
@@ -848,45 +895,45 @@
       "description": "WPF app: household electricity use, cost, EV charging and weather from a local electricity_db",
       "language": "C#",
       "url": "https://github.com/kreaton/PowerConsumption",
-      "tag": "v1.0.5",
+      "tag": "v1.0.6",
       "prerelease": false,
-      "published": "2026-12-24T06:13:35Z",
+      "published": "2026-12-26T07:57:22Z",
       "assets": [
         {
-          "name": "PowerConsumption-1.0.5-delta.nupkg",
-          "size": 52679,
-          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.5/PowerConsumption-1.0.5-delta.nupkg",
-          "digest": "sha256:565efe50f662ab11cf1282bdf79e08ad81c0b7394a3026bb2f4e18f4f2baa091"
+          "name": "PowerConsumption-1.0.6-delta.nupkg",
+          "size": 83362,
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.6/PowerConsumption-1.0.6-delta.nupkg",
+          "digest": "sha256:3911028ea50017f5828ea7528407f8f1ca69337769d849a5bf93b8b04a571226"
         },
         {
-          "name": "PowerConsumption-1.0.5-full.nupkg",
-          "size": 3842046,
-          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.5/PowerConsumption-1.0.5-full.nupkg",
-          "digest": "sha256:0a557b5de4be8c2f1c54e6163c07de6f74f51de167c0392212711a0d81c90c47"
+          "name": "PowerConsumption-1.0.6-full.nupkg",
+          "size": 3885234,
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.6/PowerConsumption-1.0.6-full.nupkg",
+          "digest": "sha256:1e7af38d4d30b7bf2ec8562f3472b7e1d5c19b3fe0fa8502277d0fde3cb67072"
         },
         {
           "name": "PowerConsumption-win-Portable.zip",
-          "size": 3819667,
-          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.5/PowerConsumption-win-Portable.zip",
-          "digest": "sha256:ed0beda6dd00cc830d34c41bd0245595a5104af32db4b107295798814078bef5"
+          "size": 3862856,
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.6/PowerConsumption-win-Portable.zip",
+          "digest": "sha256:2b183184c942f4e5bc0f899c5a22a53fb6876749db45cf6ce8883706500ca886"
         },
         {
           "name": "PowerConsumption-win-Setup.exe",
-          "size": 12297726,
-          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.5/PowerConsumption-win-Setup.exe",
-          "digest": "sha256:213dfacf8f956c29a50f8404b5abe0db68261ab54e782be6595ecc9e7ccdb00a"
+          "size": 12340914,
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.6/PowerConsumption-win-Setup.exe",
+          "digest": "sha256:7759fb9e0472de89ad49685c72fbc27ee5d56eb369399683cebed21cde67dba5"
         },
         {
           "name": "RELEASES",
           "size": 85,
-          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.5/RELEASES",
-          "digest": "sha256:4921774d2bbb7be9f4cd4e64ce61013394fde71d5509f297f2c209cab5d26fde"
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.6/RELEASES",
+          "digest": "sha256:568434d7eb4281c1bd5c0e3e5a8e1d9cc1568f26705e00a9a81418e5d17f1e3c"
         },
         {
           "name": "releases.win.json",
           "size": 518,
-          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.5/releases.win.json",
-          "digest": "sha256:c92f644e0c728169ac434ad4702be101ee5a90b965614b47b76aa05ee92dcd8c"
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.6/releases.win.json",
+          "digest": "sha256:7b91d45a185fbae585230a6adcbe19dffd0100708cf3822cc58ed8bf9170ffca"
         }
       ]
     },
@@ -1130,45 +1177,45 @@
       "description": "",
       "language": "C#",
       "url": "https://github.com/kreaton/ZaptecCharger",
-      "tag": "v1.1.5",
+      "tag": "v1.1.6",
       "prerelease": false,
-      "published": "2026-12-24T07:13:56Z",
+      "published": "2026-12-26T07:57:07Z",
       "assets": [
         {
           "name": "RELEASES",
           "size": 82,
-          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.5/RELEASES",
-          "digest": "sha256:cf7d89d8ca8d5414b0f97526e5d7d87c041ce8786b27619a189e67aa2fc22dd6"
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.6/RELEASES",
+          "digest": "sha256:ad31e5239a3eabaf34290f771f43d191e3e59617f5b0bf3c29e5991bfd6aa8bc"
         },
         {
           "name": "releases.win.json",
-          "size": 506,
-          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.5/releases.win.json",
-          "digest": "sha256:7870bfd067a757ca08c0f87577c27c07859aec62487431730d4498dd6046262e"
+          "size": 507,
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.6/releases.win.json",
+          "digest": "sha256:a28f58f60a68b3f896efc6fde3ec0f7c51a1f2364468bf4004252d2f522d826b"
         },
         {
-          "name": "ZaptecMonitor-1.1.5-delta.nupkg",
-          "size": 95420,
-          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.5/ZaptecMonitor-1.1.5-delta.nupkg",
-          "digest": "sha256:f7b3580fff7db06ff85943a10051c878636e8d06c4f28453501f169b37818922"
+          "name": "ZaptecMonitor-1.1.6-delta.nupkg",
+          "size": 131322,
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.6/ZaptecMonitor-1.1.6-delta.nupkg",
+          "digest": "sha256:2fb79f679b8484be04211b6199a9df5583daf9b1ce5c894fa9bd97c3a8d84226"
         },
         {
-          "name": "ZaptecMonitor-1.1.5-full.nupkg",
-          "size": 3544975,
-          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.5/ZaptecMonitor-1.1.5-full.nupkg",
-          "digest": "sha256:d5089ed76a7675cc651cbe2fa1d59bc03a098a767b6ebf68266616753f60e992"
+          "name": "ZaptecMonitor-1.1.6-full.nupkg",
+          "size": 3588123,
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.6/ZaptecMonitor-1.1.6-full.nupkg",
+          "digest": "sha256:7c210e58dff822484bf875c284de70fa7069bbd9ef267df987a19a4e104b293e"
         },
         {
           "name": "ZaptecMonitor-win-Portable.zip",
-          "size": 3473350,
-          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.5/ZaptecMonitor-win-Portable.zip",
-          "digest": "sha256:192de02846853553326a933480006b838a7dd1d30bfcacf3daf0cede6ff6e798"
+          "size": 3516499,
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.6/ZaptecMonitor-win-Portable.zip",
+          "digest": "sha256:426b24d524b1225ae566cc737f27c81f02d181c86a723fb9de4ed01598242d6b"
         },
         {
           "name": "ZaptecMonitor-win-Setup.exe",
-          "size": 12049807,
-          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.5/ZaptecMonitor-win-Setup.exe",
-          "digest": "sha256:b9476ecfcfe505ad4e29a9140a8ce8feb874323dd5d193e8de864d1ec3750d92"
+          "size": 12092955,
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.6/ZaptecMonitor-win-Setup.exe",
+          "digest": "sha256:81cc48b5529d5ff0563fb71c2f33c1754978477d26780f77f4d87c2b0d86dc69"
         }
       ]
     }
