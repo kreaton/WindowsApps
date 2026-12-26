@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-26T16:27:23.709Z",
+  "generated": "2026-12-26T16:28:36.316Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -210,7 +210,7 @@
     },
     {
       "name": "Edit3270",
-      "description": "A text editor for your PC that looks and works like ISPF Edit and XEDIT on an IBM 3270 terminal. For Windows.",
+      "description": "A text editor for your PC that looks and works like ISPF Edit and XEDIT on an IBM 3270 terminal. For Windows and Linux.",
       "language": "C#",
       "url": "https://github.com/kreaton/Edit3270",
       "tag": "v1.0.5",
