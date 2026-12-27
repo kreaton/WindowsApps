@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-27T11:21:57.506Z",
+  "generated": "2026-12-27T13:59:56.883Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -887,48 +887,48 @@
     },
     {
       "name": "OverlayClock",
-      "description": "A transparent, always-on-top analog clock for Windows, with replaceable clock faces and several time systems.",
+      "description": "A transparent, always-on-top analog clock for Windows, with replaceable or colour-gradient clock faces, alarms and several time systems.",
       "language": "C#",
       "url": "https://github.com/kreaton/OverlayClock",
-      "tag": "v1.1.14",
+      "tag": "v1.1.15",
       "prerelease": false,
-      "published": "2026-12-27T09:27:27Z",
+      "published": "2026-12-27T11:35:25Z",
       "assets": [
         {
-          "name": "OverlayClock-1.1.14-delta.nupkg",
-          "size": 73446,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.14/OverlayClock-1.1.14-delta.nupkg",
-          "digest": "sha256:475f3aa9f2962283a7d817e860a3cdee35f3a7c14ded172c6778d259539b240d"
+          "name": "OverlayClock-1.1.15-delta.nupkg",
+          "size": 48236,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.15/OverlayClock-1.1.15-delta.nupkg",
+          "digest": "sha256:841854b1cad065e510e95c8cfd35c37ab4aaaa25b9166dcd1810382ca408a25c"
         },
         {
-          "name": "OverlayClock-1.1.14-full.nupkg",
-          "size": 3221642,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.14/OverlayClock-1.1.14-full.nupkg",
-          "digest": "sha256:d11a6f50c4eba7a794f0d62d84f6fad78a09fbe0a825c2c4c34dca5543275ac3"
+          "name": "OverlayClock-1.1.15-full.nupkg",
+          "size": 3222503,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.15/OverlayClock-1.1.15-full.nupkg",
+          "digest": "sha256:bfc842c9d7720e113701f71700dbfe73a7ef23d3081cc5a4d79f6bcf838274f9"
         },
         {
           "name": "OverlayClock-win-Portable.zip",
-          "size": 3198984,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.14/OverlayClock-win-Portable.zip",
-          "digest": "sha256:50a0041b0f16bffa11cf34a7384a32c875c17e26170c807476897f9f62b36dd0"
+          "size": 3199845,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.15/OverlayClock-win-Portable.zip",
+          "digest": "sha256:64e54db13aee18ff4167619838852fdd7b8502dda1c9d17c0513579e60f1195c"
         },
         {
           "name": "OverlayClock-win-Setup.exe",
-          "size": 11765386,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.14/OverlayClock-win-Setup.exe",
-          "digest": "sha256:c277c23c86c17bd9fa0438578254e5f6cd51c3bced05efa9027655909f4dc117"
+          "size": 11766247,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.15/OverlayClock-win-Setup.exe",
+          "digest": "sha256:443e620811819be4d982e10bcbc07e8c47b4a1d7183f15aee79dedd188b2be2d"
         },
         {
           "name": "RELEASES",
           "size": 82,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.14/RELEASES",
-          "digest": "sha256:1140c8c0c52b0cc98327517a162714fee429a3ed583bf4d062b2e23f04fe7cf4"
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.15/RELEASES",
+          "digest": "sha256:deb024f07f4823331990a067b4a31ce2066b17abad195bb017a2b03ef42e4a88"
         },
         {
           "name": "releases.win.json",
           "size": 506,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.14/releases.win.json",
-          "digest": "sha256:692f38851e66a0540bb01277ed0c67b232bc618ccffadc78df1f93f25c4d1c50"
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.15/releases.win.json",
+          "digest": "sha256:594ca5f407300270ea40697f0804c41102f5f8d5e79501d4f4dab35140b3d530"
         }
       ]
     },
