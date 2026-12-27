@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-27T09:43:00.118Z",
+  "generated": "2026-12-27T11:21:57.506Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -567,45 +567,45 @@
       "description": "Index a folder tree into a SQLite database of files, metadata and GeoNames places, then find duplicates, fix dates and extensions, and filter, copy, move and rename files from it. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/ImageOrganizer",
-      "tag": "v3.0.6",
+      "tag": "v3.0.7",
       "prerelease": false,
-      "published": "2026-12-26T16:25:23Z",
+      "published": "2026-12-27T10:30:25Z",
       "assets": [
         {
-          "name": "ImageOrganizer-3.0.6-delta.nupkg",
-          "size": 160657,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.6/ImageOrganizer-3.0.6-delta.nupkg",
-          "digest": "sha256:78bf8c13dcba78e5820ba7389123e5d97c48539de7e44183da875d8e0d6114f2"
+          "name": "ImageOrganizer-3.0.7-delta.nupkg",
+          "size": 239871,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.7/ImageOrganizer-3.0.7-delta.nupkg",
+          "digest": "sha256:923b9d7c1a617874b02052c898137c7e85a50af45bed84b502c22cbcfc9c0a48"
         },
         {
-          "name": "ImageOrganizer-3.0.6-full.nupkg",
-          "size": 20646855,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.6/ImageOrganizer-3.0.6-full.nupkg",
-          "digest": "sha256:1cd8f80f2f703951833837dc718f8e2291f7853fa5e5288bda3d4fb6b8911221"
+          "name": "ImageOrganizer-3.0.7-full.nupkg",
+          "size": 20663551,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.7/ImageOrganizer-3.0.7-full.nupkg",
+          "digest": "sha256:8b8a3c75b63b1b28c32e799f25252406562d4439f7e856fd9f68928f7b7ea021"
         },
         {
           "name": "ImageOrganizer-win-Portable.zip",
-          "size": 20566109,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.6/ImageOrganizer-win-Portable.zip",
-          "digest": "sha256:ed98a6e362bd62d836fbd93a6c7f025e0161926ab393e97acc47a3dc59821d79"
+          "size": 20582805,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.7/ImageOrganizer-win-Portable.zip",
+          "digest": "sha256:6d7d62c63ee5b4e506b6de910de1ff4a2a2864ea1d7d6fb8d1f20394a6308244"
         },
         {
           "name": "ImageOrganizer-win-Setup.exe",
-          "size": 29160391,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.6/ImageOrganizer-win-Setup.exe",
-          "digest": "sha256:1d9e809b43d2daf3db2e9e8a076dc7750cf74ca6c563deb0072f052e98db84de"
+          "size": 29177087,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.7/ImageOrganizer-win-Setup.exe",
+          "digest": "sha256:9342d898295bf909f6c0e00890d49665af8a7c30abd3a9734305b855253bfd48"
         },
         {
           "name": "RELEASES",
           "size": 84,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.6/RELEASES",
-          "digest": "sha256:4f855f45e0377a35a9e7bf108be246c1b9f9ab7244291b43e169f56e9b71c7bc"
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.7/RELEASES",
+          "digest": "sha256:d3780ae7a64746a7b7198ed5681738449c9e58f7aab8f90760e14cad379c7adf"
         },
         {
           "name": "releases.win.json",
           "size": 512,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.6/releases.win.json",
-          "digest": "sha256:f3e8df1863a3ed421d889d1c64fc5b120435bf6fbcf2adf8e0da0509bd4f8793"
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.7/releases.win.json",
+          "digest": "sha256:2cbd046acf9f5f58304ff4a995d53b94c13132b74d71d2abc5b7f5223d97df90"
         }
       ]
     },
