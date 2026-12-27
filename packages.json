@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-27T17:21:13.135Z",
+  "generated": "2026-12-27T23:21:35.729Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -55,45 +55,45 @@
       "description": "Gather everything you copy into one document, then edit it and save as Markdown or PDF. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/ClipboardCollector",
-      "tag": "v1.0.5",
+      "tag": "v1.0.6",
       "prerelease": false,
-      "published": "2026-12-24T06:11:59Z",
+      "published": "2026-12-27T18:49:03Z",
       "assets": [
         {
-          "name": "ClipboardCollector-1.0.5-delta.nupkg",
-          "size": 31492,
-          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.5/ClipboardCollector-1.0.5-delta.nupkg",
-          "digest": "sha256:02e46e1932172cbe714953ebabe6ab7dcf7ce310aaa272df1fc3701981cf3ea1"
+          "name": "ClipboardCollector-1.0.6-delta.nupkg",
+          "size": 29978,
+          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.6/ClipboardCollector-1.0.6-delta.nupkg",
+          "digest": "sha256:cfdb007f1416ed8f217dc054a0d155b29b4e5fb1c9f410eebcd1b884a5b5c494"
         },
         {
-          "name": "ClipboardCollector-1.0.5-full.nupkg",
-          "size": 3902538,
-          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.5/ClipboardCollector-1.0.5-full.nupkg",
-          "digest": "sha256:557acd4b7bd9e1187a76389bfe13683b2d6d58a445982a548a10182e8f91d0bd"
+          "name": "ClipboardCollector-1.0.6-full.nupkg",
+          "size": 3902700,
+          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.6/ClipboardCollector-1.0.6-full.nupkg",
+          "digest": "sha256:34d37f001c1c784cd8439149f75fbe45110e51cede492ecd48eeebbc2352bf77"
         },
         {
           "name": "ClipboardCollector-win-Portable.zip",
-          "size": 3887530,
-          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.5/ClipboardCollector-win-Portable.zip",
-          "digest": "sha256:14a305a4cc1508d9974ed60250e1bdc2013ab89a88f07db43184fb995f9de4e6"
+          "size": 3887692,
+          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.6/ClipboardCollector-win-Portable.zip",
+          "digest": "sha256:83dfb141d865b5d188cd9473699a92ae7b7d64ae2c54b7bd6026cf8827255464"
         },
         {
           "name": "ClipboardCollector-win-Setup.exe",
-          "size": 12350026,
-          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.5/ClipboardCollector-win-Setup.exe",
-          "digest": "sha256:707e5153205e5ab8c6755e72a58894e4602b939f9d9209de32f6e9382b302d10"
+          "size": 12350188,
+          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.6/ClipboardCollector-win-Setup.exe",
+          "digest": "sha256:13412fa1805e29c948ada61da9728eda9fb071ef2d91d0bd25fb799cf34f154f"
         },
         {
           "name": "RELEASES",
           "size": 87,
-          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.5/RELEASES",
-          "digest": "sha256:5e41b1bfc69604278ad73896a38ed499518ad7d260a2fa85a000a030addfff82"
+          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.6/RELEASES",
+          "digest": "sha256:6274a6ad92ba434f734ccfe951ffa588d0437fda361a17217567645730ce49ed"
         },
         {
           "name": "releases.win.json",
           "size": 526,
-          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.5/releases.win.json",
-          "digest": "sha256:09d2fe85a2b67ce84d1dcb67217efbde3337bb30e3b16874f3ff93bde5ea373c"
+          "url": "https://github.com/kreaton/ClipboardCollector/releases/download/v1.0.6/releases.win.json",
+          "digest": "sha256:8a4e5b1018197c4a46200d794864d6795601c9ab2c36b1983b50d6345018ad1a"
         }
       ]
     },
@@ -332,45 +332,45 @@
       "description": "Windows app that turns MyPeugeot / Stellantis EV trip exports into km/kWh statistics, with gap detection and battery-based energy estimates",
       "language": "C#",
       "url": "https://github.com/kreaton/EtripAnalyzer",
-      "tag": "v1.4.6",
+      "tag": "v1.4.7",
       "prerelease": false,
-      "published": "2026-12-26T07:57:10Z",
+      "published": "2026-12-27T18:48:49Z",
       "assets": [
         {
-          "name": "EtripAnalyzer-1.4.6-delta.nupkg",
-          "size": 82191,
-          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.6/EtripAnalyzer-1.4.6-delta.nupkg",
-          "digest": "sha256:82271bf65c0eaa36ef00b2d8186e6596900bb9a78469146ff3baefefb772fc1c"
+          "name": "EtripAnalyzer-1.4.7-delta.nupkg",
+          "size": 38582,
+          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.7/EtripAnalyzer-1.4.7-delta.nupkg",
+          "digest": "sha256:d153b7d9a6a45ce5e064f30256c57119aca4c48e447a9d1fe1e345b427c9e701"
         },
         {
-          "name": "EtripAnalyzer-1.4.6-full.nupkg",
-          "size": 4573781,
-          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.6/EtripAnalyzer-1.4.6-full.nupkg",
-          "digest": "sha256:334242603a30eedda710f9978df4092db2c6b749622a5aee536bacb41420dfea"
+          "name": "EtripAnalyzer-1.4.7-full.nupkg",
+          "size": 4573780,
+          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.7/EtripAnalyzer-1.4.7-full.nupkg",
+          "digest": "sha256:1b74fe2cfe6675aa468124321f0b8585a1dcb198c21cfda534291a04770014ae"
         },
         {
           "name": "EtripAnalyzer-win-Portable.zip",
-          "size": 4540611,
-          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.6/EtripAnalyzer-win-Portable.zip",
-          "digest": "sha256:0057705fbe41c60a6ad1914f807808953f6e7255af7b1b3f9bc1fd313d378feb"
+          "size": 4540610,
+          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.7/EtripAnalyzer-win-Portable.zip",
+          "digest": "sha256:7c9817f5abd2dc080aa30cab752db85a8813ce36a5f6a965f9e12e9646180bee"
         },
         {
           "name": "EtripAnalyzer-win-Setup.exe",
-          "size": 13040213,
-          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.6/EtripAnalyzer-win-Setup.exe",
-          "digest": "sha256:229a3c66feafc80d2239461aa81c787f2dfdfb8da43fba33cabcb104a8081d09"
+          "size": 13040212,
+          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.7/EtripAnalyzer-win-Setup.exe",
+          "digest": "sha256:cb6ba71300c703caf2edd66fcfbe49adf07ae960f9c7eed5541b505ca7ccfed6"
         },
         {
           "name": "RELEASES",
           "size": 82,
-          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.6/RELEASES",
-          "digest": "sha256:d10ba6c2daa62e79c6ff2f56a339ea5d84e833219cb29de20979e8c593489646"
+          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.7/RELEASES",
+          "digest": "sha256:4918bd7cc8c07574468a947b26b8029383680defc710889701455ba52311c5af"
         },
         {
           "name": "releases.win.json",
           "size": 506,
-          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.6/releases.win.json",
-          "digest": "sha256:5762571510a38d55073408b27b623d7206db285e96d267e78aa23c4380023a9c"
+          "url": "https://github.com/kreaton/EtripAnalyzer/releases/download/v1.4.7/releases.win.json",
+          "digest": "sha256:b65c0bba1dcaf3e46bc54aece1e4b0154cc3373090de52f2225d4e9240a26718"
         }
       ]
     },
@@ -379,45 +379,45 @@
       "description": "Download statistics for every release in every repository of a GitHub account, in a Windows app.",
       "language": "C#",
       "url": "https://github.com/kreaton/GitHubReleaseStats",
-      "tag": "v1.0.5",
+      "tag": "v1.0.6",
       "prerelease": false,
-      "published": "2026-12-24T06:11:53Z",
+      "published": "2026-12-27T18:48:56Z",
       "assets": [
         {
-          "name": "GitHubReleaseStats-1.0.5-delta.nupkg",
-          "size": 49495,
-          "url": "https://github.com/kreaton/GitHubReleaseStats/releases/download/v1.0.5/GitHubReleaseStats-1.0.5-delta.nupkg",
-          "digest": "sha256:5afbf994ffac2fa3e36abee344675797b09bc7d65903d097a4614bccd5bd369f"
+          "name": "GitHubReleaseStats-1.0.6-delta.nupkg",
+          "size": 44067,
+          "url": "https://github.com/kreaton/GitHubReleaseStats/releases/download/v1.0.6/GitHubReleaseStats-1.0.6-delta.nupkg",
+          "digest": "sha256:de6c18aa17188a062e3a88b61538a2436694ab94c22997af88f909af57a8e062"
         },
         {
-          "name": "GitHubReleaseStats-1.0.5-full.nupkg",
-          "size": 3221419,
-          "url": "https://github.com/kreaton/GitHubReleaseStats/releases/download/v1.0.5/GitHubReleaseStats-1.0.5-full.nupkg",
-          "digest": "sha256:cfb0d3ca8e4b4b2f2865020f780ebbb3de1fea6add5abe096616dbec5c6deffc"
+          "name": "GitHubReleaseStats-1.0.6-full.nupkg",
+          "size": 3221632,
+          "url": "https://github.com/kreaton/GitHubReleaseStats/releases/download/v1.0.6/GitHubReleaseStats-1.0.6-full.nupkg",
+          "digest": "sha256:507210832589bd4fba5fa92bef66f4870e06f428417a82b88a151e0c36ea4ef5"
         },
         {
           "name": "GitHubReleaseStats-win-Portable.zip",
-          "size": 3200293,
-          "url": "https://github.com/kreaton/GitHubReleaseStats/releases/download/v1.0.5/GitHubReleaseStats-win-Portable.zip",
-          "digest": "sha256:5a9e6ad594d287120ff579e75d934e02889b3b44891a0015409aa2080e6fe640"
+          "size": 3200507,
+          "url": "https://github.com/kreaton/GitHubReleaseStats/releases/download/v1.0.6/GitHubReleaseStats-win-Portable.zip",
+          "digest": "sha256:e7d41928aa6e06839ea5c1168a1f808c56df79d47bbb10b7e2b6ca6f6ccc4094"
         },
         {
           "name": "GitHubReleaseStats-win-Setup.exe",
-          "size": 11675563,
-          "url": "https://github.com/kreaton/GitHubReleaseStats/releases/download/v1.0.5/GitHubReleaseStats-win-Setup.exe",
-          "digest": "sha256:12932d8ac011193791f470b02d6acfab4305cc31054f56ae04826c7f489cc276"
+          "size": 11675776,
+          "url": "https://github.com/kreaton/GitHubReleaseStats/releases/download/v1.0.6/GitHubReleaseStats-win-Setup.exe",
+          "digest": "sha256:dd23b5fa9ae9d392d1d4f8c3e8f6cf9c75135b2bb9ddc0234170a6f79855a9e3"
         },
         {
           "name": "RELEASES",
           "size": 87,
-          "url": "https://github.com/kreaton/GitHubReleaseStats/releases/download/v1.0.5/RELEASES",
-          "digest": "sha256:65dc02ec954995e7397800f1714b00c477f4ea231128dbd278324d99e144a00d"
+          "url": "https://github.com/kreaton/GitHubReleaseStats/releases/download/v1.0.6/RELEASES",
+          "digest": "sha256:d68c88411e8c16a8b9c6996c3f9800108bedc0f53abfa717bea0d9db38343472"
         },
         {
           "name": "releases.win.json",
           "size": 526,
-          "url": "https://github.com/kreaton/GitHubReleaseStats/releases/download/v1.0.5/releases.win.json",
-          "digest": "sha256:cd036ac1c0ecb9125f58e451431d00add3ae57e07d728d1c56e7affe053b96ea"
+          "url": "https://github.com/kreaton/GitHubReleaseStats/releases/download/v1.0.6/releases.win.json",
+          "digest": "sha256:fd2bab22613dfd8ea0e91e6d738b3a2fe42d93a801172815aa8dac986c18532f"
         }
       ]
     },
@@ -473,45 +473,45 @@
       "description": "Save clipboard images as you go",
       "language": "C#",
       "url": "https://github.com/kreaton/ImageClipSaver",
-      "tag": "v1.0.6",
+      "tag": "v1.0.7",
       "prerelease": false,
-      "published": "2026-12-24T06:11:55Z",
+      "published": "2026-12-27T18:49:06Z",
       "assets": [
         {
-          "name": "ImageClipSaver-1.0.6-delta.nupkg",
-          "size": 44188,
-          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.6/ImageClipSaver-1.0.6-delta.nupkg",
-          "digest": "sha256:050550cb699cabdccee7542da5c5530aa578065d0fb6ceac9529c374215b6062"
+          "name": "ImageClipSaver-1.0.7-delta.nupkg",
+          "size": 41794,
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.7/ImageClipSaver-1.0.7-delta.nupkg",
+          "digest": "sha256:7f12ac473626fa067b88381fb401c43a761a0959402d2c65b15ac4ef49170ba4"
         },
         {
-          "name": "ImageClipSaver-1.0.6-full.nupkg",
-          "size": 3263607,
-          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.6/ImageClipSaver-1.0.6-full.nupkg",
-          "digest": "sha256:da3d245410122f54c57409682e4a11dc9a94e1a34c152ef1acc0d9235f0507f0"
+          "name": "ImageClipSaver-1.0.7-full.nupkg",
+          "size": 3263654,
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.7/ImageClipSaver-1.0.7-full.nupkg",
+          "digest": "sha256:7772c13539862173e32fe161c57cd4320f3c34c7eadb9b9b62104f67723cac50"
         },
         {
           "name": "ImageClipSaver-win-Portable.zip",
-          "size": 3230229,
-          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.6/ImageClipSaver-win-Portable.zip",
-          "digest": "sha256:a60c9cee47eb1ccb8419b8771a4695d9c7614b7da35e29c1196eaf1c345d35ab"
+          "size": 3230276,
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.7/ImageClipSaver-win-Portable.zip",
+          "digest": "sha256:faaf2873f73c8e4375ae7bb68499f654e013910cb248ee397dfddf069952d215"
         },
         {
           "name": "ImageClipSaver-win-Setup.exe",
-          "size": 11729527,
-          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.6/ImageClipSaver-win-Setup.exe",
-          "digest": "sha256:104bb9a25242f54d3385e7e87f787a5ffd451bf276f809a12bd00fa48f0b3af6"
+          "size": 11729574,
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.7/ImageClipSaver-win-Setup.exe",
+          "digest": "sha256:f864ded8ed65c46a136e069110d5a3dd34cd8542fcac25aa0072a32c101a9398"
         },
         {
           "name": "RELEASES",
           "size": 83,
-          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.6/RELEASES",
-          "digest": "sha256:f677ed98ff46322d0c4cddc15b6d891137f5fbf8425d069c975e083408eea1d2"
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.7/RELEASES",
+          "digest": "sha256:c4b7af39a37a71c197ccf36f32dd87f2ecaad78751ce0987833928247bff79a6"
         },
         {
           "name": "releases.win.json",
           "size": 510,
-          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.6/releases.win.json",
-          "digest": "sha256:9806a1756ec124c36f087de3f28a84700d9194c93673530407f2011c06b97ebb"
+          "url": "https://github.com/kreaton/ImageClipSaver/releases/download/v1.0.7/releases.win.json",
+          "digest": "sha256:e089a1a576da9988a4d984b3b8a954096756d9527a6a71acb6b6bc44f219406c"
         }
       ]
     },
@@ -661,45 +661,45 @@
       "description": "A two-panel file manager for Windows continuing the Norton Commander tradition. WPF with modern .NET",
       "language": "C#",
       "url": "https://github.com/kreaton/KreatonCommander",
-      "tag": "v0.0.63-beta",
+      "tag": "v0.0.64-beta",
       "prerelease": true,
-      "published": "2026-12-26T06:57:57Z",
+      "published": "2026-12-27T18:48:47Z",
       "assets": [
         {
-          "name": "KreatonCommander-0.0.63-beta-delta.nupkg",
-          "size": 124970,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.63-beta/KreatonCommander-0.0.63-beta-delta.nupkg",
-          "digest": "sha256:1c3b94dd10ff3b4880a82a06e502d0ae091e2192380b522bdd6667ddb8d689b2"
+          "name": "KreatonCommander-0.0.64-beta-delta.nupkg",
+          "size": 130716,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.64-beta/KreatonCommander-0.0.64-beta-delta.nupkg",
+          "digest": "sha256:b5e83c2b2ab5aee929e68647e173e8329825d011bd790bf8085e82481b7a39a2"
         },
         {
-          "name": "KreatonCommander-0.0.63-beta-full.nupkg",
-          "size": 4192192,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.63-beta/KreatonCommander-0.0.63-beta-full.nupkg",
-          "digest": "sha256:a6eef211a02703721a38c1c572561b3d83062bf6c571820f3193ae385200cd4c"
+          "name": "KreatonCommander-0.0.64-beta-full.nupkg",
+          "size": 4200412,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.64-beta/KreatonCommander-0.0.64-beta-full.nupkg",
+          "digest": "sha256:996494f90871b464d01b230c2a510a5e947ac4e5583b4212a3d8a62228efd257"
         },
         {
           "name": "KreatonCommander-win-Portable.zip",
-          "size": 4174700,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.63-beta/KreatonCommander-win-Portable.zip",
-          "digest": "sha256:d49c1c3ac7d5308c245f018bd27104479586ae4e709213ee1171bfa038c4a0bb"
+          "size": 4182920,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.64-beta/KreatonCommander-win-Portable.zip",
+          "digest": "sha256:016219e6701caba764d9deff1d4ca42efd155829eb511945379a5baa2b6dd463"
         },
         {
           "name": "KreatonCommander-win-Setup.exe",
-          "size": 12642752,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.63-beta/KreatonCommander-win-Setup.exe",
-          "digest": "sha256:146f59fd6ebbda83963b9d2738a0a5700c87bda3cfdb7fb4c95ecb7ec033a696"
+          "size": 12650972,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.64-beta/KreatonCommander-win-Setup.exe",
+          "digest": "sha256:7f9ee7532eb5eb5fd4112356352b4a30c4e39d51520d42f752275928f6973e9f"
         },
         {
           "name": "RELEASES",
           "size": 91,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.63-beta/RELEASES",
-          "digest": "sha256:6fc365b7bfc61b53596bcdbaf75110ca4edaa9385f56509cc21be472a0fd43fb"
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.64-beta/RELEASES",
+          "digest": "sha256:b1bffefea8d74f1695f70e62a242cdf6991800df062b717965a6404e2a576931"
         },
         {
           "name": "releases.win.json",
           "size": 543,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.63-beta/releases.win.json",
-          "digest": "sha256:36cd154ac3821eb0d7b50fd420137f866131622b7623175e5680b579b36891d2"
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.64-beta/releases.win.json",
+          "digest": "sha256:a437c140fcae786a5d9d7a0d993e76057987018a6b7a08f408653002ec68f03e"
         }
       ]
     },
@@ -890,45 +890,45 @@
       "description": "A transparent, always-on-top analog clock for Windows, with replaceable or colour-gradient clock faces, alarms and several time systems.",
       "language": "C#",
       "url": "https://github.com/kreaton/OverlayClock",
-      "tag": "v1.1.15",
+      "tag": "v1.1.17",
       "prerelease": false,
-      "published": "2026-12-27T11:35:25Z",
+      "published": "2026-12-27T18:50:34Z",
       "assets": [
         {
-          "name": "OverlayClock-1.1.15-delta.nupkg",
-          "size": 48236,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.15/OverlayClock-1.1.15-delta.nupkg",
-          "digest": "sha256:841854b1cad065e510e95c8cfd35c37ab4aaaa25b9166dcd1810382ca408a25c"
+          "name": "OverlayClock-1.1.17-delta.nupkg",
+          "size": 39618,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.17/OverlayClock-1.1.17-delta.nupkg",
+          "digest": "sha256:4564ee8a0d870a40fc7e9c809360734efb47dd6ec81e9d49fb6f684fe7c7cbca"
         },
         {
-          "name": "OverlayClock-1.1.15-full.nupkg",
-          "size": 3222503,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.15/OverlayClock-1.1.15-full.nupkg",
-          "digest": "sha256:bfc842c9d7720e113701f71700dbfe73a7ef23d3081cc5a4d79f6bcf838274f9"
+          "name": "OverlayClock-1.1.17-full.nupkg",
+          "size": 3226850,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.17/OverlayClock-1.1.17-full.nupkg",
+          "digest": "sha256:4e18d36a5ccac52c7c456e699639263b0871b5f5aaf5821144f5f490ced5d144"
         },
         {
           "name": "OverlayClock-win-Portable.zip",
-          "size": 3199845,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.15/OverlayClock-win-Portable.zip",
-          "digest": "sha256:64e54db13aee18ff4167619838852fdd7b8502dda1c9d17c0513579e60f1195c"
+          "size": 3204192,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.17/OverlayClock-win-Portable.zip",
+          "digest": "sha256:bcacc496e396cedbb52238978b5235493507f20591d6d325a8d34b5b0c5f75a9"
         },
         {
           "name": "OverlayClock-win-Setup.exe",
-          "size": 11766247,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.15/OverlayClock-win-Setup.exe",
-          "digest": "sha256:443e620811819be4d982e10bcbc07e8c47b4a1d7183f15aee79dedd188b2be2d"
+          "size": 11770594,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.17/OverlayClock-win-Setup.exe",
+          "digest": "sha256:dde9e10fe43132bdbaaa09f6e6530f2ebe633c507eff4359d60b79563da7822d"
         },
         {
           "name": "RELEASES",
           "size": 82,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.15/RELEASES",
-          "digest": "sha256:deb024f07f4823331990a067b4a31ce2066b17abad195bb017a2b03ef42e4a88"
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.17/RELEASES",
+          "digest": "sha256:7c78b37b27bc81a7f05179de02cc679ee02f8a5654e553eb0a21dabb8ae6d1f1"
         },
         {
           "name": "releases.win.json",
           "size": 506,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.15/releases.win.json",
-          "digest": "sha256:594ca5f407300270ea40697f0804c41102f5f8d5e79501d4f4dab35140b3d530"
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.17/releases.win.json",
+          "digest": "sha256:811efc9b915413d330d8922b176e96140c2d419a998a04274438b943578d8319"
         }
       ]
     },
@@ -937,45 +937,45 @@
       "description": "A Pomodoro timer in the Windows notification area: the tray icon counts down and tells you when to take a break.",
       "language": "C#",
       "url": "https://github.com/kreaton/PomodoroTray",
-      "tag": "v1.0.9",
+      "tag": "v1.0.11",
       "prerelease": false,
-      "published": "2026-12-24T07:00:57Z",
+      "published": "2026-12-27T19:44:11Z",
       "assets": [
         {
-          "name": "PomodoroTray-1.0.9-delta.nupkg",
-          "size": 82806,
-          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.9/PomodoroTray-1.0.9-delta.nupkg",
-          "digest": "sha256:4a7d4d42dcb7626692f6a8bcc3c7826072883d074da9a2877c442216e3e01290"
+          "name": "PomodoroTray-1.0.11-delta.nupkg",
+          "size": 78761,
+          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.11/PomodoroTray-1.0.11-delta.nupkg",
+          "digest": "sha256:2fa8f7a02503188b85452c7b2bd5cdb899cf94930611b79b780d77d8aa05f8a1"
         },
         {
-          "name": "PomodoroTray-1.0.9-full.nupkg",
-          "size": 5204740,
-          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.9/PomodoroTray-1.0.9-full.nupkg",
-          "digest": "sha256:79a19a00d476f720084017fe8758ffceb62e9285239c6ba799410ec5dc7b8115"
+          "name": "PomodoroTray-1.0.11-full.nupkg",
+          "size": 5204892,
+          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.11/PomodoroTray-1.0.11-full.nupkg",
+          "digest": "sha256:63ed6811cd2183802b311d4cbfa929a14cc5b99e8b29acf82ac7e6ec369becce"
         },
         {
           "name": "PomodoroTray-win-Portable.zip",
-          "size": 5134290,
-          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.9/PomodoroTray-win-Portable.zip",
-          "digest": "sha256:1702bd22531f3c815217191e92e531f477b412fcdd789288bc00b696d0e1a0ef"
+          "size": 5134442,
+          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.11/PomodoroTray-win-Portable.zip",
+          "digest": "sha256:922127514aa0c5cd0c3f5cbc7c22078fda87117741eafe36be35291ab304cb48"
         },
         {
           "name": "PomodoroTray-win-Setup.exe",
-          "size": 14070020,
-          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.9/PomodoroTray-win-Setup.exe",
-          "digest": "sha256:2a144a7930642508e433a0e048d203d7c9164710877abc770dad3c215cd32f6d"
+          "size": 14070172,
+          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.11/PomodoroTray-win-Setup.exe",
+          "digest": "sha256:779a562d041a974fcd5c1195caf2879ee8a9ff4d6d0fd78fa06de55c50204afc"
         },
         {
           "name": "RELEASES",
-          "size": 81,
-          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.9/RELEASES",
-          "digest": "sha256:0d3cda43278430667d4acb0cf4c842fcb44ba63869f5901b57aa56094a022385"
+          "size": 82,
+          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.11/RELEASES",
+          "digest": "sha256:a53aba96abe599fdd8e25153604e93db27f054ba1e4a18a578eeaf459006e730"
         },
         {
           "name": "releases.win.json",
-          "size": 502,
-          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.9/releases.win.json",
-          "digest": "sha256:a9cdddea11242a2abb6a1e95fcc562ab3d11d69acfc36b29e3960a4b2aa2e15b"
+          "size": 506,
+          "url": "https://github.com/kreaton/PomodoroTray/releases/download/v1.0.11/releases.win.json",
+          "digest": "sha256:8b38ede98ca1e2e582f361206ea9583660e8c74fdcb08637cc4b509c664a6f92"
         }
       ]
     },
@@ -1031,45 +1031,45 @@
       "description": "Turn any web address into a Windows desktop shortcut that carries the site's own icon.",
       "language": "C#",
       "url": "https://github.com/kreaton/SaveLink",
-      "tag": "v1.0.4",
+      "tag": "v1.0.5",
       "prerelease": false,
-      "published": "2026-12-24T07:14:11Z",
+      "published": "2026-12-27T18:50:52Z",
       "assets": [
         {
           "name": "RELEASES",
           "size": 77,
-          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.4/RELEASES",
-          "digest": "sha256:9c81596b54919e9e97c075621b49caeae257490b01fef0a3c66f76926bba72cd"
+          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.5/RELEASES",
+          "digest": "sha256:7eb7f6b77a69cad95010a35ef7db9f9da7b72edc4e3b462f231694bbda0ad4bc"
         },
         {
           "name": "releases.win.json",
           "size": 486,
-          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.4/releases.win.json",
-          "digest": "sha256:e4148998e7d521292ad5a29c6581fdb4499c88951f94d6fa3442148e3f4ac355"
+          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.5/releases.win.json",
+          "digest": "sha256:a4e269b46159daa39170ea482bda757a84ed916b9eb76c48f7de73c0b3e2a494"
         },
         {
-          "name": "SaveLink-1.0.4-delta.nupkg",
-          "size": 84328,
-          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.4/SaveLink-1.0.4-delta.nupkg",
-          "digest": "sha256:a2194f11823413479cee217dfe0ea0db640582629386a1b2059ffff6429fc615"
+          "name": "SaveLink-1.0.5-delta.nupkg",
+          "size": 79507,
+          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.5/SaveLink-1.0.5-delta.nupkg",
+          "digest": "sha256:90630ceb96b6a7e182eaecd3a83a9140b757f4a987d5be0ff2e421aaec28843c"
         },
         {
-          "name": "SaveLink-1.0.4-full.nupkg",
-          "size": 3370864,
-          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.4/SaveLink-1.0.4-full.nupkg",
-          "digest": "sha256:b351a0dba46b0ffc5930af17bda91978b779c2e58ad00f937207c922455ab88f"
+          "name": "SaveLink-1.0.5-full.nupkg",
+          "size": 3370979,
+          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.5/SaveLink-1.0.5-full.nupkg",
+          "digest": "sha256:48111f1c19df478ff6f5a54c073a7057c23ec4bfcc4513ae354d5a3c5d9683d2"
         },
         {
           "name": "SaveLink-win-Portable.zip",
-          "size": 3311087,
-          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.4/SaveLink-win-Portable.zip",
-          "digest": "sha256:6fd79d5a99b0a31401a2680567f39c2ea220802413c0e7bfcbf90ca89fba0300"
+          "size": 3311202,
+          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.5/SaveLink-win-Portable.zip",
+          "digest": "sha256:e8180eb2502981eb73d9d427122ff4ddcac5885c962a08d8b898e45415b2ef74"
         },
         {
           "name": "SaveLink-win-Setup.exe",
-          "size": 11862896,
-          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.4/SaveLink-win-Setup.exe",
-          "digest": "sha256:b09b3294b83fad49274d53dd4d873cbcf407dbdcc4aa59dc2d140b48c91f0248"
+          "size": 11863011,
+          "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.5/SaveLink-win-Setup.exe",
+          "digest": "sha256:e9976de07b879e38a65ef275c0c1c1428ffa04a050e4b2a9077db5d627ce15c0"
         }
       ]
     },
@@ -1078,45 +1078,45 @@
       "description": "Watch your stocks from the Windows notification area, with the biggest move on the tray icon and alerts you set.",
       "language": "C#",
       "url": "https://github.com/kreaton/StockTray",
-      "tag": "v1.0.8",
+      "tag": "v1.0.9",
       "prerelease": false,
-      "published": "2026-12-24T07:00:55Z",
+      "published": "2026-12-27T18:50:59Z",
       "assets": [
         {
           "name": "RELEASES",
           "size": 78,
-          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.8/RELEASES",
-          "digest": "sha256:d21a117556e62375bf48dd8d0b8233b7b344b1c4697da595e9789c922ce8933f"
+          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.9/RELEASES",
+          "digest": "sha256:f74369336370a517a3b9ed1e4b8d52d4e664039dcc15ee565238db35122043bc"
         },
         {
           "name": "releases.win.json",
           "size": 491,
-          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.8/releases.win.json",
-          "digest": "sha256:a98734a37837522cb2050be90347f9d7fd6906d3f6319673bfcece0b4bf7fa60"
+          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.9/releases.win.json",
+          "digest": "sha256:d45589ce2ca2645a01eafd3aca86623dbcdeefb2f3f34474b108be2481af59e1"
         },
         {
-          "name": "StockTray-1.0.8-delta.nupkg",
-          "size": 122549,
-          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.8/StockTray-1.0.8-delta.nupkg",
-          "digest": "sha256:5484256302b186d53ad4515f6a6fb6cf1581852ac5f056acbfacaa9759185e66"
+          "name": "StockTray-1.0.9-delta.nupkg",
+          "size": 126393,
+          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.9/StockTray-1.0.9-delta.nupkg",
+          "digest": "sha256:31357febfc522df92acdab846c4c9ad2823fc1c0f8dafca7958a65f590f61f27"
         },
         {
-          "name": "StockTray-1.0.8-full.nupkg",
-          "size": 4721491,
-          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.8/StockTray-1.0.8-full.nupkg",
-          "digest": "sha256:f180097f204f1e239b8936f25a02628b23d5595a01b01c779430c0fa5b731d0b"
+          "name": "StockTray-1.0.9-full.nupkg",
+          "size": 4721650,
+          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.9/StockTray-1.0.9-full.nupkg",
+          "digest": "sha256:c6257fd78be1e6a2038226b0aee926903099337c22a5936f3855e5f62f8a4dd1"
         },
         {
           "name": "StockTray-win-Portable.zip",
-          "size": 4611933,
-          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.8/StockTray-win-Portable.zip",
-          "digest": "sha256:faae4e8894b17807f8bb43e2f9f2b4c5026ffda752ca52d7cd123572907c797d"
+          "size": 4612092,
+          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.9/StockTray-win-Portable.zip",
+          "digest": "sha256:035ed2a65f401c107177ce44a793b7c819875e21d17717625d91aaa1821f245a"
         },
         {
           "name": "StockTray-win-Setup.exe",
-          "size": 13586771,
-          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.8/StockTray-win-Setup.exe",
-          "digest": "sha256:a3afc65f9af73dda70d703306f4e64143be420e18735098ec900132a61fce22c"
+          "size": 13586930,
+          "url": "https://github.com/kreaton/StockTray/releases/download/v1.0.9/StockTray-win-Setup.exe",
+          "digest": "sha256:bbf80001d53aea96ec817e5c0d806d07738e5e451ba45f99b30de3503b3e2e90"
         }
       ]
     },
@@ -1172,45 +1172,45 @@
       "description": "A vector editor for logos and icons, for Windows: shapes, text, emoji and pen paths, saved as SVG and exported as PNG, .ico or a set of app-icon sizes.",
       "language": "C#",
       "url": "https://github.com/kreaton/Vectorite",
-      "tag": "v1.0.4",
+      "tag": "v1.0.6",
       "prerelease": false,
-      "published": "2026-12-27T16:30:14Z",
+      "published": "2026-12-27T17:45:09Z",
       "assets": [
         {
           "name": "RELEASES",
           "size": 79,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.4/RELEASES",
-          "digest": "sha256:491ad9344c73812232d320ae8bac05d9895235e60251c031981a41c9c17def10"
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.6/RELEASES",
+          "digest": "sha256:d0f49fcb95d02988ccb6dff4a4dd311a7fbb64c5d99ea4de3391fd5dced4f31e"
         },
         {
           "name": "releases.win.json",
           "size": 491,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.4/releases.win.json",
-          "digest": "sha256:dfc8e549f513f76fa9151cd007705dc9dacd8a0305b6e429cd733ee656b6b8bf"
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.6/releases.win.json",
+          "digest": "sha256:61d53a10d8a7aa195c05222027d8297e720832cb2a13447669092089fa8419d3"
         },
         {
-          "name": "Vectorite-1.0.4-delta.nupkg",
-          "size": 88803,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.4/Vectorite-1.0.4-delta.nupkg",
-          "digest": "sha256:d5efaa964d71209b2c4cd20e7000ee5d065a4098c37dc96a29b20ac653db5cee"
+          "name": "Vectorite-1.0.6-delta.nupkg",
+          "size": 34832,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.6/Vectorite-1.0.6-delta.nupkg",
+          "digest": "sha256:b2488f149161d2d8f94fc2f6db4f4861a42d250dba442edb388ae4055592014f"
         },
         {
-          "name": "Vectorite-1.0.4-full.nupkg",
-          "size": 12067329,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.4/Vectorite-1.0.4-full.nupkg",
-          "digest": "sha256:e915bc8625dbd87e9d9541b22e8c2dd5c88582964e00041706ca5f526ab06150"
+          "name": "Vectorite-1.0.6-full.nupkg",
+          "size": 12070951,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.6/Vectorite-1.0.6-full.nupkg",
+          "digest": "sha256:1052d173f4bf656befe52bf1d106e01c7fbd8a4c1de2c79a70f4d4da08416a05"
         },
         {
           "name": "Vectorite-win-Portable.zip",
-          "size": 12040260,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.4/Vectorite-win-Portable.zip",
-          "digest": "sha256:c7845ecffdc53f5cc2a75a5c99758fa4ecd2f475821a782db0c2ba4e8cf71587"
+          "size": 12043882,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.6/Vectorite-win-Portable.zip",
+          "digest": "sha256:6b5f7b10079d78a7d1fde6d2237dc89f64acb586a12e6791b0d8bfe89bde35ee"
         },
         {
           "name": "Vectorite-win-Setup.exe",
-          "size": 20527105,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.4/Vectorite-win-Setup.exe",
-          "digest": "sha256:eed3e06272d7477da5e9b594fa5cab94c2094de6a7ebb6d9729188583ac19ce4"
+          "size": 20530727,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.6/Vectorite-win-Setup.exe",
+          "digest": "sha256:b12ab03ceb3a23fedfa4b85c46c8fa34103454e0358e0d277a5955bf7d22a204"
         }
       ]
     },
@@ -1219,45 +1219,45 @@
       "description": "The current ISO week number in the Windows notification area, with a popup calendar. Built with WPF on .NET 10.",
       "language": "C#",
       "url": "https://github.com/kreaton/WeekNumberTray",
-      "tag": "v1.0.5",
+      "tag": "v1.0.6",
       "prerelease": false,
-      "published": "2026-12-24T07:00:49Z",
+      "published": "2026-12-27T18:49:46Z",
       "assets": [
         {
           "name": "RELEASES",
           "size": 83,
-          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.5/RELEASES",
-          "digest": "sha256:a3bf27ef99504262c70367fa3d5936ec8016928810764be89a84f60b526f7a37"
+          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.6/RELEASES",
+          "digest": "sha256:2d5c9a48482c4d9e3e280e18076b863608a67edcee41f62e1edf14d20b54e776"
         },
         {
           "name": "releases.win.json",
           "size": 510,
-          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.5/releases.win.json",
-          "digest": "sha256:b293aa0219842d37aacd105ab0060242f4e691fdceb7992b89638b07e0f753bc"
+          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.6/releases.win.json",
+          "digest": "sha256:9994ccfb2a7e241e676ad4dc9df14701f38ebebe3ed3b5093699263757e0b14b"
         },
         {
-          "name": "WeekNumberTray-1.0.5-delta.nupkg",
-          "size": 33561,
-          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.5/WeekNumberTray-1.0.5-delta.nupkg",
-          "digest": "sha256:60434e516445c455217071955ef38da5c18a21a929f341bb1bc321f4bbff9d54"
+          "name": "WeekNumberTray-1.0.6-delta.nupkg",
+          "size": 35756,
+          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.6/WeekNumberTray-1.0.6-delta.nupkg",
+          "digest": "sha256:47f4ad9ecaa2fa24bfcf6d7fafb741f00df615e4adb312ce7fc1afc40edad5f2"
         },
         {
-          "name": "WeekNumberTray-1.0.5-full.nupkg",
-          "size": 3220747,
-          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.5/WeekNumberTray-1.0.5-full.nupkg",
-          "digest": "sha256:c19ed6122b2f5587a98e039ae8eede847131b527257839e3afac28eb82dfbd2a"
+          "name": "WeekNumberTray-1.0.6-full.nupkg",
+          "size": 3220837,
+          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.6/WeekNumberTray-1.0.6-full.nupkg",
+          "digest": "sha256:34531d834ae6640dd7d03c42aae90630c007ff90f8deac73aacf61c6ad0fa332"
         },
         {
           "name": "WeekNumberTray-win-Portable.zip",
-          "size": 3194093,
-          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.5/WeekNumberTray-win-Portable.zip",
-          "digest": "sha256:c6765d6300c1801a1c3e518985ad1878193612d8f0f51fa752380e740e7056de"
+          "size": 3194183,
+          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.6/WeekNumberTray-win-Portable.zip",
+          "digest": "sha256:c94b7bc5092a0b5f3dd679e216a9bcfbda03c2d276265c4316348d0842918276"
         },
         {
           "name": "WeekNumberTray-win-Setup.exe",
-          "size": 11680523,
-          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.5/WeekNumberTray-win-Setup.exe",
-          "digest": "sha256:be33bacea52e5002234a0ebc5166c3778284fa74101baff540f7aa867421ddbe"
+          "size": 11680613,
+          "url": "https://github.com/kreaton/WeekNumberTray/releases/download/v1.0.6/WeekNumberTray-win-Setup.exe",
+          "digest": "sha256:0394505cb7be36313a59861e74063bacede4be536adadc4797ed2fd4bdb5e1a7"
         }
       ]
     },
@@ -1266,45 +1266,45 @@
       "description": "",
       "language": "C#",
       "url": "https://github.com/kreaton/ZaptecCharger",
-      "tag": "v1.1.6",
+      "tag": "v1.1.7",
       "prerelease": false,
-      "published": "2026-12-26T07:57:07Z",
+      "published": "2026-12-27T18:50:37Z",
       "assets": [
         {
           "name": "RELEASES",
           "size": 82,
-          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.6/RELEASES",
-          "digest": "sha256:ad31e5239a3eabaf34290f771f43d191e3e59617f5b0bf3c29e5991bfd6aa8bc"
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.7/RELEASES",
+          "digest": "sha256:cb46965b21a8377912f304efb4e8a13775bd612ca39779894a2ce7b49267252f"
         },
         {
           "name": "releases.win.json",
-          "size": 507,
-          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.6/releases.win.json",
-          "digest": "sha256:a28f58f60a68b3f896efc6fde3ec0f7c51a1f2364468bf4004252d2f522d826b"
+          "size": 506,
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.7/releases.win.json",
+          "digest": "sha256:20b73f5df1640d95ec013052bca298220b223e14d29148227ca50e0312f06287"
         },
         {
-          "name": "ZaptecMonitor-1.1.6-delta.nupkg",
-          "size": 131322,
-          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.6/ZaptecMonitor-1.1.6-delta.nupkg",
-          "digest": "sha256:2fb79f679b8484be04211b6199a9df5583daf9b1ce5c894fa9bd97c3a8d84226"
+          "name": "ZaptecMonitor-1.1.7-delta.nupkg",
+          "size": 90846,
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.7/ZaptecMonitor-1.1.7-delta.nupkg",
+          "digest": "sha256:035ca0899c0483bf57dd8f7653657fa5b87f73ce76c9bc56ffa4b15c38a43ed0"
         },
         {
-          "name": "ZaptecMonitor-1.1.6-full.nupkg",
-          "size": 3588123,
-          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.6/ZaptecMonitor-1.1.6-full.nupkg",
-          "digest": "sha256:7c210e58dff822484bf875c284de70fa7069bbd9ef267df987a19a4e104b293e"
+          "name": "ZaptecMonitor-1.1.7-full.nupkg",
+          "size": 3588207,
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.7/ZaptecMonitor-1.1.7-full.nupkg",
+          "digest": "sha256:36b8a5393ca82665454d6ed22a62ffdb9ce831bb0e889baded3c5c0d31b468ea"
         },
         {
           "name": "ZaptecMonitor-win-Portable.zip",
-          "size": 3516499,
-          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.6/ZaptecMonitor-win-Portable.zip",
-          "digest": "sha256:426b24d524b1225ae566cc737f27c81f02d181c86a723fb9de4ed01598242d6b"
+          "size": 3516582,
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.7/ZaptecMonitor-win-Portable.zip",
+          "digest": "sha256:3f3116962579ad0f345b738077e611e3c3537f49fbd8e93fee0fd12ffafc2197"
         },
         {
           "name": "ZaptecMonitor-win-Setup.exe",
-          "size": 12092955,
-          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.6/ZaptecMonitor-win-Setup.exe",
-          "digest": "sha256:81cc48b5529d5ff0563fb71c2f33c1754978477d26780f77f4d87c2b0d86dc69"
+          "size": 12093039,
+          "url": "https://github.com/kreaton/ZaptecCharger/releases/download/v1.1.7/ZaptecMonitor-win-Setup.exe",
+          "digest": "sha256:87a8d103ad25eab16f9f88102194be0b444c73b32aa19f5bb2dfdc6eba87d7c1"
         }
       ]
     }
