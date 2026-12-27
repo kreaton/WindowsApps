@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-27T05:21:55.646Z",
+  "generated": "2026-12-27T09:43:00.118Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -210,66 +210,120 @@
     },
     {
       "name": "Edit3270",
-      "description": "A text editor for your PC that looks and works like ISPF Edit and XEDIT on an IBM 3270 terminal. For Windows and Linux.",
+      "description": "A text editor for your PC or Mac that looks and works like ISPF Edit and XEDIT on an IBM 3270 terminal. For Windows, Mac and Linux.",
       "language": "C#",
       "url": "https://github.com/kreaton/Edit3270",
-      "tag": "v1.0.5",
+      "tag": "v1.0.6",
       "prerelease": false,
-      "published": "2026-12-26T16:26:45Z",
+      "published": "2026-12-27T09:39:24Z",
       "assets": [
         {
-          "name": "Edit3270-1.0.5-delta.nupkg",
-          "size": 105381,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.5/Edit3270-1.0.5-delta.nupkg",
-          "digest": "sha256:950fa600fb1df2cf86835403d73c8dc805d5ddbd339dfdbd14e2be92b29417a0"
+          "name": "Edit3270-1.0.6-delta.nupkg",
+          "size": 102904,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-1.0.6-delta.nupkg",
+          "digest": "sha256:40a6adf714f0f957ea09eecd922e22b41fcd5e2970ea52f1bae08b4970a9577b"
         },
         {
-          "name": "Edit3270-1.0.5-full.nupkg",
-          "size": 15056119,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.5/Edit3270-1.0.5-full.nupkg",
-          "digest": "sha256:507f65e9583f721863be7a8bed004ce67afdcf3cc5ecd26c56ad599ed213092a"
+          "name": "Edit3270-1.0.6-full.nupkg",
+          "size": 15056928,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-1.0.6-full.nupkg",
+          "digest": "sha256:810fb890ba88aeb8364242e4715afeac5fcc8dc78c1d7397082e28dbb1ff38e6"
         },
         {
-          "name": "Edit3270-1.0.5-linux-full.nupkg",
-          "size": 50390616,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.5/Edit3270-1.0.5-linux-full.nupkg",
-          "digest": "sha256:1b1c71ef114d1d6938a95b9a3a2118f3c38891e0c718572befc7027ac147a657"
+          "name": "Edit3270-1.0.6-linux-delta.nupkg",
+          "size": 443868,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-1.0.6-linux-delta.nupkg",
+          "digest": "sha256:7ceda69688cb0e64e99597b25c418832639f7b3b7b111d0412a085fa13491af2"
+        },
+        {
+          "name": "Edit3270-1.0.6-linux-full.nupkg",
+          "size": 50391755,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-1.0.6-linux-full.nupkg",
+          "digest": "sha256:bd7895c93d4bac7e24021ff35f13edc010ae7d7830930a3c7683e7840c1e45cf"
+        },
+        {
+          "name": "Edit3270-1.0.6-osx-arm64-full.nupkg",
+          "size": 50413357,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-1.0.6-osx-arm64-full.nupkg",
+          "digest": "sha256:ec6c107642dc176db97a01b4a0492f4adb340140ead7ea2b6cbdffaba707f584"
+        },
+        {
+          "name": "Edit3270-1.0.6-osx-x64-full.nupkg",
+          "size": 52854689,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-1.0.6-osx-x64-full.nupkg",
+          "digest": "sha256:36412f6af1381901e97ffea47d2700bc233dc7ba0a3e2e245aa2121762125bb1"
+        },
+        {
+          "name": "Edit3270-osx-arm64-Portable.zip",
+          "size": 49127552,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-osx-arm64-Portable.zip",
+          "digest": "sha256:f058a20b3da49161bf9abaf35e8945f200f47fb3dcca372f1d11032f9b6ed63e"
+        },
+        {
+          "name": "Edit3270-osx-arm64-Setup.pkg",
+          "size": 48739861,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-osx-arm64-Setup.pkg",
+          "digest": "sha256:1bd8e2654a46acec333c343ab47a22e223835c6926b8ecebf861d2f8209f31e5"
+        },
+        {
+          "name": "Edit3270-osx-x64-Portable.zip",
+          "size": 51447449,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-osx-x64-Portable.zip",
+          "digest": "sha256:5c33e1643593ea2443b8595e546357e264dd98e9abfc3b7f9178674f00a975f2"
+        },
+        {
+          "name": "Edit3270-osx-x64-Setup.pkg",
+          "size": 51050856,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-osx-x64-Setup.pkg",
+          "digest": "sha256:9f3fe8789b94bea2ae81d8037ae59fe212246fef9928ccd1d1f984256b227b87"
         },
         {
           "name": "Edit3270-win-Portable.zip",
-          "size": 15005155,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.5/Edit3270-win-Portable.zip",
-          "digest": "sha256:055defad516d7b2746573c8f2161d407fe089f344b6e3ad5686997f8057992da"
+          "size": 15005964,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-win-Portable.zip",
+          "digest": "sha256:c81fe7bb316c3b711cdad160ec41e7229299b20f394f4c869322c37564dea54d"
         },
         {
           "name": "Edit3270-win-Setup.exe",
-          "size": 23539447,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.5/Edit3270-win-Setup.exe",
-          "digest": "sha256:d8bb30e9856da9906ba0130013a904eebc7b607487a9b68f502738bae8104e50"
+          "size": 23540256,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-win-Setup.exe",
+          "digest": "sha256:c63dc56b9ffff75b028f2aad013d3abce22603f5584e22e313198adf6bda6443"
         },
         {
           "name": "Edit3270.AppImage",
-          "size": 51050858,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.5/Edit3270.AppImage",
-          "digest": "sha256:4bdd43102dc7aa5847f976cb14aea1dcc6d8879b6dd692ca986bf854ab128682"
+          "size": 51051871,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270.AppImage",
+          "digest": "sha256:145cba3a646a3c6e616117ad7c668d16500cddca7777431dfb8c8ea8ce517f43"
         },
         {
           "name": "RELEASES",
           "size": 78,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.5/RELEASES",
-          "digest": "sha256:e4de5ee4e9c006e404e606cc00ecd9c9f8af6392e3e15a6238b071d9fb67a5de"
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/RELEASES",
+          "digest": "sha256:5a0ffe911bfb26c6e3397e481ec35eec2e2e4aa73e72f8c9ecb5f904db705b2d"
         },
         {
           "name": "releases.linux.json",
-          "size": 256,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.5/releases.linux.json",
-          "digest": "sha256:43ae4e6e3403cc5280146dc04f7828ed9637b76692565e819becea75b2c89eda"
+          "size": 500,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/releases.linux.json",
+          "digest": "sha256:78e18c8d385624d48198f8d0b1f84e13f0389ab97ea64a28c5f99521f7255b9f"
+        },
+        {
+          "name": "releases.osx-arm64.json",
+          "size": 260,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/releases.osx-arm64.json",
+          "digest": "sha256:95547f9119203c800484a90858a3225db2694865fd9335c4d43169694c84a3f7"
+        },
+        {
+          "name": "releases.osx-x64.json",
+          "size": 258,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/releases.osx-x64.json",
+          "digest": "sha256:73f1639d40cdbaa4f9ae21ade4d4c039cb1a7912e63c880630f303751ff5cd1d"
         },
         {
           "name": "releases.win.json",
           "size": 488,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.5/releases.win.json",
-          "digest": "sha256:2fcd96508087cbbcf1f6cd68717824a38fd0205b872cc5cd6480d2a99bec7550"
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/releases.win.json",
+          "digest": "sha256:2652349d2bf43a01535e6e1b790f24985aae5504ae20a778368aef7668d79978"
         }
       ]
     },
@@ -836,45 +890,45 @@
       "description": "A transparent, always-on-top analog clock for Windows, with replaceable clock faces and several time systems.",
       "language": "C#",
       "url": "https://github.com/kreaton/OverlayClock",
-      "tag": "v1.1.13",
+      "tag": "v1.1.14",
       "prerelease": false,
-      "published": "2026-12-24T07:01:08Z",
+      "published": "2026-12-27T09:27:27Z",
       "assets": [
         {
-          "name": "OverlayClock-1.1.13-delta.nupkg",
-          "size": 35408,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.13/OverlayClock-1.1.13-delta.nupkg",
-          "digest": "sha256:82246ac0e9f437260d4df4eeca076675cbc38e07b925be36eef825686d67daf4"
+          "name": "OverlayClock-1.1.14-delta.nupkg",
+          "size": 73446,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.14/OverlayClock-1.1.14-delta.nupkg",
+          "digest": "sha256:475f3aa9f2962283a7d817e860a3cdee35f3a7c14ded172c6778d259539b240d"
         },
         {
-          "name": "OverlayClock-1.1.13-full.nupkg",
-          "size": 3193075,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.13/OverlayClock-1.1.13-full.nupkg",
-          "digest": "sha256:591cb1888f2bfcc0ee1c53116cb1b756731a86b03131d2464a06fcd1caf56e05"
+          "name": "OverlayClock-1.1.14-full.nupkg",
+          "size": 3221642,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.14/OverlayClock-1.1.14-full.nupkg",
+          "digest": "sha256:d11a6f50c4eba7a794f0d62d84f6fad78a09fbe0a825c2c4c34dca5543275ac3"
         },
         {
           "name": "OverlayClock-win-Portable.zip",
-          "size": 3170417,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.13/OverlayClock-win-Portable.zip",
-          "digest": "sha256:7fd4e05d265e3d730e792a4bb98d6f3c244d96f64625589c36b02e6d175578e4"
+          "size": 3198984,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.14/OverlayClock-win-Portable.zip",
+          "digest": "sha256:50a0041b0f16bffa11cf34a7384a32c875c17e26170c807476897f9f62b36dd0"
         },
         {
           "name": "OverlayClock-win-Setup.exe",
-          "size": 11736819,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.13/OverlayClock-win-Setup.exe",
-          "digest": "sha256:13bd4d7c965764295ce9179dd73c1f22cd038216500e9159240f757ae788c1cd"
+          "size": 11765386,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.14/OverlayClock-win-Setup.exe",
+          "digest": "sha256:c277c23c86c17bd9fa0438578254e5f6cd51c3bced05efa9027655909f4dc117"
         },
         {
           "name": "RELEASES",
           "size": 82,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.13/RELEASES",
-          "digest": "sha256:0b4286a64c3860b55defdd2932d4216dd4bb7557de2c9573201b8837c5cdae8d"
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.14/RELEASES",
+          "digest": "sha256:1140c8c0c52b0cc98327517a162714fee429a3ed583bf4d062b2e23f04fe7cf4"
         },
         {
           "name": "releases.win.json",
           "size": 506,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.13/releases.win.json",
-          "digest": "sha256:2ddd3e700e03357debb3e0bfbec156d2f82ecaaf3939d7c36192db009c18735a"
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.14/releases.win.json",
+          "digest": "sha256:692f38851e66a0540bb01277ed0c67b232bc618ccffadc78df1f93f25c4d1c50"
         }
       ]
     },
