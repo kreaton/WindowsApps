@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-28T17:21:45.691Z",
+  "generated": "2026-12-28T17:51:03.937Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -945,6 +945,113 @@
       ]
     },
     {
+      "name": "PetSimulator",
+      "description": "A Commodore PET with BASIC 2.0 for Windows, Mac and Linux: full-screen editor, graphics characters and sample programs. Saves programs as text files instead of on tape.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/PetSimulator",
+      "tag": "v1.0.0",
+      "prerelease": false,
+      "published": "2026-12-28T17:49:59Z",
+      "assets": [
+        {
+          "name": "PetSimulator-1.0.0-full.nupkg",
+          "size": 14757195,
+          "url": "https://github.com/kreaton/PetSimulator/releases/download/v1.0.0/PetSimulator-1.0.0-full.nupkg",
+          "digest": "sha256:635a6db7b61e2649351feb57a2d6afc358fd03aedf974e3b695ef7d3f7e9f04b"
+        },
+        {
+          "name": "PetSimulator-1.0.0-linux-full.nupkg",
+          "size": 50171057,
+          "url": "https://github.com/kreaton/PetSimulator/releases/download/v1.0.0/PetSimulator-1.0.0-linux-full.nupkg",
+          "digest": "sha256:e39a2bdb0c59b15aeb7f762d0d9b6387413073d1bf88634d7928952c869ade29"
+        },
+        {
+          "name": "PetSimulator-1.0.0-osx-arm64-full.nupkg",
+          "size": 50167780,
+          "url": "https://github.com/kreaton/PetSimulator/releases/download/v1.0.0/PetSimulator-1.0.0-osx-arm64-full.nupkg",
+          "digest": "sha256:710f1f91eb16309d82a56f20183e7c9f2b7452714d03a5a3fde0db78a07a8a7c"
+        },
+        {
+          "name": "PetSimulator-1.0.0-osx-x64-full.nupkg",
+          "size": 52609228,
+          "url": "https://github.com/kreaton/PetSimulator/releases/download/v1.0.0/PetSimulator-1.0.0-osx-x64-full.nupkg",
+          "digest": "sha256:6dfa0886ff3e05b5e1d011bece69aad084bb8c44f4b3c294c78509573d196e27"
+        },
+        {
+          "name": "PetSimulator-osx-arm64-Portable.zip",
+          "size": 48890096,
+          "url": "https://github.com/kreaton/PetSimulator/releases/download/v1.0.0/PetSimulator-osx-arm64-Portable.zip",
+          "digest": "sha256:58155740dd9d5430c03c1f3fe954b2efa275d4ddab3564c8278d20b50239471e"
+        },
+        {
+          "name": "PetSimulator-osx-arm64-Setup.pkg",
+          "size": 48491869,
+          "url": "https://github.com/kreaton/PetSimulator/releases/download/v1.0.0/PetSimulator-osx-arm64-Setup.pkg",
+          "digest": "sha256:b964a54a6fcc1a8f257c9fe9e1bb320054a2a86df2d8f82e179359d09b5458dc"
+        },
+        {
+          "name": "PetSimulator-osx-x64-Portable.zip",
+          "size": 51210398,
+          "url": "https://github.com/kreaton/PetSimulator/releases/download/v1.0.0/PetSimulator-osx-x64-Portable.zip",
+          "digest": "sha256:e4d5632687852b0d4e213b9fb2fe7770f63c2dddee4a9ee44805c39e40a12426"
+        },
+        {
+          "name": "PetSimulator-osx-x64-Setup.pkg",
+          "size": 50804684,
+          "url": "https://github.com/kreaton/PetSimulator/releases/download/v1.0.0/PetSimulator-osx-x64-Setup.pkg",
+          "digest": "sha256:dc7e75c7bc34c9985268b106274cd4470b20d1b7b75a6b43c6cff8928469ebfa"
+        },
+        {
+          "name": "PetSimulator-win-Portable.zip",
+          "size": 14730141,
+          "url": "https://github.com/kreaton/PetSimulator/releases/download/v1.0.0/PetSimulator-win-Portable.zip",
+          "digest": "sha256:362cb99efd9026bd96566ad1be5d808cd04040a7c80086c0cae178297d030cc5"
+        },
+        {
+          "name": "PetSimulator-win-Setup.exe",
+          "size": 23217483,
+          "url": "https://github.com/kreaton/PetSimulator/releases/download/v1.0.0/PetSimulator-win-Setup.exe",
+          "digest": "sha256:d14fe9fe73b46158b81ea5f3c21899b0701fe4d29c5f3cbccda376b5df018d40"
+        },
+        {
+          "name": "PetSimulator.AppImage",
+          "size": 50836370,
+          "url": "https://github.com/kreaton/PetSimulator/releases/download/v1.0.0/PetSimulator.AppImage",
+          "digest": "sha256:10087f06cd42390468cf0aef89a24ff0d9a37422230f210e6c9c2f3a609e5131"
+        },
+        {
+          "name": "RELEASES",
+          "size": 82,
+          "url": "https://github.com/kreaton/PetSimulator/releases/download/v1.0.0/RELEASES",
+          "digest": "sha256:6abf520bb8c9bd7b6ee8a5b3ca71896a783f2200477e64619dd80dfae4bee323"
+        },
+        {
+          "name": "releases.linux.json",
+          "size": 264,
+          "url": "https://github.com/kreaton/PetSimulator/releases/download/v1.0.0/releases.linux.json",
+          "digest": "sha256:ea9e8624b9bdb0385eca9e410bb8beef20fa7c3e006b7ee403643ba0bbfbb50a"
+        },
+        {
+          "name": "releases.osx-arm64.json",
+          "size": 268,
+          "url": "https://github.com/kreaton/PetSimulator/releases/download/v1.0.0/releases.osx-arm64.json",
+          "digest": "sha256:10975391e7e7299e9bf609423354a3b7e30c5ebb5bd8907d022e9185588278c5"
+        },
+        {
+          "name": "releases.osx-x64.json",
+          "size": 266,
+          "url": "https://github.com/kreaton/PetSimulator/releases/download/v1.0.0/releases.osx-x64.json",
+          "digest": "sha256:02c554e9b9735abbb7fd160fb6d375c950aa53bffb17f17ab326f4525a91f70e"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 258,
+          "url": "https://github.com/kreaton/PetSimulator/releases/download/v1.0.0/releases.win.json",
+          "digest": "sha256:4afdccf34666c55440b56b6757f87dfb6fa35b5a8068a305556018873607df91"
+        }
+      ]
+    },
+    {
       "name": "PomodoroTray",
       "description": "A Pomodoro timer in the Windows notification area: the tray icon counts down and tells you when to take a break.",
       "language": "C#",
@@ -1082,6 +1189,113 @@
           "size": 11863011,
           "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.5/SaveLink-win-Setup.exe",
           "digest": "sha256:e9976de07b879e38a65ef275c0c1c1428ffa04a050e4b2a9077db5d627ce15c0"
+        }
+      ]
+    },
+    {
+      "name": "SR56",
+      "description": "A simulator of the Texas Instruments SR-56 programmable calculator from 1976, with programs saved as text files. For Windows, Mac and Linux.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/SR56",
+      "tag": "v1.0.0",
+      "prerelease": false,
+      "published": "2026-12-28T17:50:54Z",
+      "assets": [
+        {
+          "name": "RELEASES",
+          "size": 74,
+          "url": "https://github.com/kreaton/SR56/releases/download/v1.0.0/RELEASES",
+          "digest": "sha256:e4779eccb8ab2e3cb0f1b70b010f3c814459e1c450c3795673dfcb689b137658"
+        },
+        {
+          "name": "releases.linux.json",
+          "size": 248,
+          "url": "https://github.com/kreaton/SR56/releases/download/v1.0.0/releases.linux.json",
+          "digest": "sha256:444827f82360a978bc4b771b0318be731701575977d0fe704992fc67b8d487b8"
+        },
+        {
+          "name": "releases.osx-arm64.json",
+          "size": 252,
+          "url": "https://github.com/kreaton/SR56/releases/download/v1.0.0/releases.osx-arm64.json",
+          "digest": "sha256:d4e193e30c5045d1ca32f470cb2f8bc3a5151927bc694b09ae937535eec83bed"
+        },
+        {
+          "name": "releases.osx-x64.json",
+          "size": 250,
+          "url": "https://github.com/kreaton/SR56/releases/download/v1.0.0/releases.osx-x64.json",
+          "digest": "sha256:9689579510b771408c92753583ae68971a06e23f98a73a16accb0e71f85a52ab"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 242,
+          "url": "https://github.com/kreaton/SR56/releases/download/v1.0.0/releases.win.json",
+          "digest": "sha256:4cad1b6a387ac830a888a607390af5c4b475216365dcf3db1225874b7f3caabf"
+        },
+        {
+          "name": "Sr56-1.0.0-full.nupkg",
+          "size": 15637226,
+          "url": "https://github.com/kreaton/SR56/releases/download/v1.0.0/Sr56-1.0.0-full.nupkg",
+          "digest": "sha256:55eb00470197cfc2788ee75c39092478c2ce7d3e585c690dfed54cdfc9df7f79"
+        },
+        {
+          "name": "Sr56-1.0.0-linux-full.nupkg",
+          "size": 51063896,
+          "url": "https://github.com/kreaton/SR56/releases/download/v1.0.0/Sr56-1.0.0-linux-full.nupkg",
+          "digest": "sha256:000e5f2f00df8e2a39af4c865501179167d1cb875471d10b742f1d5913e71d6d"
+        },
+        {
+          "name": "Sr56-1.0.0-osx-arm64-full.nupkg",
+          "size": 51082404,
+          "url": "https://github.com/kreaton/SR56/releases/download/v1.0.0/Sr56-1.0.0-osx-arm64-full.nupkg",
+          "digest": "sha256:47321ae3d8a152935deb51d65f31b86e40eb9c64adfa5c341221676061c6e30b"
+        },
+        {
+          "name": "Sr56-1.0.0-osx-x64-full.nupkg",
+          "size": 53523566,
+          "url": "https://github.com/kreaton/SR56/releases/download/v1.0.0/Sr56-1.0.0-osx-x64-full.nupkg",
+          "digest": "sha256:f1f1fee03ff70b3a8e2fd07386b4b0843ea5ce1fb7b76e614dad9062572b117c"
+        },
+        {
+          "name": "Sr56-osx-arm64-Portable.zip",
+          "size": 49764663,
+          "url": "https://github.com/kreaton/SR56/releases/download/v1.0.0/Sr56-osx-arm64-Portable.zip",
+          "digest": "sha256:43b08d113b9c20eea45db8292c1f10912ac7535c4a462a3278d01615a5fe0a88"
+        },
+        {
+          "name": "Sr56-osx-arm64-Setup.pkg",
+          "size": 49356986,
+          "url": "https://github.com/kreaton/SR56/releases/download/v1.0.0/Sr56-osx-arm64-Setup.pkg",
+          "digest": "sha256:11b2278648d0a6527e4db05df3957ed8641a5be4ff1599f880d514b9e57fa884"
+        },
+        {
+          "name": "Sr56-osx-x64-Portable.zip",
+          "size": 52083945,
+          "url": "https://github.com/kreaton/SR56/releases/download/v1.0.0/Sr56-osx-x64-Portable.zip",
+          "digest": "sha256:f5d12cf9abfd890444719b315dfb294c0b42988ed45b1ed4d699284b7514e934"
+        },
+        {
+          "name": "Sr56-osx-x64-Setup.pkg",
+          "size": 51665217,
+          "url": "https://github.com/kreaton/SR56/releases/download/v1.0.0/Sr56-osx-x64-Setup.pkg",
+          "digest": "sha256:f210dbc5bd16f393d76ffcf7caef5d25e18431e3aee8224d197a82d197b31fa0"
+        },
+        {
+          "name": "Sr56-win-Portable.zip",
+          "size": 15623290,
+          "url": "https://github.com/kreaton/SR56/releases/download/v1.0.0/Sr56-win-Portable.zip",
+          "digest": "sha256:790d625bbd5af41a347f80a2819793836fe1e640b8d618c3db25bf9f9b37a6c1"
+        },
+        {
+          "name": "Sr56-win-Setup.exe",
+          "size": 24083690,
+          "url": "https://github.com/kreaton/SR56/releases/download/v1.0.0/Sr56-win-Setup.exe",
+          "digest": "sha256:53cc14114e0b0d35c1bd47d474fbc7da7197b5646d352de70bd2c83202cd2e86"
+        },
+        {
+          "name": "Sr56.AppImage",
+          "size": 51751081,
+          "url": "https://github.com/kreaton/SR56/releases/download/v1.0.0/Sr56.AppImage",
+          "digest": "sha256:5da91c0ee82d136fba0cf0a114e306deb394eceb688fb7c774fa34615f2cd09d"
         }
       ]
     },
