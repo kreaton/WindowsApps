@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-27T23:21:35.729Z",
+  "generated": "2026-12-28T04:56:53.657Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -213,117 +213,129 @@
       "description": "A text editor for your PC or Mac that looks and works like ISPF Edit and XEDIT on an IBM 3270 terminal. For Windows, Mac and Linux.",
       "language": "C#",
       "url": "https://github.com/kreaton/Edit3270",
-      "tag": "v1.0.6",
+      "tag": "v1.0.7",
       "prerelease": false,
-      "published": "2026-12-27T09:39:24Z",
+      "published": "2026-12-28T04:19:38Z",
       "assets": [
         {
-          "name": "Edit3270-1.0.6-delta.nupkg",
-          "size": 102904,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-1.0.6-delta.nupkg",
-          "digest": "sha256:40a6adf714f0f957ea09eecd922e22b41fcd5e2970ea52f1bae08b4970a9577b"
+          "name": "Edit3270-1.0.7-delta.nupkg",
+          "size": 65542,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.7/Edit3270-1.0.7-delta.nupkg",
+          "digest": "sha256:a5e9aaacbe31d23f8102cf7f61ed5670ea0fbb88cef7f101c1394a16ecb96c7c"
         },
         {
-          "name": "Edit3270-1.0.6-full.nupkg",
-          "size": 15056928,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-1.0.6-full.nupkg",
-          "digest": "sha256:810fb890ba88aeb8364242e4715afeac5fcc8dc78c1d7397082e28dbb1ff38e6"
+          "name": "Edit3270-1.0.7-full.nupkg",
+          "size": 15056899,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.7/Edit3270-1.0.7-full.nupkg",
+          "digest": "sha256:97588e8d1721048b11d16cb6cd2888e850d077c7ada0ee209c4444f56fe018dc"
         },
         {
-          "name": "Edit3270-1.0.6-linux-delta.nupkg",
-          "size": 443868,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-1.0.6-linux-delta.nupkg",
-          "digest": "sha256:7ceda69688cb0e64e99597b25c418832639f7b3b7b111d0412a085fa13491af2"
+          "name": "Edit3270-1.0.7-linux-delta.nupkg",
+          "size": 179620,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.7/Edit3270-1.0.7-linux-delta.nupkg",
+          "digest": "sha256:3da89238ede691eeb4ea9244714b4334a88f5b82b9a24a56ff59ae18d532b348"
         },
         {
-          "name": "Edit3270-1.0.6-linux-full.nupkg",
-          "size": 50391755,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-1.0.6-linux-full.nupkg",
-          "digest": "sha256:bd7895c93d4bac7e24021ff35f13edc010ae7d7830930a3c7683e7840c1e45cf"
+          "name": "Edit3270-1.0.7-linux-full.nupkg",
+          "size": 50391796,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.7/Edit3270-1.0.7-linux-full.nupkg",
+          "digest": "sha256:a88b4a22c5a1cd8c70971628f2b5bad75686bb0369ebcce82677a67deb56f9d6"
         },
         {
-          "name": "Edit3270-1.0.6-osx-arm64-full.nupkg",
-          "size": 50413357,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-1.0.6-osx-arm64-full.nupkg",
-          "digest": "sha256:ec6c107642dc176db97a01b4a0492f4adb340140ead7ea2b6cbdffaba707f584"
+          "name": "Edit3270-1.0.7-osx-arm64-delta.nupkg",
+          "size": 89973,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.7/Edit3270-1.0.7-osx-arm64-delta.nupkg",
+          "digest": "sha256:965bf6902ce3b72096040ca23c5b8bc046fa311de15daa62497768bfb86e4574"
         },
         {
-          "name": "Edit3270-1.0.6-osx-x64-full.nupkg",
-          "size": 52854689,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-1.0.6-osx-x64-full.nupkg",
-          "digest": "sha256:36412f6af1381901e97ffea47d2700bc233dc7ba0a3e2e245aa2121762125bb1"
+          "name": "Edit3270-1.0.7-osx-arm64-full.nupkg",
+          "size": 50413346,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.7/Edit3270-1.0.7-osx-arm64-full.nupkg",
+          "digest": "sha256:3dd73cabd54a39493170376b0d8a76a140862e3508f360f5d9b84ab078062d37"
+        },
+        {
+          "name": "Edit3270-1.0.7-osx-x64-delta.nupkg",
+          "size": 90054,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.7/Edit3270-1.0.7-osx-x64-delta.nupkg",
+          "digest": "sha256:df4e0d38f5fefef2771aeb6868629adfeeb136709092aa149cdfbb6434596108"
+        },
+        {
+          "name": "Edit3270-1.0.7-osx-x64-full.nupkg",
+          "size": 52854680,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.7/Edit3270-1.0.7-osx-x64-full.nupkg",
+          "digest": "sha256:d85ae0abc70dffe13f478f501f25d50d4b361f79f348170ce39c29b9dc999d77"
         },
         {
           "name": "Edit3270-osx-arm64-Portable.zip",
-          "size": 49127552,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-osx-arm64-Portable.zip",
-          "digest": "sha256:f058a20b3da49161bf9abaf35e8945f200f47fb3dcca372f1d11032f9b6ed63e"
+          "size": 49127546,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.7/Edit3270-osx-arm64-Portable.zip",
+          "digest": "sha256:de3b992e98e1e621c773c4cd9902f6b8c128bea6e3f42e4b5ae9b2c15b10d672"
         },
         {
           "name": "Edit3270-osx-arm64-Setup.pkg",
-          "size": 48739861,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-osx-arm64-Setup.pkg",
-          "digest": "sha256:1bd8e2654a46acec333c343ab47a22e223835c6926b8ecebf861d2f8209f31e5"
+          "size": 48739821,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.7/Edit3270-osx-arm64-Setup.pkg",
+          "digest": "sha256:fd39134f80350ce67e616efbae05dbb47e09b25505652077f94aa225fabf3e12"
         },
         {
           "name": "Edit3270-osx-x64-Portable.zip",
-          "size": 51447449,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-osx-x64-Portable.zip",
-          "digest": "sha256:5c33e1643593ea2443b8595e546357e264dd98e9abfc3b7f9178674f00a975f2"
+          "size": 51447435,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.7/Edit3270-osx-x64-Portable.zip",
+          "digest": "sha256:031e5f9c84731c1589cc66739f90b86d556fc9aa88a946dc64e08efb218b1144"
         },
         {
           "name": "Edit3270-osx-x64-Setup.pkg",
-          "size": 51050856,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-osx-x64-Setup.pkg",
-          "digest": "sha256:9f3fe8789b94bea2ae81d8037ae59fe212246fef9928ccd1d1f984256b227b87"
+          "size": 51050848,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.7/Edit3270-osx-x64-Setup.pkg",
+          "digest": "sha256:2da4d855bdb1378ba5d5cce4d3faf591ee1c721a7ed8f60e382a70098927b0ce"
         },
         {
           "name": "Edit3270-win-Portable.zip",
-          "size": 15005964,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-win-Portable.zip",
-          "digest": "sha256:c81fe7bb316c3b711cdad160ec41e7229299b20f394f4c869322c37564dea54d"
+          "size": 15005935,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.7/Edit3270-win-Portable.zip",
+          "digest": "sha256:b523f08b276ab3bf9655928ae0d00a8e733d83a6babc1b696a7f9ec62a353399"
         },
         {
           "name": "Edit3270-win-Setup.exe",
-          "size": 23540256,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270-win-Setup.exe",
-          "digest": "sha256:c63dc56b9ffff75b028f2aad013d3abce22603f5584e22e313198adf6bda6443"
+          "size": 23540227,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.7/Edit3270-win-Setup.exe",
+          "digest": "sha256:31bc666620d10df1cd4189f9f2cdea68b2226f363817fef03f7b36bb6536c183"
         },
         {
           "name": "Edit3270.AppImage",
-          "size": 51051871,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/Edit3270.AppImage",
-          "digest": "sha256:145cba3a646a3c6e616117ad7c668d16500cddca7777431dfb8c8ea8ce517f43"
+          "size": 51055952,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.7/Edit3270.AppImage",
+          "digest": "sha256:d50d6355e58bca2f8e62a0309b65c2b69e3d5d86729ef696ff1464eb0775fac3"
         },
         {
           "name": "RELEASES",
           "size": 78,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/RELEASES",
-          "digest": "sha256:5a0ffe911bfb26c6e3397e481ec35eec2e2e4aa73e72f8c9ecb5f904db705b2d"
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.7/RELEASES",
+          "digest": "sha256:a6991df7798fdb87f5e405c4ebf79bf37bd9c1b5cef1105272ff7e750ef2882f"
         },
         {
           "name": "releases.linux.json",
           "size": 500,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/releases.linux.json",
-          "digest": "sha256:78e18c8d385624d48198f8d0b1f84e13f0389ab97ea64a28c5f99521f7255b9f"
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.7/releases.linux.json",
+          "digest": "sha256:fb23748368872dca31b34855ea431bf83ac4f6c169aa7276431d25eef8a85521"
         },
         {
           "name": "releases.osx-arm64.json",
-          "size": 260,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/releases.osx-arm64.json",
-          "digest": "sha256:95547f9119203c800484a90858a3225db2694865fd9335c4d43169694c84a3f7"
+          "size": 507,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.7/releases.osx-arm64.json",
+          "digest": "sha256:db7fc9819706037e0b536761fab626208246626238dc88707b34e6fda2bfea86"
         },
         {
           "name": "releases.osx-x64.json",
-          "size": 258,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/releases.osx-x64.json",
-          "digest": "sha256:73f1639d40cdbaa4f9ae21ade4d4c039cb1a7912e63c880630f303751ff5cd1d"
+          "size": 503,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.7/releases.osx-x64.json",
+          "digest": "sha256:b2d21fdd05c338b1815ff6875de4c7af7ae9c3cbc3cb0ae965474de5863d34bf"
         },
         {
           "name": "releases.win.json",
-          "size": 488,
-          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.6/releases.win.json",
-          "digest": "sha256:2652349d2bf43a01535e6e1b790f24985aae5504ae20a778368aef7668d79978"
+          "size": 487,
+          "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.7/releases.win.json",
+          "digest": "sha256:73d80d6ebf66e2a9891c9f09cda918e68170454e7eaedd08d450016ccaa2597c"
         }
       ]
     },
@@ -567,45 +579,45 @@
       "description": "Index a folder tree into a SQLite database of files, metadata and GeoNames places, then find duplicates, fix dates and extensions, and filter, copy, move and rename files from it. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/ImageOrganizer",
-      "tag": "v3.0.7",
+      "tag": "v3.0.8",
       "prerelease": false,
-      "published": "2026-12-27T10:30:25Z",
+      "published": "2026-12-28T04:20:51Z",
       "assets": [
         {
-          "name": "ImageOrganizer-3.0.7-delta.nupkg",
-          "size": 239871,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.7/ImageOrganizer-3.0.7-delta.nupkg",
-          "digest": "sha256:923b9d7c1a617874b02052c898137c7e85a50af45bed84b502c22cbcfc9c0a48"
+          "name": "ImageOrganizer-3.0.8-delta.nupkg",
+          "size": 229212,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.8/ImageOrganizer-3.0.8-delta.nupkg",
+          "digest": "sha256:333465c1873177f88734c14671be98b5c1c209c047a29d00adbfbd17c22b8494"
         },
         {
-          "name": "ImageOrganizer-3.0.7-full.nupkg",
-          "size": 20663551,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.7/ImageOrganizer-3.0.7-full.nupkg",
-          "digest": "sha256:8b8a3c75b63b1b28c32e799f25252406562d4439f7e856fd9f68928f7b7ea021"
+          "name": "ImageOrganizer-3.0.8-full.nupkg",
+          "size": 20664263,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.8/ImageOrganizer-3.0.8-full.nupkg",
+          "digest": "sha256:c09c852830704cc8602e4d62cc08984ebe5b787765b14796fbc01e6ae98d252d"
         },
         {
           "name": "ImageOrganizer-win-Portable.zip",
-          "size": 20582805,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.7/ImageOrganizer-win-Portable.zip",
-          "digest": "sha256:6d7d62c63ee5b4e506b6de910de1ff4a2a2864ea1d7d6fb8d1f20394a6308244"
+          "size": 20583517,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.8/ImageOrganizer-win-Portable.zip",
+          "digest": "sha256:5b2be7e6b9a23b04a06299988e6cac09345583fcc5b0708db069a381de9f323d"
         },
         {
           "name": "ImageOrganizer-win-Setup.exe",
-          "size": 29177087,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.7/ImageOrganizer-win-Setup.exe",
-          "digest": "sha256:9342d898295bf909f6c0e00890d49665af8a7c30abd3a9734305b855253bfd48"
+          "size": 29177799,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.8/ImageOrganizer-win-Setup.exe",
+          "digest": "sha256:58cff17729daa15ac18dbddbead7f8cc16d9914420d37d5e00c40855fd7debc0"
         },
         {
           "name": "RELEASES",
           "size": 84,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.7/RELEASES",
-          "digest": "sha256:d3780ae7a64746a7b7198ed5681738449c9e58f7aab8f90760e14cad379c7adf"
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.8/RELEASES",
+          "digest": "sha256:e9aa2a80794174cba03aab8951a482bacff88e323397c2dae42fe51650175342"
         },
         {
           "name": "releases.win.json",
           "size": 512,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.7/releases.win.json",
-          "digest": "sha256:2cbd046acf9f5f58304ff4a995d53b94c13132b74d71d2abc5b7f5223d97df90"
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.8/releases.win.json",
+          "digest": "sha256:69d8beb516fe26bbf3ce19a6e0499d3b02e1cf8fc84861bd0b6439a1ebe52779"
         }
       ]
     },
@@ -1172,45 +1184,45 @@
       "description": "A vector editor for logos and icons, for Windows: shapes, text, emoji and pen paths, saved as SVG and exported as PNG, .ico or a set of app-icon sizes.",
       "language": "C#",
       "url": "https://github.com/kreaton/Vectorite",
-      "tag": "v1.0.6",
+      "tag": "v1.0.7",
       "prerelease": false,
-      "published": "2026-12-27T17:45:09Z",
+      "published": "2026-12-28T04:13:17Z",
       "assets": [
         {
           "name": "RELEASES",
           "size": 79,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.6/RELEASES",
-          "digest": "sha256:d0f49fcb95d02988ccb6dff4a4dd311a7fbb64c5d99ea4de3391fd5dced4f31e"
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.7/RELEASES",
+          "digest": "sha256:1614ce0d77d97ed6140d4154b1df22b2159b39ecbed58fa70d788fc53b45dc48"
         },
         {
           "name": "releases.win.json",
           "size": 491,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.6/releases.win.json",
-          "digest": "sha256:61d53a10d8a7aa195c05222027d8297e720832cb2a13447669092089fa8419d3"
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.7/releases.win.json",
+          "digest": "sha256:3d0f52cebf92b9ad561abe299a83f9f69c26559dc6a9a4133e8a09428979a2d0"
         },
         {
-          "name": "Vectorite-1.0.6-delta.nupkg",
-          "size": 34832,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.6/Vectorite-1.0.6-delta.nupkg",
-          "digest": "sha256:b2488f149161d2d8f94fc2f6db4f4861a42d250dba442edb388ae4055592014f"
+          "name": "Vectorite-1.0.7-delta.nupkg",
+          "size": 64682,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.7/Vectorite-1.0.7-delta.nupkg",
+          "digest": "sha256:babd25d15567b888af213439bb851c473ff0523a4112c3a7bc683e872672c1e0"
         },
         {
-          "name": "Vectorite-1.0.6-full.nupkg",
-          "size": 12070951,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.6/Vectorite-1.0.6-full.nupkg",
-          "digest": "sha256:1052d173f4bf656befe52bf1d106e01c7fbd8a4c1de2c79a70f4d4da08416a05"
+          "name": "Vectorite-1.0.7-full.nupkg",
+          "size": 12074101,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.7/Vectorite-1.0.7-full.nupkg",
+          "digest": "sha256:5bfc0f38d00443e4108f789a9861366472571019782f06eff5f632f4bd299f24"
         },
         {
           "name": "Vectorite-win-Portable.zip",
-          "size": 12043882,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.6/Vectorite-win-Portable.zip",
-          "digest": "sha256:6b5f7b10079d78a7d1fde6d2237dc89f64acb586a12e6791b0d8bfe89bde35ee"
+          "size": 12047032,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.7/Vectorite-win-Portable.zip",
+          "digest": "sha256:5ab97f559e40501a6a51342bd554b9527a382439a51988fa4d4dca656ff6dca6"
         },
         {
           "name": "Vectorite-win-Setup.exe",
-          "size": 20530727,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.6/Vectorite-win-Setup.exe",
-          "digest": "sha256:b12ab03ceb3a23fedfa4b85c46c8fa34103454e0358e0d277a5955bf7d22a204"
+          "size": 20533877,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.7/Vectorite-win-Setup.exe",
+          "digest": "sha256:ea3e3af8e7e29de59c8d4f5e3c787db564e26fd49daee15311ce1ecee6ddc3e6"
         }
       ]
     },
