@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-28T11:21:54.626Z",
+  "generated": "2026-12-28T17:21:45.691Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -902,45 +902,45 @@
       "description": "A transparent, always-on-top analog clock for Windows, with replaceable or colour-gradient clock faces, alarms and several time systems.",
       "language": "C#",
       "url": "https://github.com/kreaton/OverlayClock",
-      "tag": "v1.1.17",
+      "tag": "v1.1.18",
       "prerelease": false,
-      "published": "2026-12-27T18:50:34Z",
+      "published": "2026-12-28T14:41:52Z",
       "assets": [
         {
-          "name": "OverlayClock-1.1.17-delta.nupkg",
-          "size": 39618,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.17/OverlayClock-1.1.17-delta.nupkg",
-          "digest": "sha256:4564ee8a0d870a40fc7e9c809360734efb47dd6ec81e9d49fb6f684fe7c7cbca"
+          "name": "OverlayClock-1.1.18-delta.nupkg",
+          "size": 53638,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.18/OverlayClock-1.1.18-delta.nupkg",
+          "digest": "sha256:bebfa0783eff12e63cf1ea4922c5071e37cc6eeb1167120ba60c589b19581cf6"
         },
         {
-          "name": "OverlayClock-1.1.17-full.nupkg",
-          "size": 3226850,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.17/OverlayClock-1.1.17-full.nupkg",
-          "digest": "sha256:4e18d36a5ccac52c7c456e699639263b0871b5f5aaf5821144f5f490ced5d144"
+          "name": "OverlayClock-1.1.18-full.nupkg",
+          "size": 3228524,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.18/OverlayClock-1.1.18-full.nupkg",
+          "digest": "sha256:63ae9fe7cca0f58384cf0c367b612a8b9123772fd6d7c02eaec6a1dd4d0518c5"
         },
         {
           "name": "OverlayClock-win-Portable.zip",
-          "size": 3204192,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.17/OverlayClock-win-Portable.zip",
-          "digest": "sha256:bcacc496e396cedbb52238978b5235493507f20591d6d325a8d34b5b0c5f75a9"
+          "size": 3205866,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.18/OverlayClock-win-Portable.zip",
+          "digest": "sha256:10b901484a51438eead1da0ff82588b70e8dafc9ae79c127336d16303edd16ba"
         },
         {
           "name": "OverlayClock-win-Setup.exe",
-          "size": 11770594,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.17/OverlayClock-win-Setup.exe",
-          "digest": "sha256:dde9e10fe43132bdbaaa09f6e6530f2ebe633c507eff4359d60b79563da7822d"
+          "size": 11772268,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.18/OverlayClock-win-Setup.exe",
+          "digest": "sha256:e929c4557cab3ea1df37fb05de60245074141f0489bb87bf7c534dcedc398a02"
         },
         {
           "name": "RELEASES",
           "size": 82,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.17/RELEASES",
-          "digest": "sha256:7c78b37b27bc81a7f05179de02cc679ee02f8a5654e553eb0a21dabb8ae6d1f1"
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.18/RELEASES",
+          "digest": "sha256:2564025f3f4f59d270dae36bccd45e87b3618feee3bc2909ebe34ab56109af38"
         },
         {
           "name": "releases.win.json",
           "size": 506,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.17/releases.win.json",
-          "digest": "sha256:811efc9b915413d330d8922b176e96140c2d419a998a04274438b943578d8319"
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.18/releases.win.json",
+          "digest": "sha256:e1d67ffb654eef46524ac51e007672398cbaec7fb3160de1cc5bf97570a3071f"
         }
       ]
     },
