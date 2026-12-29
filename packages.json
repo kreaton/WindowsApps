@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-29T05:30:13.975Z",
+  "generated": "2026-12-29T11:21:49.490Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -579,45 +579,45 @@
       "description": "Index a folder tree into a SQLite database of files, metadata and GeoNames places, then find duplicates, fix dates and extensions, and filter, copy, move and rename files from it. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/ImageOrganizer",
-      "tag": "v3.0.8",
+      "tag": "v3.0.9",
       "prerelease": false,
-      "published": "2026-12-28T04:20:51Z",
+      "published": "2026-12-29T09:28:00Z",
       "assets": [
         {
-          "name": "ImageOrganizer-3.0.8-delta.nupkg",
-          "size": 229212,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.8/ImageOrganizer-3.0.8-delta.nupkg",
-          "digest": "sha256:333465c1873177f88734c14671be98b5c1c209c047a29d00adbfbd17c22b8494"
+          "name": "ImageOrganizer-3.0.9-delta.nupkg",
+          "size": 273449,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.9/ImageOrganizer-3.0.9-delta.nupkg",
+          "digest": "sha256:f12dc56395fcec70a2d35e99e96586e0a7910f015231c9a1dc6d12537106f13e"
         },
         {
-          "name": "ImageOrganizer-3.0.8-full.nupkg",
-          "size": 20664263,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.8/ImageOrganizer-3.0.8-full.nupkg",
-          "digest": "sha256:c09c852830704cc8602e4d62cc08984ebe5b787765b14796fbc01e6ae98d252d"
+          "name": "ImageOrganizer-3.0.9-full.nupkg",
+          "size": 20667820,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.9/ImageOrganizer-3.0.9-full.nupkg",
+          "digest": "sha256:e35b31e87d48aa375a39e3c254a3dea44ca83194bd156c4f74eb0811cdc0accd"
         },
         {
           "name": "ImageOrganizer-win-Portable.zip",
-          "size": 20583517,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.8/ImageOrganizer-win-Portable.zip",
-          "digest": "sha256:5b2be7e6b9a23b04a06299988e6cac09345583fcc5b0708db069a381de9f323d"
+          "size": 20587073,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.9/ImageOrganizer-win-Portable.zip",
+          "digest": "sha256:bf3649382d8b5f014f13ab2923d11f9549eedc84429beb1a28a88d8e20a89abb"
         },
         {
           "name": "ImageOrganizer-win-Setup.exe",
-          "size": 29177799,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.8/ImageOrganizer-win-Setup.exe",
-          "digest": "sha256:58cff17729daa15ac18dbddbead7f8cc16d9914420d37d5e00c40855fd7debc0"
+          "size": 29181356,
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.9/ImageOrganizer-win-Setup.exe",
+          "digest": "sha256:2f946b875cb3ea78de131654f7b2fdde8dff449b8a176fd436c363c43af375f6"
         },
         {
           "name": "RELEASES",
           "size": 84,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.8/RELEASES",
-          "digest": "sha256:e9aa2a80794174cba03aab8951a482bacff88e323397c2dae42fe51650175342"
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.9/RELEASES",
+          "digest": "sha256:6a3f642ab7284bec2bf63c20a65bdf41a15868a28982b3737a640ba21bba6a60"
         },
         {
           "name": "releases.win.json",
           "size": 512,
-          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.8/releases.win.json",
-          "digest": "sha256:69d8beb516fe26bbf3ce19a6e0499d3b02e1cf8fc84861bd0b6439a1ebe52779"
+          "url": "https://github.com/kreaton/ImageOrganizer/releases/download/v3.0.9/releases.win.json",
+          "digest": "sha256:cf8d7714d7e7bf8fb4fb3440ac6e8056c35cc9820f76765354a743a982e8d305"
         }
       ]
     },
@@ -902,45 +902,45 @@
       "description": "A transparent, always-on-top analog clock for Windows, with replaceable or colour-gradient clock faces, alarms and several time systems.",
       "language": "C#",
       "url": "https://github.com/kreaton/OverlayClock",
-      "tag": "v1.1.18",
+      "tag": "v1.1.19",
       "prerelease": false,
-      "published": "2026-12-28T14:41:52Z",
+      "published": "2026-12-29T09:23:17Z",
       "assets": [
         {
-          "name": "OverlayClock-1.1.18-delta.nupkg",
-          "size": 53638,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.18/OverlayClock-1.1.18-delta.nupkg",
-          "digest": "sha256:bebfa0783eff12e63cf1ea4922c5071e37cc6eeb1167120ba60c589b19581cf6"
+          "name": "OverlayClock-1.1.19-delta.nupkg",
+          "size": 53191,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.19/OverlayClock-1.1.19-delta.nupkg",
+          "digest": "sha256:3a33bc7741b299c3e2068466cdf38f03ffa499fa00484069ea95625578fd4bf8"
         },
         {
-          "name": "OverlayClock-1.1.18-full.nupkg",
-          "size": 3228524,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.18/OverlayClock-1.1.18-full.nupkg",
-          "digest": "sha256:63ae9fe7cca0f58384cf0c367b612a8b9123772fd6d7c02eaec6a1dd4d0518c5"
+          "name": "OverlayClock-1.1.19-full.nupkg",
+          "size": 3229432,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.19/OverlayClock-1.1.19-full.nupkg",
+          "digest": "sha256:f85cdb68bff4d3e5d5f36cea56e210088c5e334e47dcd463a23c1ccec18411ef"
         },
         {
           "name": "OverlayClock-win-Portable.zip",
-          "size": 3205866,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.18/OverlayClock-win-Portable.zip",
-          "digest": "sha256:10b901484a51438eead1da0ff82588b70e8dafc9ae79c127336d16303edd16ba"
+          "size": 3206774,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.19/OverlayClock-win-Portable.zip",
+          "digest": "sha256:2cf99f577324c42bd1c31e5ef20609f7ddd4dafd8f234ae978eb56c7f94cd990"
         },
         {
           "name": "OverlayClock-win-Setup.exe",
-          "size": 11772268,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.18/OverlayClock-win-Setup.exe",
-          "digest": "sha256:e929c4557cab3ea1df37fb05de60245074141f0489bb87bf7c534dcedc398a02"
+          "size": 11773176,
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.19/OverlayClock-win-Setup.exe",
+          "digest": "sha256:4c4c9b7c5bd85db4558157f0b68b66f56d80c1fc11b3602f5991810b046d742f"
         },
         {
           "name": "RELEASES",
           "size": 82,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.18/RELEASES",
-          "digest": "sha256:2564025f3f4f59d270dae36bccd45e87b3618feee3bc2909ebe34ab56109af38"
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.19/RELEASES",
+          "digest": "sha256:bcf495b0b2b999d99394baeed4b0297b6a9820be22733dc2fe2d5c18cc807d61"
         },
         {
           "name": "releases.win.json",
           "size": 506,
-          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.18/releases.win.json",
-          "digest": "sha256:e1d67ffb654eef46524ac51e007672398cbaec7fb3160de1cc5bf97570a3071f"
+          "url": "https://github.com/kreaton/OverlayClock/releases/download/v1.1.19/releases.win.json",
+          "digest": "sha256:da62cc0f060b5cbfcc3b9efbc9dcd9263123144bb215878053a7cfc5f70a9fe4"
         }
       ]
     },
