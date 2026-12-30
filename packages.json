@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-30T08:16:19.100Z",
+  "generated": "2026-12-30T11:21:47.750Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -1681,45 +1681,45 @@
       "description": "A vector editor for logos and icons, for Windows: shapes, text, emoji and pen paths, saved as SVG and exported as PNG, .ico or a set of app-icon sizes.",
       "language": "C#",
       "url": "https://github.com/kreaton/Vectorite",
-      "tag": "v1.0.8",
+      "tag": "v1.0.11",
       "prerelease": false,
-      "published": "2026-12-28T10:40:46Z",
+      "published": "2026-12-30T10:51:24Z",
       "assets": [
         {
           "name": "RELEASES",
-          "size": 79,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.8/RELEASES",
-          "digest": "sha256:813e272db62cc0347e6846326e2995d87a0d5635c0681bc0bec7a65b381803d4"
+          "size": 80,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.11/RELEASES",
+          "digest": "sha256:5f322267b0e041d3f62d90a59762ddde9014699e5a48ff2736eee6e7f61414f1"
         },
         {
           "name": "releases.win.json",
-          "size": 491,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.8/releases.win.json",
-          "digest": "sha256:6bd97c73945cfc0c7a1b1c1a1068a9c76e01a8d4e26dae098c8ae606b206efcb"
+          "size": 495,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.11/releases.win.json",
+          "digest": "sha256:dac0fead6dc95a46c586256b8ed171d52e0416c3651f843bef1578017ab8a7d7"
         },
         {
-          "name": "Vectorite-1.0.8-delta.nupkg",
-          "size": 64874,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.8/Vectorite-1.0.8-delta.nupkg",
-          "digest": "sha256:c4b753f0c3fd9b78d27a642a8bd0e208e6af89fe4530744259296ff7a109a52e"
+          "name": "Vectorite-1.0.11-delta.nupkg",
+          "size": 69447,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.11/Vectorite-1.0.11-delta.nupkg",
+          "digest": "sha256:8954cfc965e2aaa61d75eaa595629d92abf2cc023d495dbb0c5e187fa36056cc"
         },
         {
-          "name": "Vectorite-1.0.8-full.nupkg",
-          "size": 12077776,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.8/Vectorite-1.0.8-full.nupkg",
-          "digest": "sha256:12b54d0212f73561f154d5209befc8cfb9fa51a55ccb1f4f42388223b988bb8c"
+          "name": "Vectorite-1.0.11-full.nupkg",
+          "size": 12082356,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.11/Vectorite-1.0.11-full.nupkg",
+          "digest": "sha256:5611d8982c647eab344a9556435bc36c6103a7e874fb1e3bcbaf699b2179acf4"
         },
         {
           "name": "Vectorite-win-Portable.zip",
-          "size": 12050707,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.8/Vectorite-win-Portable.zip",
-          "digest": "sha256:8b6e9a9d21f7e15c1009ecc6f6c90bef6c3f1d68905658d89bf2d5c34df2c395"
+          "size": 12055286,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.11/Vectorite-win-Portable.zip",
+          "digest": "sha256:2b68d4e2e973e4b7f1c936d3ce0889e8d1e158e06da77bcb451ac2b15c9318d4"
         },
         {
           "name": "Vectorite-win-Setup.exe",
-          "size": 20537552,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.8/Vectorite-win-Setup.exe",
-          "digest": "sha256:954dd87cc4fb44863aaac4513668dbd863cead428bca627eaa1e679da54f6276"
+          "size": 20542132,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.11/Vectorite-win-Setup.exe",
+          "digest": "sha256:9d40c282180e33b00c6e5f0bb3e1b6297c85b8682fdebdb29881f8d1781471b9"
         }
       ]
     },
