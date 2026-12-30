@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-30T05:22:19.482Z",
+  "generated": "2026-12-30T06:28:08.133Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -763,6 +763,195 @@
       ]
     },
     {
+      "name": "KreatonSqlCommander",
+      "description": "A SQL IDE for SQLite and MariaDB: query tabs, visual query builder, data editor, CSV import, export, and help from Claude with your own API key. For Windows.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/KreatonSqlCommander",
+      "tag": "v1.0.0",
+      "prerelease": false,
+      "published": "2026-12-30T06:21:11Z",
+      "assets": [
+        {
+          "name": "KreatonSqlCommander-1.0.0-full.nupkg",
+          "size": 5599833,
+          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.0/KreatonSqlCommander-1.0.0-full.nupkg",
+          "digest": "sha256:06940230b4b967d80232575b91ea07cf11e540ceccc7a217918b0c8b931822af"
+        },
+        {
+          "name": "KreatonSqlCommander-win-Portable.zip",
+          "size": 5573299,
+          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.0/KreatonSqlCommander-win-Portable.zip",
+          "digest": "sha256:493a570b0e64285c76db74c2ec5701a891573b7dfdda02c41268bcdcdc92158e"
+        },
+        {
+          "name": "KreatonSqlCommander-win-Setup.exe",
+          "size": 14058585,
+          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.0/KreatonSqlCommander-win-Setup.exe",
+          "digest": "sha256:1ee83e7d983ca30559831378f5cc9c633b61d4d4f70510997470c85196e5e44d"
+        },
+        {
+          "name": "RELEASES",
+          "size": 88,
+          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.0/RELEASES",
+          "digest": "sha256:eeba8edf189766f90e8c6a857961f58c474ae32cddc928aef487d433d0bb3de6"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 271,
+          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.0/releases.win.json",
+          "digest": "sha256:5b318e5507bcc92f0f3b6ce7f315fe5d5d737d69d0c4ccb8216685e44f647041"
+        }
+      ]
+    },
+    {
+      "name": "KreatonSqlManager",
+      "description": "A database manager and SQL editor for SQLite and MySQL / MariaDB, in the style of HeidiSQL and SQL Server Management Studio. For Windows, Mac and Linux.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/KreatonSqlManager",
+      "tag": "v1.0.0",
+      "prerelease": false,
+      "published": "2026-12-30T05:47:36Z",
+      "assets": [
+        {
+          "name": "KreatonSqlManager-1.0.0-full.nupkg",
+          "size": 18049505,
+          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager-1.0.0-full.nupkg",
+          "digest": "sha256:6df531a1b161f8d48838d5f96bbb353ab494991d94cbd426dc38bd70a5586eea"
+        },
+        {
+          "name": "KreatonSqlManager-1.0.0-linux-full.nupkg",
+          "size": 52954593,
+          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager-1.0.0-linux-full.nupkg",
+          "digest": "sha256:706961ceadacd67976b134c2ef1d36e6106531b2de3adf4e1173fbac27dc2b78"
+        },
+        {
+          "name": "KreatonSqlManager-1.0.0-osx-arm64-full.nupkg",
+          "size": 53187749,
+          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager-1.0.0-osx-arm64-full.nupkg",
+          "digest": "sha256:3801c34c7c5249c146169f2951d2db3790869127cb9f2c6e719f8fc0eae67b0a"
+        },
+        {
+          "name": "KreatonSqlManager-1.0.0-osx-x64-full.nupkg",
+          "size": 55705670,
+          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager-1.0.0-osx-x64-full.nupkg",
+          "digest": "sha256:44b37ce602ad3c76355c19179a47856adf8b87d53fcb15a7bbd2a951492c055e"
+        },
+        {
+          "name": "KreatonSqlManager-osx-arm64-Portable.zip",
+          "size": 51843657,
+          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager-osx-arm64-Portable.zip",
+          "digest": "sha256:ef9f5d3034a3b353c710503892d6ba307bed3ba6bb453956ffc6d84dcd4acaa1"
+        },
+        {
+          "name": "KreatonSqlManager-osx-arm64-Setup.pkg",
+          "size": 51435597,
+          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager-osx-arm64-Setup.pkg",
+          "digest": "sha256:bd43ae4bcbf65c714fc4dbb8c74687e9d9050f71f407a547e2378001e20ef192"
+        },
+        {
+          "name": "KreatonSqlManager-osx-x64-Portable.zip",
+          "size": 54246366,
+          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager-osx-x64-Portable.zip",
+          "digest": "sha256:829dd07d556d01672df1d1934ad6cd7527e39c91e94f23c54b55ec4d9931e9eb"
+        },
+        {
+          "name": "KreatonSqlManager-osx-x64-Setup.pkg",
+          "size": 53832045,
+          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager-osx-x64-Setup.pkg",
+          "digest": "sha256:a4da36370405e6525880f4d6dfb89438ca4ec5b64ebba761e1c9a41fab1f6035"
+        },
+        {
+          "name": "KreatonSqlManager-win-Portable.zip",
+          "size": 18009582,
+          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager-win-Portable.zip",
+          "digest": "sha256:f5fe117a5c8a2e68b5fdd33bc2a61551d8fa72e8dd322908674a579f5f934db3"
+        },
+        {
+          "name": "KreatonSqlManager-win-Setup.exe",
+          "size": 26521569,
+          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager-win-Setup.exe",
+          "digest": "sha256:3086eb8bbe7f1f74cb6e0068fb52f8e191c0df2af57474c9528adf20cbaae2de"
+        },
+        {
+          "name": "KreatonSqlManager.AppImage",
+          "size": 53645633,
+          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager.AppImage",
+          "digest": "sha256:f3a48560c10012aa6ef618f0d254935f72e2579596effe1224b9b887ef57fcee"
+        },
+        {
+          "name": "RELEASES",
+          "size": 87,
+          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/RELEASES",
+          "digest": "sha256:dd330ffe459c5372a3aea5ccfb8996b5bcbf0926738e9444f239add4a7c6730a"
+        },
+        {
+          "name": "releases.linux.json",
+          "size": 274,
+          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/releases.linux.json",
+          "digest": "sha256:7c594ba398d803f717b4660477f0252c67ff342a5c56aab1c32e59ed8a124d01"
+        },
+        {
+          "name": "releases.osx-arm64.json",
+          "size": 278,
+          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/releases.osx-arm64.json",
+          "digest": "sha256:2a3aae63ef7a920e81e4bad2779acac7b03dbdb2e2de5f36ed251be6c72e4bef"
+        },
+        {
+          "name": "releases.osx-x64.json",
+          "size": 276,
+          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/releases.osx-x64.json",
+          "digest": "sha256:cc6f114a3896c6de5c141b9a0b2815e8955449f8a89cfb1e851f5770c8549768"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 268,
+          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/releases.win.json",
+          "digest": "sha256:553e0a08b43cb68648bc0f35228375bb73595d6ee5841b9e76afed02c742c2fa"
+        }
+      ]
+    },
+    {
+      "name": "KreatonView",
+      "description": "A small, fast image viewer and editor: browse a folder, crop, rotate, resize and draw on JPG, PNG, TIFF, WebP, HEIC and AVIF pictures. For Windows.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/KreatonView",
+      "tag": "v1.0.0",
+      "prerelease": false,
+      "published": "2026-12-30T06:20:39Z",
+      "assets": [
+        {
+          "name": "KreatonView-1.0.0-full.nupkg",
+          "size": 15870048,
+          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.0/KreatonView-1.0.0-full.nupkg",
+          "digest": "sha256:42e57f7fe562584a3abb282f55431b4c685f6a22ef729c5b2eb1b454d22f544c"
+        },
+        {
+          "name": "KreatonView-win-Portable.zip",
+          "size": 15836729,
+          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.0/KreatonView-win-Portable.zip",
+          "digest": "sha256:a9aecf2233ba87232be3b79ccbec62f96f7503f1b2b5431ac6825b2861c51821"
+        },
+        {
+          "name": "KreatonView-win-Setup.exe",
+          "size": 24335456,
+          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.0/KreatonView-win-Setup.exe",
+          "digest": "sha256:4f41606438bef4f1b6fe65918ae65caa026a989f16266002d706ceb2f17c4780"
+        },
+        {
+          "name": "RELEASES",
+          "size": 81,
+          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.0/RELEASES",
+          "digest": "sha256:e85a3c21d18ac59a2537480166af8014058c1a0a70fedc69c85eb5abd3e2848c"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 256,
+          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.0/releases.win.json",
+          "digest": "sha256:e187941254b65a27737734a9244a7b9eb4f0faba257c71bd100871a812bc4b04"
+        }
+      ]
+    },
+    {
       "name": "MDLightView",
       "description": "A light, tabbed Markdown viewer for Windows, with Mermaid diagrams, code highlighting, auto-reload and PDF export. Based on MDViewer by Nicola Carpanese.",
       "language": "C#",
@@ -1189,6 +1378,47 @@
           "size": 11863011,
           "url": "https://github.com/kreaton/SaveLink/releases/download/v1.0.5/SaveLink-win-Setup.exe",
           "digest": "sha256:e9976de07b879e38a65ef275c0c1c1428ffa04a050e4b2a9077db5d627ce15c0"
+        }
+      ]
+    },
+    {
+      "name": "SqlDbTransfer",
+      "description": "Copy databases between MariaDB or MySQL and SQLite, in either direction, with checked row counts and a list of what could not be carried over. For Windows.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/SqlDbTransfer",
+      "tag": "v1.0.0",
+      "prerelease": false,
+      "published": "2026-12-30T06:20:33Z",
+      "assets": [
+        {
+          "name": "RELEASES",
+          "size": 82,
+          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.0/RELEASES",
+          "digest": "sha256:8f31c0793cdcaa5b3736b8d8a1876ffb9d3a35d29a6828811972c589421edce3"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 259,
+          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.0/releases.win.json",
+          "digest": "sha256:4cdfc6001a65cf6c51ebaf75b4544e833c34224ecf65a56e9ecb38e78ef33572"
+        },
+        {
+          "name": "SqlDbTransfer-1.0.0-full.nupkg",
+          "size": 5196258,
+          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.0/SqlDbTransfer-1.0.0-full.nupkg",
+          "digest": "sha256:86c0323a42e56ef2e98c547a12dfafa66dad72066c8542d9b705c3681648a485"
+        },
+        {
+          "name": "SqlDbTransfer-win-Portable.zip",
+          "size": 5152014,
+          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.0/SqlDbTransfer-win-Portable.zip",
+          "digest": "sha256:5b4ba8db41eed4e36dee13d94fe270636e7240640cd4f983d0d8ba986cd8083c"
+        },
+        {
+          "name": "SqlDbTransfer-win-Setup.exe",
+          "size": 13672930,
+          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.0/SqlDbTransfer-win-Setup.exe",
+          "digest": "sha256:9b3adff385959e0ca9bc7f36df148097f6221ecda078f0d2ac84c7b1cf99def5"
         }
       ]
     },
