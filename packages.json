@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-30T07:28:23.717Z",
+  "generated": "2026-12-30T08:13:17.754Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -962,45 +962,45 @@
       "description": "A small, fast image viewer and editor: browse a folder, crop, rotate, resize and draw on JPG, PNG, TIFF, WebP, HEIC and AVIF pictures. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/KreatonView",
-      "tag": "v1.0.2",
+      "tag": "v1.0.3",
       "prerelease": false,
-      "published": "2026-12-30T07:12:07Z",
+      "published": "2026-12-30T07:38:44Z",
       "assets": [
         {
-          "name": "KreatonView-1.0.2-delta.nupkg",
-          "size": 53853,
-          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.2/KreatonView-1.0.2-delta.nupkg",
-          "digest": "sha256:0564e1f1410a661009c6888b537f0730c687a66f9f4c230cc279ade2595a0480"
+          "name": "KreatonView-1.0.3-delta.nupkg",
+          "size": 85252,
+          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.3/KreatonView-1.0.3-delta.nupkg",
+          "digest": "sha256:ed1cb18a3606a70405cc8035f7b088b36c3af54e64f22c7305d8ac2a3f7955e4"
         },
         {
-          "name": "KreatonView-1.0.2-full.nupkg",
-          "size": 15873446,
-          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.2/KreatonView-1.0.2-full.nupkg",
-          "digest": "sha256:2fbfd2ac3bb676ffe318e3d57bac9062be5f33671d7345f999964a51a872f706"
+          "name": "KreatonView-1.0.3-full.nupkg",
+          "size": 15874009,
+          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.3/KreatonView-1.0.3-full.nupkg",
+          "digest": "sha256:4a566a828f737ce9238f8cb49f867e7e6d851e4bc8fb56d5a6612848123660aa"
         },
         {
           "name": "KreatonView-win-Portable.zip",
-          "size": 15840127,
-          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.2/KreatonView-win-Portable.zip",
-          "digest": "sha256:8f57d5fc68e0e74b411f95954dcf7daa6a13e947d91f732e7f5843ee42a4c98c"
+          "size": 15840689,
+          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.3/KreatonView-win-Portable.zip",
+          "digest": "sha256:c74b929ca27c042c6008aea256565cf954baeec9df7ce9defabb593829a5c5b0"
         },
         {
           "name": "KreatonView-win-Setup.exe",
-          "size": 24338854,
-          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.2/KreatonView-win-Setup.exe",
-          "digest": "sha256:249b55e3f636ea9d182d5f9fd25b1929037e1053bf7830eba274dd5836ea6f93"
+          "size": 24339417,
+          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.3/KreatonView-win-Setup.exe",
+          "digest": "sha256:b5418e82ae878a5aa51cea7923a90ed6f9d9798cbe12a44d785c7b5dbc76747b"
         },
         {
           "name": "RELEASES",
           "size": 81,
-          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.2/RELEASES",
-          "digest": "sha256:1933a54c3c515adc585afb6091a19d36d98a2f291362f9e8f1f59a08c665a509"
+          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.3/RELEASES",
+          "digest": "sha256:d6c45b6a6c8757c2cb6c0b2fd1e4771a7806fee5a9ab170c12ed490acaa8671b"
         },
         {
           "name": "releases.win.json",
           "size": 499,
-          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.2/releases.win.json",
-          "digest": "sha256:e74827213c536367ad2b09493900ced99ff620df400a0080517480a7420ee6ad"
+          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.3/releases.win.json",
+          "digest": "sha256:9e6f2c862d34f1b5561ae8a6ac8e14122a0a17e6a771e6d8d6fd9e51373cebea"
         }
       ]
     },
