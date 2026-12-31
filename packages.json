@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-31T17:24:40.439Z",
+  "generated": "2026-12-31T23:21:46.910Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -673,39 +673,45 @@
       "description": "A two-panel file manager for Windows continuing the Norton Commander tradition. WPF with modern .NET",
       "language": "C#",
       "url": "https://github.com/kreaton/KreatonCommander",
-      "tag": "v1.0.1",
+      "tag": "v1.0.2",
       "prerelease": false,
-      "published": "2026-12-31T16:07:54Z",
+      "published": "2026-12-31T20:14:16Z",
       "assets": [
         {
-          "name": "KreatonCommander-1.0.1-full.nupkg",
-          "size": 4204888,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v1.0.1/KreatonCommander-1.0.1-full.nupkg",
-          "digest": "sha256:ca3a7cc248c3fd520a7735025048037f11bcbaddf06022f6d4d1c9b4cef87c94"
+          "name": "KreatonCommander-1.0.2-delta.nupkg",
+          "size": 25086,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v1.0.2/KreatonCommander-1.0.2-delta.nupkg",
+          "digest": "sha256:f4294bfd22597ca264c18b7cebb252044de323523cb277fd67a80163b134d15d"
+        },
+        {
+          "name": "KreatonCommander-1.0.2-full.nupkg",
+          "size": 4204947,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v1.0.2/KreatonCommander-1.0.2-full.nupkg",
+          "digest": "sha256:e6607f16dd0d65ddddb4ee8ba73f809f7f67eba3755fa695c9d92f697753369c"
         },
         {
           "name": "KreatonCommander-win-Portable.zip",
-          "size": 4187401,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v1.0.1/KreatonCommander-win-Portable.zip",
-          "digest": "sha256:a482329a1dc32ed7baee401c517fa8fe65bc1bf026292b54ac81791423406d80"
+          "size": 4187460,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v1.0.2/KreatonCommander-win-Portable.zip",
+          "digest": "sha256:5302958a59676941a96a54e7fb0a62b0962ddf12960599d95bf3d3e830ded576"
         },
         {
           "name": "KreatonCommander-win-Setup.exe",
-          "size": 12655448,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v1.0.1/KreatonCommander-win-Setup.exe",
-          "digest": "sha256:3ef1361902a6c0e719cd4f18cee5cf5839f74087ed2e5f0a2dfaa6dbce235e31"
+          "size": 12655507,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v1.0.2/KreatonCommander-win-Setup.exe",
+          "digest": "sha256:aab011cc041b864eb705c94350f755e14f0d4d7dadc021e600d4ce41843c2201"
         },
         {
           "name": "RELEASES",
           "size": 85,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v1.0.1/RELEASES",
-          "digest": "sha256:05ed6d058dd4100757992bfb673f08406958e2ab011653f22ffcf7b2d86510a9"
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v1.0.2/RELEASES",
+          "digest": "sha256:96dd6925c7e4e6aea5552f9ea87bf3ad5975020061fdfca39884f22c14be2012"
         },
         {
           "name": "releases.win.json",
-          "size": 265,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v1.0.1/releases.win.json",
-          "digest": "sha256:2b3ae7412e24b7d83720a5ca8d482402f1ed5d0e0ba242fbff6fdd872dcdcd0a"
+          "size": 518,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v1.0.2/releases.win.json",
+          "digest": "sha256:55a056085d31a7b5583bc0f9b2ecfd6753b3b21141bbc620ebb010c32d791d33"
         }
       ]
     },
@@ -915,45 +921,45 @@
       "description": "A text editor for code, JSON and CSV files: syntax highlighting, a structure view for JSON, a table for CSV and block editing. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/KreatonText",
-      "tag": "v2.0.2",
+      "tag": "v2.0.3",
       "prerelease": false,
-      "published": "2026-12-31T16:53:02Z",
+      "published": "2026-12-31T17:25:03Z",
       "assets": [
         {
-          "name": "KreatonText-2.0.2-delta.nupkg",
-          "size": 249339,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.2/KreatonText-2.0.2-delta.nupkg",
-          "digest": "sha256:d22710ec41873f8dad56a0fea5956155f5b19f3ffa84c1f610cd3d1b5f85b65c"
+          "name": "KreatonText-2.0.3-delta.nupkg",
+          "size": 68244,
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.3/KreatonText-2.0.3-delta.nupkg",
+          "digest": "sha256:f8a2ae3dab53cea72e4f5f69c6460a1242a6661f39deded8ae80a643c78bcaee"
         },
         {
-          "name": "KreatonText-2.0.2-full.nupkg",
-          "size": 6035819,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.2/KreatonText-2.0.2-full.nupkg",
-          "digest": "sha256:9e940c24f2f730ea121fc2c060afe365684f272a311685d7d96e625ba23e7ea7"
+          "name": "KreatonText-2.0.3-full.nupkg",
+          "size": 6035774,
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.3/KreatonText-2.0.3-full.nupkg",
+          "digest": "sha256:5cd78fa18f741ac1b95c131fe9ab1d4b69c0de9c74899c8b7bc4c498dca5d2b1"
         },
         {
           "name": "KreatonText-win-Portable.zip",
-          "size": 5998341,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.2/KreatonText-win-Portable.zip",
-          "digest": "sha256:a4dac1cb4e07035f3093309677ff5f5ef48b22b3823e2d9c9c68fad5244584b6"
+          "size": 5998295,
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.3/KreatonText-win-Portable.zip",
+          "digest": "sha256:e0f4f43cffecf1ec9f4837051e8b8197a2700937d6917a1182df75f4a88bae55"
         },
         {
           "name": "KreatonText-win-Setup.exe",
-          "size": 14505835,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.2/KreatonText-win-Setup.exe",
-          "digest": "sha256:6898be16cb273d3b1b6e9d2323b2ba781912bc6655db8d621d56505e0bf99cfb"
+          "size": 14505790,
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.3/KreatonText-win-Setup.exe",
+          "digest": "sha256:e1b03fd8fb26badfe328ee5b60af29005b98dd3ddbf98c0e02b8ac705618117d"
         },
         {
           "name": "RELEASES",
           "size": 80,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.2/RELEASES",
-          "digest": "sha256:cb0fe0f577603404dd6e05c21c3f9461cf3a16dc7c72bde4e6751233f782558d"
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.3/RELEASES",
+          "digest": "sha256:fb4ebf39febecc79217ef1b393c6f7f81a770c4089c8089a3d348de8915fca0a"
         },
         {
           "name": "releases.win.json",
-          "size": 499,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.2/releases.win.json",
-          "digest": "sha256:a571c1ec41570546785fac00ee698f50b09c9385269fdbc8022fc5f354636905"
+          "size": 498,
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.3/releases.win.json",
+          "digest": "sha256:b486026c2ec646630cabfe7187537b9bedd73479b66887fb6f20b1307c062513"
         }
       ]
     },
@@ -1056,45 +1062,45 @@
       "description": "A light, tabbed Markdown viewer for Windows, with Mermaid diagrams, code highlighting, auto-reload and PDF export. Based on MDViewer by Nicola Carpanese.",
       "language": "C#",
       "url": "https://github.com/kreaton/MDLightView",
-      "tag": "v1.0.9",
+      "tag": "v1.0.10",
       "prerelease": false,
-      "published": "2026-12-26T08:27:04Z",
+      "published": "2026-12-31T21:50:26Z",
       "assets": [
         {
-          "name": "MDLightView-1.0.9-delta.nupkg",
-          "size": 52143,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.9/MDLightView-1.0.9-delta.nupkg",
-          "digest": "sha256:318790c67f6a36c47836633275eb3442e1ad1a708e73ea143d8d06eb116872f1"
+          "name": "MDLightView-1.0.10-delta.nupkg",
+          "size": 219145,
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.10/MDLightView-1.0.10-delta.nupkg",
+          "digest": "sha256:df7e48eee4d667b041f170869b6425b47d8a6a977ec8af738b7c25144b0bd7b5"
         },
         {
-          "name": "MDLightView-1.0.9-full.nupkg",
-          "size": 5830204,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.9/MDLightView-1.0.9-full.nupkg",
-          "digest": "sha256:8fb31ccd4e7a2933a61fdc91c5a367af3c144fa11368ece2fd17d3bb88786ebf"
+          "name": "MDLightView-1.0.10-full.nupkg",
+          "size": 5968187,
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.10/MDLightView-1.0.10-full.nupkg",
+          "digest": "sha256:cf5e6ee9e4315ef92b893f09c62e3aa6312d0918dee05430985243a1c921cb87"
         },
         {
           "name": "MDLightView-win-Portable.zip",
-          "size": 5813194,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.9/MDLightView-win-Portable.zip",
-          "digest": "sha256:d2d520573a5942e25ae3bc396aecbbe9f8a0d92c85776dfc3cfb01952cc1293d"
+          "size": 5929532,
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.10/MDLightView-win-Portable.zip",
+          "digest": "sha256:b06b529a24a9c0f45ebdea53a6fea4ffe4998d1328a9964e8c3c5764faa04903"
         },
         {
           "name": "MDLightView-win-Setup.exe",
-          "size": 14279740,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.9/MDLightView-win-Setup.exe",
-          "digest": "sha256:487ee1034080ca41b9feb641380b6f34d720f524c5feacddeee8a0935695577d"
+          "size": 14439227,
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.10/MDLightView-win-Setup.exe",
+          "digest": "sha256:485b0342fe939e6e24e683ed12434b39b08fcd5b302490579e4e1bfd1f6090d1"
         },
         {
           "name": "RELEASES",
-          "size": 80,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.9/RELEASES",
-          "digest": "sha256:f477e37652391eed45c738fd97a8c912c589cce8c259c401161267d745c7d476"
+          "size": 81,
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.10/RELEASES",
+          "digest": "sha256:24b0a34fe88eeba974f1350fdfd03aff54afeed84c302d40cda0514726a7ea64"
         },
         {
           "name": "releases.win.json",
-          "size": 498,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.9/releases.win.json",
-          "digest": "sha256:8cc8c2a57511e0654c09b55f2b66f7487527b61d696c2d2ad0ba8b388abb3366"
+          "size": 503,
+          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.10/releases.win.json",
+          "digest": "sha256:f766a71a9cf7654d0141283eef5d8c9c3e69a92a11842ab12dcf046feb8a97a2"
         }
       ]
     },
@@ -1486,39 +1492,45 @@
       "description": "Copy databases between MariaDB or MySQL and SQLite, in either direction, with checked row counts and a list of what could not be carried over. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/SqlDbTransfer",
-      "tag": "v1.0.0",
+      "tag": "v1.0.1",
       "prerelease": false,
-      "published": "2026-12-30T06:20:33Z",
+      "published": "2026-12-31T20:10:13Z",
       "assets": [
         {
           "name": "RELEASES",
           "size": 82,
-          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.0/RELEASES",
-          "digest": "sha256:8f31c0793cdcaa5b3736b8d8a1876ffb9d3a35d29a6828811972c589421edce3"
+          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.1/RELEASES",
+          "digest": "sha256:5d8364bb10b87a3d9eca8a370e8f2630d226b2abee407e4917ac0bbbb613729f"
         },
         {
           "name": "releases.win.json",
-          "size": 259,
-          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.0/releases.win.json",
-          "digest": "sha256:4cdfc6001a65cf6c51ebaf75b4544e833c34224ecf65a56e9ecb38e78ef33572"
+          "size": 506,
+          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.1/releases.win.json",
+          "digest": "sha256:da09b246367910cd3d94e31ce2ff0ccd43dbe6249cbe381f96e9eb43976fd32e"
         },
         {
-          "name": "SqlDbTransfer-1.0.0-full.nupkg",
-          "size": 5196258,
-          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.0/SqlDbTransfer-1.0.0-full.nupkg",
-          "digest": "sha256:86c0323a42e56ef2e98c547a12dfafa66dad72066c8542d9b705c3681648a485"
+          "name": "SqlDbTransfer-1.0.1-delta.nupkg",
+          "size": 62829,
+          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.1/SqlDbTransfer-1.0.1-delta.nupkg",
+          "digest": "sha256:0c221bd39dc8117acaa71ef6f164c50e927040f3ca682acc237c2eea5ce51c84"
+        },
+        {
+          "name": "SqlDbTransfer-1.0.1-full.nupkg",
+          "size": 5197683,
+          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.1/SqlDbTransfer-1.0.1-full.nupkg",
+          "digest": "sha256:d55d8815ce4063df71c55fa4bdfe9d252d5a1336d8ea7fdde82cf73809e06d27"
         },
         {
           "name": "SqlDbTransfer-win-Portable.zip",
-          "size": 5152014,
-          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.0/SqlDbTransfer-win-Portable.zip",
-          "digest": "sha256:5b4ba8db41eed4e36dee13d94fe270636e7240640cd4f983d0d8ba986cd8083c"
+          "size": 5153439,
+          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.1/SqlDbTransfer-win-Portable.zip",
+          "digest": "sha256:00554aea7b1d9842c60d6266010e0c0585580ccd03a1dca89a9d915664743d5b"
         },
         {
           "name": "SqlDbTransfer-win-Setup.exe",
-          "size": 13672930,
-          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.0/SqlDbTransfer-win-Setup.exe",
-          "digest": "sha256:9b3adff385959e0ca9bc7f36df148097f6221ecda078f0d2ac84c7b1cf99def5"
+          "size": 13674355,
+          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.1/SqlDbTransfer-win-Setup.exe",
+          "digest": "sha256:9cc24f337be066ecba016fa835157aacdd5fcb7964bea1d9f4157dc897264c56"
         }
       ]
     },
