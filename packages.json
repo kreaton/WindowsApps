@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-31T11:22:02.960Z",
+  "generated": "2026-12-31T16:09:09.782Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -673,45 +673,39 @@
       "description": "A two-panel file manager for Windows continuing the Norton Commander tradition. WPF with modern .NET",
       "language": "C#",
       "url": "https://github.com/kreaton/KreatonCommander",
-      "tag": "v0.0.65-beta",
-      "prerelease": true,
-      "published": "2026-12-28T09:44:30Z",
+      "tag": "v1.0.1",
+      "prerelease": false,
+      "published": "2026-12-31T16:07:54Z",
       "assets": [
         {
-          "name": "KreatonCommander-0.0.65-beta-delta.nupkg",
-          "size": 132286,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.65-beta/KreatonCommander-0.0.65-beta-delta.nupkg",
-          "digest": "sha256:e91518a95c9ce8f95f081f2f8d37f9a3067b7fa9740d4f46cf819380f92e2e2c"
-        },
-        {
-          "name": "KreatonCommander-0.0.65-beta-full.nupkg",
-          "size": 4204958,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.65-beta/KreatonCommander-0.0.65-beta-full.nupkg",
-          "digest": "sha256:2b877888ebbffc8023538850b460ea165465f97c3afe3915675ca3560faf8a80"
+          "name": "KreatonCommander-1.0.1-full.nupkg",
+          "size": 4204888,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v1.0.1/KreatonCommander-1.0.1-full.nupkg",
+          "digest": "sha256:ca3a7cc248c3fd520a7735025048037f11bcbaddf06022f6d4d1c9b4cef87c94"
         },
         {
           "name": "KreatonCommander-win-Portable.zip",
-          "size": 4187466,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.65-beta/KreatonCommander-win-Portable.zip",
-          "digest": "sha256:814f05d3d1f031523394af707f4fdd94dfd521323adbe7e0997ec614f698472e"
+          "size": 4187401,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v1.0.1/KreatonCommander-win-Portable.zip",
+          "digest": "sha256:a482329a1dc32ed7baee401c517fa8fe65bc1bf026292b54ac81791423406d80"
         },
         {
           "name": "KreatonCommander-win-Setup.exe",
-          "size": 12655518,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.65-beta/KreatonCommander-win-Setup.exe",
-          "digest": "sha256:f9d35e647ab91c876183d73915b869bb5269d0c1f3819be9cd0baf9134ec9f58"
+          "size": 12655448,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v1.0.1/KreatonCommander-win-Setup.exe",
+          "digest": "sha256:3ef1361902a6c0e719cd4f18cee5cf5839f74087ed2e5f0a2dfaa6dbce235e31"
         },
         {
           "name": "RELEASES",
-          "size": 91,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.65-beta/RELEASES",
-          "digest": "sha256:2eb0eb828be29dc5b5da3696c8e81a6b44aa6517a1e0d09ef8f6083b8fc02d65"
+          "size": 85,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v1.0.1/RELEASES",
+          "digest": "sha256:05ed6d058dd4100757992bfb673f08406958e2ab011653f22ffcf7b2d86510a9"
         },
         {
           "name": "releases.win.json",
-          "size": 543,
-          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v0.0.65-beta/releases.win.json",
-          "digest": "sha256:8c7da434a5aae0b1a15bb616929784c25f7706fa713655f89bfff565e0a67595"
+          "size": 265,
+          "url": "https://github.com/kreaton/KreatonCommander/releases/download/v1.0.1/releases.win.json",
+          "digest": "sha256:2b3ae7412e24b7d83720a5ca8d482402f1ed5d0e0ba242fbff6fdd872dcdcd0a"
         }
       ]
     },
@@ -921,39 +915,45 @@
       "description": "A text editor for code, JSON and CSV files: syntax highlighting, a structure view for JSON, a table for CSV and block editing. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/KreatonText",
-      "tag": "v2.0.0",
+      "tag": "v2.0.1",
       "prerelease": false,
-      "published": "2026-12-30T07:27:24Z",
+      "published": "2026-12-31T15:58:51Z",
       "assets": [
         {
-          "name": "KreatonText-2.0.0-full.nupkg",
-          "size": 6063716,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.0/KreatonText-2.0.0-full.nupkg",
-          "digest": "sha256:d718a2109612f98f7acd45dad5a91f70b32120ddfcc877a6791525d7017f28fa"
+          "name": "KreatonText-2.0.1-delta.nupkg",
+          "size": 180101,
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.1/KreatonText-2.0.1-delta.nupkg",
+          "digest": "sha256:39be4cf47961ecf1db437ff36a25f538c1db16fa3e1df62ea24d99690c6b86b9"
+        },
+        {
+          "name": "KreatonText-2.0.1-full.nupkg",
+          "size": 6068101,
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.1/KreatonText-2.0.1-full.nupkg",
+          "digest": "sha256:f8ccfa2d56c05bbdeae01374d1e3cb421422f1a36039fd32513b47aa7d0649e1"
         },
         {
           "name": "KreatonText-win-Portable.zip",
-          "size": 6020788,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.0/KreatonText-win-Portable.zip",
-          "digest": "sha256:bbc47827e32401d4063e88fc6c9340e36246096bb327302b2409317c3941e2bc"
+          "size": 6025173,
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.1/KreatonText-win-Portable.zip",
+          "digest": "sha256:afed2aa4a9d1dc842af18c32d09aca54e4e35e794fc75adbd24c4f20f1a10b0d"
         },
         {
           "name": "KreatonText-win-Setup.exe",
-          "size": 14538852,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.0/KreatonText-win-Setup.exe",
-          "digest": "sha256:c8e23d3f8dee9d7fb5c61f830949462eefef61c28a031b7b736e063b2791b067"
+          "size": 14543237,
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.1/KreatonText-win-Setup.exe",
+          "digest": "sha256:10783c0b3b5193ba25f6ad806d21d19ca66ffb276258b8cea3b03ca5b362521b"
         },
         {
           "name": "RELEASES",
           "size": 80,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.0/RELEASES",
-          "digest": "sha256:790e45e975cc1693e0f68434130d0ea419e7011682057c4b9f46c3a3cece624c"
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.1/RELEASES",
+          "digest": "sha256:209c460b15e3cd51a337799078bfc96d8e879c39975f9feb33da5705eb1e1df1"
         },
         {
           "name": "releases.win.json",
-          "size": 255,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.0/releases.win.json",
-          "digest": "sha256:5186d518751a97c7624b7416d45f95274151106d92281da86aad449f82dcb430"
+          "size": 499,
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.1/releases.win.json",
+          "digest": "sha256:7c03bb9938791e94d099902a5804c2961d051f8500aac28f23f31ea1363026ac"
         }
       ]
     },
