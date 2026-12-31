@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2026-12-31T05:22:21.229Z",
+  "generated": "2026-12-31T11:22:02.960Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -962,45 +962,45 @@
       "description": "A small, fast image viewer and editor: browse a folder, crop, rotate, resize and draw on JPG, PNG, TIFF, WebP, HEIC and AVIF pictures. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/KreatonView",
-      "tag": "v1.0.5",
+      "tag": "v1.0.6",
       "prerelease": false,
-      "published": "2026-12-30T21:29:00Z",
+      "published": "2026-12-31T08:57:14Z",
       "assets": [
         {
-          "name": "KreatonView-1.0.5-delta.nupkg",
-          "size": 104977,
-          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.5/KreatonView-1.0.5-delta.nupkg",
-          "digest": "sha256:a9ae3bb04224956c4f150ebaf1c14c4b8fd36cc5b3aea9c8ab0f732c009e1e15"
+          "name": "KreatonView-1.0.6-delta.nupkg",
+          "size": 77689,
+          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.6/KreatonView-1.0.6-delta.nupkg",
+          "digest": "sha256:1b90132f3544144f0f35e49211eb5ee3659ab533e75b2b10bcaa2478c7c5ec84"
         },
         {
-          "name": "KreatonView-1.0.5-full.nupkg",
-          "size": 15886849,
-          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.5/KreatonView-1.0.5-full.nupkg",
-          "digest": "sha256:f6342e8eae75a917baef61e162e72d9f01289d9df8a4e5d828cf71d3d01ae240"
+          "name": "KreatonView-1.0.6-full.nupkg",
+          "size": 15888044,
+          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.6/KreatonView-1.0.6-full.nupkg",
+          "digest": "sha256:d0d7d943f8af3f605557470b4d374749819ccfed48ec8c46df57e73798699d13"
         },
         {
           "name": "KreatonView-win-Portable.zip",
-          "size": 15853530,
-          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.5/KreatonView-win-Portable.zip",
-          "digest": "sha256:5c287955b064d609d1d5918cccd374dee54b354d7da160e87b26480e4eb40786"
+          "size": 15854725,
+          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.6/KreatonView-win-Portable.zip",
+          "digest": "sha256:2eadd8794db4e9c36b15fd4b4bf8edb728ffbd478a0e84cc1d8bb8cea4ba805f"
         },
         {
           "name": "KreatonView-win-Setup.exe",
-          "size": 24352257,
-          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.5/KreatonView-win-Setup.exe",
-          "digest": "sha256:91b60949cb5e51f62c18deeb0c235790342b6730a446c1a24d58ac95a28d17c7"
+          "size": 24353452,
+          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.6/KreatonView-win-Setup.exe",
+          "digest": "sha256:39a1193179b6dc53883586d19234d1eaff0ec6f648bd045fed3df2572e9a1c40"
         },
         {
           "name": "RELEASES",
           "size": 81,
-          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.5/RELEASES",
-          "digest": "sha256:a3c248dca7671f1a6f91d69196901b6b13bc2810570b9b507b3ad817cc3c21dc"
+          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.6/RELEASES",
+          "digest": "sha256:ade7ed499360fc0b7a213ea4a74f2d7abc863d5bee5cb1f06ff733d86a4ddc76"
         },
         {
           "name": "releases.win.json",
-          "size": 500,
-          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.5/releases.win.json",
-          "digest": "sha256:f2362359dc5502498768b08cd122edb48127661063c87a6989165f425a5fba70"
+          "size": 499,
+          "url": "https://github.com/kreaton/KreatonView/releases/download/v1.0.6/releases.win.json",
+          "digest": "sha256:ca0ad0c8fae574ca2c2db19fe2d9a08563c63b9c6305fca3b543e99223568d70"
         }
       ]
     },
@@ -1681,45 +1681,45 @@
       "description": "A vector editor for logos and icons, for Windows: shapes, text, emoji and pen paths, saved as SVG and exported as PNG, .ico or a set of app-icon sizes.",
       "language": "C#",
       "url": "https://github.com/kreaton/Vectorite",
-      "tag": "v1.0.12",
+      "tag": "v1.0.15",
       "prerelease": false,
-      "published": "2026-12-30T12:03:19Z",
+      "published": "2026-12-31T10:52:44Z",
       "assets": [
         {
           "name": "RELEASES",
           "size": 80,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.12/RELEASES",
-          "digest": "sha256:d98fe438b9a6cf4357d6401a3a95bf6494a54327bcc848850ed3136040bf4fb6"
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.15/RELEASES",
+          "digest": "sha256:0410752381889a73061a8357e135d64cc3b8e0cc68cfd6c9bbd2924e7dab1674"
         },
         {
           "name": "releases.win.json",
           "size": 495,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.12/releases.win.json",
-          "digest": "sha256:ab0fde24e0549a897c5635de44f87a48e86d9675b4d3622cc2d379e8b0013fbd"
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.15/releases.win.json",
+          "digest": "sha256:f0ba06b5e3a6c16cd02f3b760ae2309a81faa389980216c8d38e0d6b7ae57357"
         },
         {
-          "name": "Vectorite-1.0.12-delta.nupkg",
-          "size": 60826,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.12/Vectorite-1.0.12-delta.nupkg",
-          "digest": "sha256:68500cab4861b77b1bede0468af92589539315b310404e60959929d0b1ad08b0"
+          "name": "Vectorite-1.0.15-delta.nupkg",
+          "size": 61583,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.15/Vectorite-1.0.15-delta.nupkg",
+          "digest": "sha256:cef32523f4b4c9292a9eaaaac950d8551a55c2cd2805fbcfdab39344d403f0f1"
         },
         {
-          "name": "Vectorite-1.0.12-full.nupkg",
-          "size": 12083749,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.12/Vectorite-1.0.12-full.nupkg",
-          "digest": "sha256:09dd5d19160e0e2e03af10f9b9e132b41c5ceae0604df58b6b5c826622c6e2f7"
+          "name": "Vectorite-1.0.15-full.nupkg",
+          "size": 12093172,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.15/Vectorite-1.0.15-full.nupkg",
+          "digest": "sha256:f5fe5aa15bbc5c93ec4bdb02d84a18c8dc0125e7289c092a697495d9cdc9a1e2"
         },
         {
           "name": "Vectorite-win-Portable.zip",
-          "size": 12056679,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.12/Vectorite-win-Portable.zip",
-          "digest": "sha256:0f2e6b410559c96a6dd26baeb79aa06af8fa3f70509b40c8ac49be7fbf6ab04b"
+          "size": 12066102,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.15/Vectorite-win-Portable.zip",
+          "digest": "sha256:a7ee4ef17de9523b1d81d6a5f061c4e9de66afa18d2a402c7da8fff5f978f718"
         },
         {
           "name": "Vectorite-win-Setup.exe",
-          "size": 20543525,
-          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.12/Vectorite-win-Setup.exe",
-          "digest": "sha256:db4b9e62f35d77c04c00df0f922325b73ebbb6cc8b5d00db2995abf3a16e929b"
+          "size": 20552948,
+          "url": "https://github.com/kreaton/Vectorite/releases/download/v1.0.15/Vectorite-win-Setup.exe",
+          "digest": "sha256:eff711521d20140cd61c84f1ae82343e8a3e858bb4d74710839cf2fce265e2bc"
         }
       ]
     },
