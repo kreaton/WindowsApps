@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2027-01-01T11:04:07.889Z",
+  "generated": "2027-01-01T11:09:12.052Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -1037,39 +1037,45 @@
       "description": "A light, tabbed Markdown viewer for Windows, with Mermaid diagrams, code highlighting, auto-reload and PDF export. Based on MDViewer by Nicola Carpanese.",
       "language": "C#",
       "url": "https://github.com/kreaton/MarkdownView",
-      "tag": "v1.1.0",
+      "tag": "v1.1.1",
       "prerelease": false,
-      "published": "2027-01-01T10:37:16Z",
+      "published": "2027-01-01T11:08:42Z",
       "assets": [
         {
-          "name": "MarkdownView-1.1.0-full.nupkg",
-          "size": 5805876,
-          "url": "https://github.com/kreaton/MarkdownView/releases/download/v1.1.0/MarkdownView-1.1.0-full.nupkg",
-          "digest": "sha256:9ebc72c9127d1d076527df8235759284d04dc42d8357b900a94b003f22f0cf1c"
+          "name": "MarkdownView-1.1.1-delta.nupkg",
+          "size": 22351,
+          "url": "https://github.com/kreaton/MarkdownView/releases/download/v1.1.1/MarkdownView-1.1.1-delta.nupkg",
+          "digest": "sha256:49a60138faf15f1ebd51aa311a3ef2edc4618329acfed4e80d4c13cdbad264c4"
+        },
+        {
+          "name": "MarkdownView-1.1.1-full.nupkg",
+          "size": 5805837,
+          "url": "https://github.com/kreaton/MarkdownView/releases/download/v1.1.1/MarkdownView-1.1.1-full.nupkg",
+          "digest": "sha256:2d932a22d0445ac09aa1a4e6d1428fa4566cb17c62dd2e83a27fda49cad5e594"
         },
         {
           "name": "MarkdownView-win-Portable.zip",
-          "size": 5793134,
-          "url": "https://github.com/kreaton/MarkdownView/releases/download/v1.1.0/MarkdownView-win-Portable.zip",
-          "digest": "sha256:50e1dcccbbcdc27f2149e95aacd8d298b808961926969c0ffbbf165eb20946fd"
+          "size": 5793095,
+          "url": "https://github.com/kreaton/MarkdownView/releases/download/v1.1.1/MarkdownView-win-Portable.zip",
+          "digest": "sha256:e7d53a5236002c6121a230928b36983405a392077e8c7101ec0e9934cfbe13c5"
         },
         {
           "name": "MarkdownView-win-Setup.exe",
-          "size": 14251316,
-          "url": "https://github.com/kreaton/MarkdownView/releases/download/v1.1.0/MarkdownView-win-Setup.exe",
-          "digest": "sha256:d12b0f8ace59884a2cbf499d3e0766a8d2f304ae8f86d91815a8f3b4b9756624"
+          "size": 14251277,
+          "url": "https://github.com/kreaton/MarkdownView/releases/download/v1.1.1/MarkdownView-win-Setup.exe",
+          "digest": "sha256:fb1727905f4dcddbb32b850ab727bb9975346569590f1215758f2f83905bea79"
         },
         {
           "name": "RELEASES",
           "size": 81,
-          "url": "https://github.com/kreaton/MarkdownView/releases/download/v1.1.0/RELEASES",
-          "digest": "sha256:f351a53abea1cf61075117c4659358bd8e645c63b564c665876f9e7750b4344c"
+          "url": "https://github.com/kreaton/MarkdownView/releases/download/v1.1.1/RELEASES",
+          "digest": "sha256:146b0065416a5c2693147215cc4e279ff16448deaf8bafb880d3aec6d6e4272e"
         },
         {
           "name": "releases.win.json",
-          "size": 257,
-          "url": "https://github.com/kreaton/MarkdownView/releases/download/v1.1.0/releases.win.json",
-          "digest": "sha256:5c5e7a95fd0f958a5a43cca3932545df7ea2e948b46aff4b461035eb8883cae1"
+          "size": 502,
+          "url": "https://github.com/kreaton/MarkdownView/releases/download/v1.1.1/releases.win.json",
+          "digest": "sha256:c26aaab7fe4ec022d53d759433d352e4cd61d31ba88628c566ab6c542f7dc822"
         }
       ]
     },
