@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2027-01-01T10:04:11.995Z",
+  "generated": "2027-01-01T10:17:01.944Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -755,39 +755,45 @@
       "description": "A small, fast image viewer and editor: browse a folder, crop, rotate, resize and draw on JPG, PNG, TIFF, WebP, HEIC and AVIF pictures. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/ImageView",
-      "tag": "v1.1.0",
+      "tag": "v1.1.1",
       "prerelease": false,
-      "published": "2027-01-01T09:53:49Z",
+      "published": "2027-01-01T10:09:33Z",
       "assets": [
         {
-          "name": "ImageView-1.1.0-full.nupkg",
-          "size": 15888593,
-          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.0/ImageView-1.1.0-full.nupkg",
-          "digest": "sha256:a49f26db2f8e359e721eda878f3283f4686b8f46f6c384d7bf7a51685ce345d0"
+          "name": "ImageView-1.1.1-delta.nupkg",
+          "size": 39184,
+          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.1/ImageView-1.1.1-delta.nupkg",
+          "digest": "sha256:48afed67ebf7e0b1e1d56b77cc4a3ee6b406480f6e7628f8114d5b92f3e51dd0"
+        },
+        {
+          "name": "ImageView-1.1.1-full.nupkg",
+          "size": 15888651,
+          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.1/ImageView-1.1.1-full.nupkg",
+          "digest": "sha256:9342360753766dfcc7a5c8ca20cf12d5241c1848da85d915d8e569d092545a6f"
         },
         {
           "name": "ImageView-win-Portable.zip",
-          "size": 15855281,
-          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.0/ImageView-win-Portable.zip",
-          "digest": "sha256:4ebe666ec9987a249f0c1d4031a733a3cb32dd619e53354f0ff8d3954e2511df"
+          "size": 15855339,
+          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.1/ImageView-win-Portable.zip",
+          "digest": "sha256:0c374a93fe0b713e074e58fe82291dba645050d2a057f76c411b183ffdc55805"
         },
         {
           "name": "ImageView-win-Setup.exe",
-          "size": 24354001,
-          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.0/ImageView-win-Setup.exe",
-          "digest": "sha256:9dad6f4fee6f90aed2af058ea7d4625b60037719189457b8d9f740cf246264ca"
+          "size": 24354059,
+          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.1/ImageView-win-Setup.exe",
+          "digest": "sha256:5adcf1c60c8a3b540aaf44ade859ee47bd49ccfb61420c23b15ca6434b2c10de"
         },
         {
           "name": "RELEASES",
           "size": 79,
-          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.0/RELEASES",
-          "digest": "sha256:36a615d1e27a161abd506f27fd9f113915a98bbcbb878e27f290c2d87747d484"
+          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.1/RELEASES",
+          "digest": "sha256:47dcc85a53fbee1c1ea5b91cba4d06877ed06cc59371598531e35dec61478e8f"
         },
         {
           "name": "releases.win.json",
-          "size": 252,
-          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.0/releases.win.json",
-          "digest": "sha256:8731754d562cdd9bc58236ec59d5303915260d590904f751dadf57244e4a0020"
+          "size": 491,
+          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.1/releases.win.json",
+          "digest": "sha256:d4bd50b83ebc23d7f79e2517efb9c1460006bf3b3ac492478041bf94ecebc70e"
         }
       ]
     },
@@ -884,45 +890,45 @@
       "description": "A SQL IDE for SQLite and MariaDB: query tabs, visual query builder, data editor, CSV import, export, and help from Claude with your own API key. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/KreatonSqlCommander",
-      "tag": "v1.0.2",
+      "tag": "v1.0.3",
       "prerelease": false,
-      "published": "2026-12-31T17:02:02Z",
+      "published": "2027-01-01T10:16:04Z",
       "assets": [
         {
-          "name": "KreatonSqlCommander-1.0.2-delta.nupkg",
-          "size": 69066,
-          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.2/KreatonSqlCommander-1.0.2-delta.nupkg",
-          "digest": "sha256:83edcd023ae75aa75bfa5fc50bbd6c765d7aa301ad3127c43b80dcf4d5805071"
+          "name": "KreatonSqlCommander-1.0.3-delta.nupkg",
+          "size": 220823,
+          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.3/KreatonSqlCommander-1.0.3-delta.nupkg",
+          "digest": "sha256:e631be4137a5776421e7a62fa72ca387ba2459d71144588d4a1f75b388d808e6"
         },
         {
-          "name": "KreatonSqlCommander-1.0.2-full.nupkg",
-          "size": 5600848,
-          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.2/KreatonSqlCommander-1.0.2-full.nupkg",
-          "digest": "sha256:bdd6a3a7ef924150d164ee92367e2aae17bbf2069d49cad60924b6d8dd8211bd"
+          "name": "KreatonSqlCommander-1.0.3-full.nupkg",
+          "size": 5682355,
+          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.3/KreatonSqlCommander-1.0.3-full.nupkg",
+          "digest": "sha256:15d65125a237952a93148ef699c1d13b24149870b49a83b33d8cb497d7a8d395"
         },
         {
           "name": "KreatonSqlCommander-win-Portable.zip",
-          "size": 5574315,
-          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.2/KreatonSqlCommander-win-Portable.zip",
-          "digest": "sha256:e7f6618f216873a1c5ed54664ff30b76f14200940f96410cfcca3d698322f5a3"
+          "size": 5642430,
+          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.3/KreatonSqlCommander-win-Portable.zip",
+          "digest": "sha256:02b1fb537ef0b32168258f622dd83a8154db1e8781a54dc2c2115de52ede7e56"
         },
         {
           "name": "KreatonSqlCommander-win-Setup.exe",
-          "size": 14059600,
-          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.2/KreatonSqlCommander-win-Setup.exe",
-          "digest": "sha256:edc5cb88c3c025e2d2d39471f69e65652fb6186c449787c9d09f9ba4cbd3d6e3"
+          "size": 14154931,
+          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.3/KreatonSqlCommander-win-Setup.exe",
+          "digest": "sha256:c84d5508e54d7308b93c33ad94d08b8ef624bd790a30e2866a72e2cfd219e4d1"
         },
         {
           "name": "RELEASES",
           "size": 88,
-          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.2/RELEASES",
-          "digest": "sha256:615737d6610ca8356afecf64698b288424e76feeeb12d5d1774fc8ec81091e2f"
+          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.3/RELEASES",
+          "digest": "sha256:391254ab2b6f726625d7f2ff564f9c75008d80771cfabc3f5fb9f950ac719787"
         },
         {
           "name": "releases.win.json",
-          "size": 530,
-          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.2/releases.win.json",
-          "digest": "sha256:42bcd4962eb248dadae6d6c762616b2564385fdb6c2a15f4a073c9859405e6d5"
+          "size": 531,
+          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.3/releases.win.json",
+          "digest": "sha256:311ca7efa279cc6ae4dfebfd605df4f32d18843277dce99fee79f0b64656e0bf"
         }
       ]
     },
