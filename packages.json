@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2027-01-01T11:58:25.853Z",
+  "generated": "2027-01-01T12:47:05.071Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -344,39 +344,45 @@
       "description": "Opens your own programs instead of Windows Notepad: a default one, and others for the file types you choose. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/EditCustomizer",
-      "tag": "v1.0.0",
+      "tag": "v1.0.1",
       "prerelease": false,
-      "published": "2027-01-01T11:57:14Z",
+      "published": "2027-01-01T12:09:19Z",
       "assets": [
         {
-          "name": "EditCustomizer-1.0.0-full.nupkg",
-          "size": 4429762,
-          "url": "https://github.com/kreaton/EditCustomizer/releases/download/v1.0.0/EditCustomizer-1.0.0-full.nupkg",
-          "digest": "sha256:a284107d186073509295fc970bf0afaee7e4388ad32dd3ab8c98bc91b6377211"
+          "name": "EditCustomizer-1.0.1-delta.nupkg",
+          "size": 54653,
+          "url": "https://github.com/kreaton/EditCustomizer/releases/download/v1.0.1/EditCustomizer-1.0.1-delta.nupkg",
+          "digest": "sha256:2fd8d6c5f8cde483f6b849aa06f61ad56c5aee3e83210b8bddbf6a13d9613bd9"
+        },
+        {
+          "name": "EditCustomizer-1.0.1-full.nupkg",
+          "size": 4437421,
+          "url": "https://github.com/kreaton/EditCustomizer/releases/download/v1.0.1/EditCustomizer-1.0.1-full.nupkg",
+          "digest": "sha256:ca7820c4940351348a19900ee05539d465c1964ce273d2c9bb0c97811229b3fd"
         },
         {
           "name": "EditCustomizer-win-Portable.zip",
-          "size": 4394974,
-          "url": "https://github.com/kreaton/EditCustomizer/releases/download/v1.0.0/EditCustomizer-win-Portable.zip",
-          "digest": "sha256:368c57160684a4b9938300b8405cb2cd44a9e7551bfb6eef7452ce95b5fa7b3f"
+          "size": 4402632,
+          "url": "https://github.com/kreaton/EditCustomizer/releases/download/v1.0.1/EditCustomizer-win-Portable.zip",
+          "digest": "sha256:4502baad6470be8069bd77f6f2101712a9af540dc9c6816b1d246bc67917edee"
         },
         {
           "name": "EditCustomizer-win-Setup.exe",
-          "size": 12896706,
-          "url": "https://github.com/kreaton/EditCustomizer/releases/download/v1.0.0/EditCustomizer-win-Setup.exe",
-          "digest": "sha256:30a708edc7562b5a95dea6f850fbf759dc24f38ec1584d870b5318abec3763fc"
+          "size": 12904365,
+          "url": "https://github.com/kreaton/EditCustomizer/releases/download/v1.0.1/EditCustomizer-win-Setup.exe",
+          "digest": "sha256:a2b93d4c022f9411ac34603deb52b591a5415c967ee7457e186e7a7dbc50673e"
         },
         {
           "name": "RELEASES",
           "size": 83,
-          "url": "https://github.com/kreaton/EditCustomizer/releases/download/v1.0.0/RELEASES",
-          "digest": "sha256:e7353c3cf9eda96982a6b3183ce3ffe1f9eda04e4ea368300c9d603c743953e9"
+          "url": "https://github.com/kreaton/EditCustomizer/releases/download/v1.0.1/RELEASES",
+          "digest": "sha256:6d5e22b7a32897ec7e3c78b4c5a72f907295ea1a9b3a6f5c9c2d3ae8f8250c1e"
         },
         {
           "name": "releases.win.json",
-          "size": 261,
-          "url": "https://github.com/kreaton/EditCustomizer/releases/download/v1.0.0/releases.win.json",
-          "digest": "sha256:bdbf89f6c3b52caef9a5890ebe3b773cb6e86f623df3e97352adae68b9a833ad"
+          "size": 510,
+          "url": "https://github.com/kreaton/EditCustomizer/releases/download/v1.0.1/releases.win.json",
+          "digest": "sha256:f7b062ab54b9f4429f1c1a13bb12108058f5f836a877c33afd9c711082e87610"
         }
       ]
     },
@@ -984,45 +990,45 @@
       "description": "A text editor for code, JSON and CSV files: syntax highlighting, a structure view for JSON, a table for CSV and block editing. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/KreatonText",
-      "tag": "v2.0.6",
+      "tag": "v2.0.7",
       "prerelease": false,
-      "published": "2027-01-01T11:44:49Z",
+      "published": "2027-01-01T12:46:01Z",
       "assets": [
         {
-          "name": "KreatonText-2.0.6-delta.nupkg",
-          "size": 165360,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.6/KreatonText-2.0.6-delta.nupkg",
-          "digest": "sha256:43c6fe4338bec1855bc481b21adb4a25eda3d583a02eff61c339ebab4ba29df1"
+          "name": "KreatonText-2.0.7-delta.nupkg",
+          "size": 146495,
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.7/KreatonText-2.0.7-delta.nupkg",
+          "digest": "sha256:938cd86ec2a6a8224c7d8751b1e6daf91571de9901f59051684e03c1e041acf7"
         },
         {
-          "name": "KreatonText-2.0.6-full.nupkg",
-          "size": 5979167,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.6/KreatonText-2.0.6-full.nupkg",
-          "digest": "sha256:7636a52e7835e18f29782d3906eb8ee08ce2b748507e515ec4ed917ea146942a"
+          "name": "KreatonText-2.0.7-full.nupkg",
+          "size": 5990652,
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.7/KreatonText-2.0.7-full.nupkg",
+          "digest": "sha256:49f09c2c2cebaf1aa48c9373ed66d114e98db980af38c232f6de05ecebc93ed8"
         },
         {
           "name": "KreatonText-win-Portable.zip",
-          "size": 5954130,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.6/KreatonText-win-Portable.zip",
-          "digest": "sha256:07c03c660452a2f178ade6f4ed00501d758f990b592f47e25ce8da47e8d44bfa"
+          "size": 5963672,
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.7/KreatonText-win-Portable.zip",
+          "digest": "sha256:3f65ff45dec23542c21a962647ba596eec8d8a0e1b78af77e0fe508620d48d09"
         },
         {
           "name": "KreatonText-win-Setup.exe",
-          "size": 14436895,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.6/KreatonText-win-Setup.exe",
-          "digest": "sha256:1463d48bf8c5e9743ea31afb5583cec5e05e9c32ad5e21eca00575fb043067a3"
+          "size": 14450428,
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.7/KreatonText-win-Setup.exe",
+          "digest": "sha256:c4db3532932db207ec0f0c7c7b0abf5ea3cb41deb222cd3915b6bd0fdb6a6fff"
         },
         {
           "name": "RELEASES",
           "size": 80,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.6/RELEASES",
-          "digest": "sha256:ec85df2750282e1d1fb92f3bee69a345558690ea1fb1afa2bdd0837aea13b9ac"
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.7/RELEASES",
+          "digest": "sha256:a9c2fe221cedbe940d538728e841153cbd41d46d95552daf4079530aa5161982"
         },
         {
           "name": "releases.win.json",
           "size": 499,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.6/releases.win.json",
-          "digest": "sha256:b5879484a732a602a2cc5dcc07169288f576056618b9e8599195591ee23e9599"
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.7/releases.win.json",
+          "digest": "sha256:655e166de0db004a23cc345e60ab46cce391dadb057cc524079f32a599df184f"
         }
       ]
     },
@@ -1453,6 +1459,47 @@
           "size": 518,
           "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.7/releases.win.json",
           "digest": "sha256:7782d4a733deecb884779c5f7244870ab5611b8f8e5de9900d3c05a3060c842f"
+        }
+      ]
+    },
+    {
+      "name": "RightClickEditor",
+      "description": "Adds and removes \"Edit with ...\" in the right-click menu for files, for all files or the types you choose. For Windows.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/RightClickEditor",
+      "tag": "v1.0.0",
+      "prerelease": false,
+      "published": "2027-01-01T12:44:47Z",
+      "assets": [
+        {
+          "name": "RELEASES",
+          "size": 85,
+          "url": "https://github.com/kreaton/RightClickEditor/releases/download/v1.0.0/RELEASES",
+          "digest": "sha256:3f15b7ed49cbdfcce3c5ab4f8781a1c9793c9bd9c4180f6d70e80af0488237b0"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 265,
+          "url": "https://github.com/kreaton/RightClickEditor/releases/download/v1.0.0/releases.win.json",
+          "digest": "sha256:9fd0528195777f6a97959d18ced1d99a4157f2247b02071024d2c1e649bcd575"
+        },
+        {
+          "name": "RightClickEditor-1.0.0-full.nupkg",
+          "size": 3229616,
+          "url": "https://github.com/kreaton/RightClickEditor/releases/download/v1.0.0/RightClickEditor-1.0.0-full.nupkg",
+          "digest": "sha256:92ee39ba84e690c6c50cf44fdca665a3e3c61028fe6034c07d7961c356732abe"
+        },
+        {
+          "name": "RightClickEditor-win-Portable.zip",
+          "size": 3204023,
+          "url": "https://github.com/kreaton/RightClickEditor/releases/download/v1.0.0/RightClickEditor-win-Portable.zip",
+          "digest": "sha256:c7dbccd7a270c47cca3d1ed848f1d7dc7f2823c3b4c2ddcf2187f9f20bc453a3"
+        },
+        {
+          "name": "RightClickEditor-win-Setup.exe",
+          "size": 11687856,
+          "url": "https://github.com/kreaton/RightClickEditor/releases/download/v1.0.0/RightClickEditor-win-Setup.exe",
+          "digest": "sha256:06a56ee4b4db83638f8f5ff218976936e04be9eb784fba87ab182405841d9f6e"
         }
       ]
     },
