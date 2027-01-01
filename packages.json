@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2027-01-01T11:45:21.219Z",
+  "generated": "2027-01-01T11:58:25.853Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -336,6 +336,47 @@
           "size": 488,
           "url": "https://github.com/kreaton/Edit3270/releases/download/v1.0.9/releases.win.json",
           "digest": "sha256:1aba0f1be602833bfabd3aea0e68437348c7994214737b78a1bfd418807d9ce5"
+        }
+      ]
+    },
+    {
+      "name": "EditCustomizer",
+      "description": "Opens your own programs instead of Windows Notepad: a default one, and others for the file types you choose. For Windows.",
+      "language": "C#",
+      "url": "https://github.com/kreaton/EditCustomizer",
+      "tag": "v1.0.0",
+      "prerelease": false,
+      "published": "2027-01-01T11:57:14Z",
+      "assets": [
+        {
+          "name": "EditCustomizer-1.0.0-full.nupkg",
+          "size": 4429762,
+          "url": "https://github.com/kreaton/EditCustomizer/releases/download/v1.0.0/EditCustomizer-1.0.0-full.nupkg",
+          "digest": "sha256:a284107d186073509295fc970bf0afaee7e4388ad32dd3ab8c98bc91b6377211"
+        },
+        {
+          "name": "EditCustomizer-win-Portable.zip",
+          "size": 4394974,
+          "url": "https://github.com/kreaton/EditCustomizer/releases/download/v1.0.0/EditCustomizer-win-Portable.zip",
+          "digest": "sha256:368c57160684a4b9938300b8405cb2cd44a9e7551bfb6eef7452ce95b5fa7b3f"
+        },
+        {
+          "name": "EditCustomizer-win-Setup.exe",
+          "size": 12896706,
+          "url": "https://github.com/kreaton/EditCustomizer/releases/download/v1.0.0/EditCustomizer-win-Setup.exe",
+          "digest": "sha256:30a708edc7562b5a95dea6f850fbf759dc24f38ec1584d870b5318abec3763fc"
+        },
+        {
+          "name": "RELEASES",
+          "size": 83,
+          "url": "https://github.com/kreaton/EditCustomizer/releases/download/v1.0.0/RELEASES",
+          "digest": "sha256:e7353c3cf9eda96982a6b3183ce3ffe1f9eda04e4ea368300c9d603c743953e9"
+        },
+        {
+          "name": "releases.win.json",
+          "size": 261,
+          "url": "https://github.com/kreaton/EditCustomizer/releases/download/v1.0.0/releases.win.json",
+          "digest": "sha256:bdbf89f6c3b52caef9a5890ebe3b773cb6e86f623df3e97352adae68b9a833ad"
         }
       ]
     },
