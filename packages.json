@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2027-01-01T11:21:40.044Z",
+  "generated": "2027-01-01T11:24:22.273Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -849,45 +849,45 @@
       "description": "A small personal store for Kreaton's Windows apps: install, update, launch and uninstall each one, with filters, tags and sorting by release.",
       "language": "C#",
       "url": "https://github.com/kreaton/KreatonReleases",
-      "tag": "v1.1.1",
+      "tag": "v1.1.2",
       "prerelease": false,
-      "published": "2027-01-01T10:33:35Z",
+      "published": "2027-01-01T11:23:51Z",
       "assets": [
         {
-          "name": "KreatonReleases-1.1.1-delta.nupkg",
-          "size": 87017,
-          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.1/KreatonReleases-1.1.1-delta.nupkg",
-          "digest": "sha256:052f8ade0d8978a107775d0e9669ee430020868ed7c8272a3717f89f2440a1c1"
+          "name": "KreatonReleases-1.1.2-delta.nupkg",
+          "size": 53723,
+          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.2/KreatonReleases-1.1.2-delta.nupkg",
+          "digest": "sha256:29d58d66158939148c19ccd938c7cceeca1cb34e8ef552aab2bb28cc28accfe8"
         },
         {
-          "name": "KreatonReleases-1.1.1-full.nupkg",
-          "size": 3365702,
-          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.1/KreatonReleases-1.1.1-full.nupkg",
-          "digest": "sha256:093f3103d2dee41abded0b7d1782ac919ed4edb277359f097486db5dc98d2a54"
+          "name": "KreatonReleases-1.1.2-full.nupkg",
+          "size": 3365795,
+          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.2/KreatonReleases-1.1.2-full.nupkg",
+          "digest": "sha256:114e7fb513cb4904f13a3cea507f4c41e7077e29584594d87d4628ec936e6311"
         },
         {
           "name": "KreatonReleases-win-Portable.zip",
-          "size": 3326187,
-          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.1/KreatonReleases-win-Portable.zip",
-          "digest": "sha256:924b41330e8e1fedc7cca1a7bf685ee231cb9564bd6b8fa383d8da87d1aaab60"
+          "size": 3326279,
+          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.2/KreatonReleases-win-Portable.zip",
+          "digest": "sha256:38e5ed16f9189bbf96171f71c68fd261a84710275704d06a34dfe020080671df"
         },
         {
           "name": "KreatonReleases-win-Setup.exe",
-          "size": 11961670,
-          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.1/KreatonReleases-win-Setup.exe",
-          "digest": "sha256:1019b82216bf93c57252d151c3fdd9311930f6d24991574f54e4d6ab7c93cf7d"
+          "size": 11961763,
+          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.2/KreatonReleases-win-Setup.exe",
+          "digest": "sha256:cbf0ce91d6d244015a473aa7ce756854977606bf0d1b6094cc0064eaf02ea1f2"
         },
         {
           "name": "RELEASES",
           "size": 84,
-          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.1/RELEASES",
-          "digest": "sha256:b9b91dcb057737113573ae1a6c8edccc90403b389c6163effc980b7e10a79c5a"
+          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.2/RELEASES",
+          "digest": "sha256:52b2ec0c018f32dd0f5ba64a27af377935d6e35ad8eaa98b3728143dfee9593e"
         },
         {
           "name": "releases.win.json",
           "size": 514,
-          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.1/releases.win.json",
-          "digest": "sha256:789b7fcded3c23a744bef51ecef982c9644a0722402511dde6c28860c8912df0"
+          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.2/releases.win.json",
+          "digest": "sha256:1ad344090545f793b5106865f99499e91f5d3db795536f809e66935e641b6a20"
         }
       ]
     },
