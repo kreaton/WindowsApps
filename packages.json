@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2027-01-01T10:19:51.594Z",
+  "generated": "2027-01-01T10:38:05.193Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -849,39 +849,45 @@
       "description": "A small personal store for Kreaton's Windows apps: install, update, launch and uninstall each one, with filters, tags and sorting by release.",
       "language": "C#",
       "url": "https://github.com/kreaton/KreatonReleases",
-      "tag": "v1.1.0",
+      "tag": "v1.1.1",
       "prerelease": false,
-      "published": "2027-01-01T09:53:07Z",
+      "published": "2027-01-01T10:33:35Z",
       "assets": [
         {
-          "name": "KreatonReleases-1.1.0-full.nupkg",
-          "size": 3359333,
-          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.0/KreatonReleases-1.1.0-full.nupkg",
-          "digest": "sha256:84240a3e1a5e2e802a77e58ab85c0cad41230cd1877866dcd6883adb48a046d8"
+          "name": "KreatonReleases-1.1.1-delta.nupkg",
+          "size": 87017,
+          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.1/KreatonReleases-1.1.1-delta.nupkg",
+          "digest": "sha256:052f8ade0d8978a107775d0e9669ee430020868ed7c8272a3717f89f2440a1c1"
+        },
+        {
+          "name": "KreatonReleases-1.1.1-full.nupkg",
+          "size": 3365702,
+          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.1/KreatonReleases-1.1.1-full.nupkg",
+          "digest": "sha256:093f3103d2dee41abded0b7d1782ac919ed4edb277359f097486db5dc98d2a54"
         },
         {
           "name": "KreatonReleases-win-Portable.zip",
-          "size": 3319818,
-          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.0/KreatonReleases-win-Portable.zip",
-          "digest": "sha256:56c70e13f3d1eaed293aa733eab5d43de2ec695168ec08081efdd37eaa25b6e8"
+          "size": 3326187,
+          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.1/KreatonReleases-win-Portable.zip",
+          "digest": "sha256:924b41330e8e1fedc7cca1a7bf685ee231cb9564bd6b8fa383d8da87d1aaab60"
         },
         {
           "name": "KreatonReleases-win-Setup.exe",
-          "size": 11955301,
-          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.0/KreatonReleases-win-Setup.exe",
-          "digest": "sha256:0cb3dff7cec1b95b5bb23840e637760bb380c098c8076e6b8abcd658340bb96c"
+          "size": 11961670,
+          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.1/KreatonReleases-win-Setup.exe",
+          "digest": "sha256:1019b82216bf93c57252d151c3fdd9311930f6d24991574f54e4d6ab7c93cf7d"
         },
         {
           "name": "RELEASES",
           "size": 84,
-          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.0/RELEASES",
-          "digest": "sha256:0a0bb08d6cc7b3543f2537f5dd67d160c28f26757b8fce949514e077a4e545e0"
+          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.1/RELEASES",
+          "digest": "sha256:b9b91dcb057737113573ae1a6c8edccc90403b389c6163effc980b7e10a79c5a"
         },
         {
           "name": "releases.win.json",
-          "size": 263,
-          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.0/releases.win.json",
-          "digest": "sha256:f6101a444011657f754d9f7c62cf0f93ab4daac9b8dc558f156ce9400a083b86"
+          "size": 514,
+          "url": "https://github.com/kreaton/KreatonReleases/releases/download/v1.1.1/releases.win.json",
+          "digest": "sha256:789b7fcded3c23a744bef51ecef982c9644a0722402511dde6c28860c8912df0"
         }
       ]
     },
@@ -929,113 +935,6 @@
           "size": 531,
           "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.3/releases.win.json",
           "digest": "sha256:311ca7efa279cc6ae4dfebfd605df4f32d18843277dce99fee79f0b64656e0bf"
-        }
-      ]
-    },
-    {
-      "name": "KreatonSqlManager",
-      "description": "A database manager and SQL editor for SQLite and MySQL / MariaDB, in the style of HeidiSQL and SQL Server Management Studio. For Windows, Mac and Linux.",
-      "language": "C#",
-      "url": "https://github.com/kreaton/KreatonSqlManager",
-      "tag": "v1.0.0",
-      "prerelease": false,
-      "published": "2026-12-30T05:47:36Z",
-      "assets": [
-        {
-          "name": "KreatonSqlManager-1.0.0-full.nupkg",
-          "size": 18049505,
-          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager-1.0.0-full.nupkg",
-          "digest": "sha256:6df531a1b161f8d48838d5f96bbb353ab494991d94cbd426dc38bd70a5586eea"
-        },
-        {
-          "name": "KreatonSqlManager-1.0.0-linux-full.nupkg",
-          "size": 52954593,
-          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager-1.0.0-linux-full.nupkg",
-          "digest": "sha256:706961ceadacd67976b134c2ef1d36e6106531b2de3adf4e1173fbac27dc2b78"
-        },
-        {
-          "name": "KreatonSqlManager-1.0.0-osx-arm64-full.nupkg",
-          "size": 53187749,
-          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager-1.0.0-osx-arm64-full.nupkg",
-          "digest": "sha256:3801c34c7c5249c146169f2951d2db3790869127cb9f2c6e719f8fc0eae67b0a"
-        },
-        {
-          "name": "KreatonSqlManager-1.0.0-osx-x64-full.nupkg",
-          "size": 55705670,
-          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager-1.0.0-osx-x64-full.nupkg",
-          "digest": "sha256:44b37ce602ad3c76355c19179a47856adf8b87d53fcb15a7bbd2a951492c055e"
-        },
-        {
-          "name": "KreatonSqlManager-osx-arm64-Portable.zip",
-          "size": 51843657,
-          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager-osx-arm64-Portable.zip",
-          "digest": "sha256:ef9f5d3034a3b353c710503892d6ba307bed3ba6bb453956ffc6d84dcd4acaa1"
-        },
-        {
-          "name": "KreatonSqlManager-osx-arm64-Setup.pkg",
-          "size": 51435597,
-          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager-osx-arm64-Setup.pkg",
-          "digest": "sha256:bd43ae4bcbf65c714fc4dbb8c74687e9d9050f71f407a547e2378001e20ef192"
-        },
-        {
-          "name": "KreatonSqlManager-osx-x64-Portable.zip",
-          "size": 54246366,
-          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager-osx-x64-Portable.zip",
-          "digest": "sha256:829dd07d556d01672df1d1934ad6cd7527e39c91e94f23c54b55ec4d9931e9eb"
-        },
-        {
-          "name": "KreatonSqlManager-osx-x64-Setup.pkg",
-          "size": 53832045,
-          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager-osx-x64-Setup.pkg",
-          "digest": "sha256:a4da36370405e6525880f4d6dfb89438ca4ec5b64ebba761e1c9a41fab1f6035"
-        },
-        {
-          "name": "KreatonSqlManager-win-Portable.zip",
-          "size": 18009582,
-          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager-win-Portable.zip",
-          "digest": "sha256:f5fe117a5c8a2e68b5fdd33bc2a61551d8fa72e8dd322908674a579f5f934db3"
-        },
-        {
-          "name": "KreatonSqlManager-win-Setup.exe",
-          "size": 26521569,
-          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager-win-Setup.exe",
-          "digest": "sha256:3086eb8bbe7f1f74cb6e0068fb52f8e191c0df2af57474c9528adf20cbaae2de"
-        },
-        {
-          "name": "KreatonSqlManager.AppImage",
-          "size": 53645633,
-          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/KreatonSqlManager.AppImage",
-          "digest": "sha256:f3a48560c10012aa6ef618f0d254935f72e2579596effe1224b9b887ef57fcee"
-        },
-        {
-          "name": "RELEASES",
-          "size": 87,
-          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/RELEASES",
-          "digest": "sha256:dd330ffe459c5372a3aea5ccfb8996b5bcbf0926738e9444f239add4a7c6730a"
-        },
-        {
-          "name": "releases.linux.json",
-          "size": 274,
-          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/releases.linux.json",
-          "digest": "sha256:7c594ba398d803f717b4660477f0252c67ff342a5c56aab1c32e59ed8a124d01"
-        },
-        {
-          "name": "releases.osx-arm64.json",
-          "size": 278,
-          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/releases.osx-arm64.json",
-          "digest": "sha256:2a3aae63ef7a920e81e4bad2779acac7b03dbdb2e2de5f36ed251be6c72e4bef"
-        },
-        {
-          "name": "releases.osx-x64.json",
-          "size": 276,
-          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/releases.osx-x64.json",
-          "digest": "sha256:cc6f114a3896c6de5c141b9a0b2815e8955449f8a89cfb1e851f5770c8549768"
-        },
-        {
-          "name": "releases.win.json",
-          "size": 268,
-          "url": "https://github.com/kreaton/KreatonSqlManager/releases/download/v1.0.0/releases.win.json",
-          "digest": "sha256:553e0a08b43cb68648bc0f35228375bb73595d6ee5841b9e76afed02c742c2fa"
         }
       ]
     },
@@ -1134,49 +1033,43 @@
       ]
     },
     {
-      "name": "MDLightView",
+      "name": "MarkdownView",
       "description": "A light, tabbed Markdown viewer for Windows, with Mermaid diagrams, code highlighting, auto-reload and PDF export. Based on MDViewer by Nicola Carpanese.",
       "language": "C#",
-      "url": "https://github.com/kreaton/MDLightView",
-      "tag": "v1.0.10",
+      "url": "https://github.com/kreaton/MarkdownView",
+      "tag": "v1.1.0",
       "prerelease": false,
-      "published": "2026-12-31T21:50:26Z",
+      "published": "2027-01-01T10:37:16Z",
       "assets": [
         {
-          "name": "MDLightView-1.0.10-delta.nupkg",
-          "size": 219145,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.10/MDLightView-1.0.10-delta.nupkg",
-          "digest": "sha256:df7e48eee4d667b041f170869b6425b47d8a6a977ec8af738b7c25144b0bd7b5"
+          "name": "MarkdownView-1.1.0-full.nupkg",
+          "size": 5805876,
+          "url": "https://github.com/kreaton/MarkdownView/releases/download/v1.1.0/MarkdownView-1.1.0-full.nupkg",
+          "digest": "sha256:9ebc72c9127d1d076527df8235759284d04dc42d8357b900a94b003f22f0cf1c"
         },
         {
-          "name": "MDLightView-1.0.10-full.nupkg",
-          "size": 5968187,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.10/MDLightView-1.0.10-full.nupkg",
-          "digest": "sha256:cf5e6ee9e4315ef92b893f09c62e3aa6312d0918dee05430985243a1c921cb87"
+          "name": "MarkdownView-win-Portable.zip",
+          "size": 5793134,
+          "url": "https://github.com/kreaton/MarkdownView/releases/download/v1.1.0/MarkdownView-win-Portable.zip",
+          "digest": "sha256:50e1dcccbbcdc27f2149e95aacd8d298b808961926969c0ffbbf165eb20946fd"
         },
         {
-          "name": "MDLightView-win-Portable.zip",
-          "size": 5929532,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.10/MDLightView-win-Portable.zip",
-          "digest": "sha256:b06b529a24a9c0f45ebdea53a6fea4ffe4998d1328a9964e8c3c5764faa04903"
-        },
-        {
-          "name": "MDLightView-win-Setup.exe",
-          "size": 14439227,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.10/MDLightView-win-Setup.exe",
-          "digest": "sha256:485b0342fe939e6e24e683ed12434b39b08fcd5b302490579e4e1bfd1f6090d1"
+          "name": "MarkdownView-win-Setup.exe",
+          "size": 14251316,
+          "url": "https://github.com/kreaton/MarkdownView/releases/download/v1.1.0/MarkdownView-win-Setup.exe",
+          "digest": "sha256:d12b0f8ace59884a2cbf499d3e0766a8d2f304ae8f86d91815a8f3b4b9756624"
         },
         {
           "name": "RELEASES",
           "size": 81,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.10/RELEASES",
-          "digest": "sha256:24b0a34fe88eeba974f1350fdfd03aff54afeed84c302d40cda0514726a7ea64"
+          "url": "https://github.com/kreaton/MarkdownView/releases/download/v1.1.0/RELEASES",
+          "digest": "sha256:f351a53abea1cf61075117c4659358bd8e645c63b564c665876f9e7750b4344c"
         },
         {
           "name": "releases.win.json",
-          "size": 503,
-          "url": "https://github.com/kreaton/MDLightView/releases/download/v1.0.10/releases.win.json",
-          "digest": "sha256:f766a71a9cf7654d0141283eef5d8c9c3e69a92a11842ab12dcf046feb8a97a2"
+          "size": 257,
+          "url": "https://github.com/kreaton/MarkdownView/releases/download/v1.1.0/releases.win.json",
+          "digest": "sha256:5c5e7a95fd0f958a5a43cca3932545df7ea2e948b46aff4b461035eb8883cae1"
         }
       ]
     },
