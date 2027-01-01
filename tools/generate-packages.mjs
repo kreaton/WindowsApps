@@ -10,7 +10,7 @@ export async function generate({ owner, token, outPath, fetchImpl = fetch, log =
   const headers = {
     'Accept': 'application/vnd.github+json',
     'X-GitHub-Api-Version': '2022-11-28',
-    'User-Agent': 'kreaton-packages-manifest',
+    'User-Agent': 'kreaton-releases-manifest',
     ...(token ? { Authorization: `Bearer ${token}` } : {}),
   };
 
@@ -62,7 +62,7 @@ export async function generate({ owner, token, outPath, fetchImpl = fetch, log =
   await Promise.all(Array.from({ length: 5 }, worker));
   packages.sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
 
-  // 3) always write it: "generated" tells Kreaton Packages when the list was last rebuilt
+  // 3) always write it: "generated" tells Kreaton Releases when the list was last rebuilt
   const manifest = { schema: 1, owner, generated: new Date().toISOString(), packages };
   fs.writeFileSync(outPath, JSON.stringify(manifest, null, 2) + '\n');
   log(`wrote ${outPath} with ${packages.length} packages`);

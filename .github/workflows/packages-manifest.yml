@@ -1,11 +1,11 @@
 # Rebuilds packages.json from the latest releases of all public kreaton repos, with tools/generate-packages.mjs,
-# and commits it every time: its "generated" time is shown in Kreaton Packages. Its own commit uses GITHUB_TOKEN, so it doesn't start the workflow again.
+# and commits it every time: its "generated" time is shown in Kreaton Releases. Its own commit uses GITHUB_TOKEN, so it doesn't start the workflow again.
 name: packages-manifest
 on:
   push:
     branches: [main]
   schedule:
-    # 0:17, 6:17, 12:17 and 18:17 CET/CEST. Kreaton Packages mentions these hours, so change them there too.
+    # 0:17, 6:17, 12:17 and 18:17 CET/CEST. Kreaton Releases mentions these hours, so change them there too.
     - cron: '17 0,6,12,18 * * *'
       timezone: "Europe/Copenhagen"
   workflow_dispatch:           # "Run workflow" button for an on-demand refresh
