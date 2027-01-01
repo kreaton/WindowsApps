@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2027-01-01T10:00:01.813Z",
+  "generated": "2027-01-01T10:04:11.995Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -1038,45 +1038,45 @@
       "description": "A text editor for code, JSON and CSV files: syntax highlighting, a structure view for JSON, a table for CSV and block editing. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/KreatonText",
-      "tag": "v2.0.3",
+      "tag": "v2.0.4",
       "prerelease": false,
-      "published": "2026-12-31T17:25:03Z",
+      "published": "2027-01-01T10:01:35Z",
       "assets": [
         {
-          "name": "KreatonText-2.0.3-delta.nupkg",
-          "size": 68244,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.3/KreatonText-2.0.3-delta.nupkg",
-          "digest": "sha256:f8a2ae3dab53cea72e4f5f69c6460a1242a6661f39deded8ae80a643c78bcaee"
+          "name": "KreatonText-2.0.4-delta.nupkg",
+          "size": 464782,
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.4/KreatonText-2.0.4-delta.nupkg",
+          "digest": "sha256:b6adccc64aa72be07578894805bac9c63a45bdb7ec92381c2ae5f0a0d959b3da"
         },
         {
-          "name": "KreatonText-2.0.3-full.nupkg",
-          "size": 6035774,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.3/KreatonText-2.0.3-full.nupkg",
-          "digest": "sha256:5cd78fa18f741ac1b95c131fe9ab1d4b69c0de9c74899c8b7bc4c498dca5d2b1"
+          "name": "KreatonText-2.0.4-full.nupkg",
+          "size": 5970850,
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.4/KreatonText-2.0.4-full.nupkg",
+          "digest": "sha256:6e9518e38c1977492c74f8ade5552c9ba6a9f70117e2803b9d1d561999e2e870"
         },
         {
           "name": "KreatonText-win-Portable.zip",
-          "size": 5998295,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.3/KreatonText-win-Portable.zip",
-          "digest": "sha256:e0f4f43cffecf1ec9f4837051e8b8197a2700937d6917a1182df75f4a88bae55"
+          "size": 5945813,
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.4/KreatonText-win-Portable.zip",
+          "digest": "sha256:f1d241d685e7501e2c65167fa6832e2448aa1b3694722475303ea1dc5281faa2"
         },
         {
           "name": "KreatonText-win-Setup.exe",
-          "size": 14505790,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.3/KreatonText-win-Setup.exe",
-          "digest": "sha256:e1b03fd8fb26badfe328ee5b60af29005b98dd3ddbf98c0e02b8ac705618117d"
+          "size": 14428578,
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.4/KreatonText-win-Setup.exe",
+          "digest": "sha256:f23967dcd48d5a73ea68fc28d77f2f1580cf4adeb08ea43fd6a26a63a7e644de"
         },
         {
           "name": "RELEASES",
           "size": 80,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.3/RELEASES",
-          "digest": "sha256:fb4ebf39febecc79217ef1b393c6f7f81a770c4089c8089a3d348de8915fca0a"
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.4/RELEASES",
+          "digest": "sha256:cb56e524f5d3b40c2e958cf11154360dbf2f29d3e4dd8887c10e906331034f26"
         },
         {
           "name": "releases.win.json",
-          "size": 498,
-          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.3/releases.win.json",
-          "digest": "sha256:b486026c2ec646630cabfe7187537b9bedd73479b66887fb6f20b1307c062513"
+          "size": 499,
+          "url": "https://github.com/kreaton/KreatonText/releases/download/v2.0.4/releases.win.json",
+          "digest": "sha256:6dd3e0f1940fb3fc05445f43cd2197548ebc82200684b5a6ea75aed2f7fe1023"
         }
       ]
     },
@@ -1562,45 +1562,45 @@
       "description": "Copy databases between MariaDB or MySQL and SQLite, in either direction, with checked row counts and a list of what could not be carried over. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/SqlDbTransfer",
-      "tag": "v1.0.1",
+      "tag": "v1.0.2",
       "prerelease": false,
-      "published": "2026-12-31T20:10:13Z",
+      "published": "2027-01-01T10:02:03Z",
       "assets": [
         {
           "name": "RELEASES",
           "size": 82,
-          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.1/RELEASES",
-          "digest": "sha256:5d8364bb10b87a3d9eca8a370e8f2630d226b2abee407e4917ac0bbbb613729f"
+          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.2/RELEASES",
+          "digest": "sha256:6bdc2141f1cb5a160bdb07ca77b5c1450e1ab07c0962881403fecb46476ee31f"
         },
         {
           "name": "releases.win.json",
-          "size": 506,
-          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.1/releases.win.json",
-          "digest": "sha256:da09b246367910cd3d94e31ce2ff0ccd43dbe6249cbe381f96e9eb43976fd32e"
+          "size": 507,
+          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.2/releases.win.json",
+          "digest": "sha256:a5f4e0e961ca766eb3b3e99e37ff6057e72880e91ef9832ed7c6edafbbad554c"
         },
         {
-          "name": "SqlDbTransfer-1.0.1-delta.nupkg",
-          "size": 62829,
-          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.1/SqlDbTransfer-1.0.1-delta.nupkg",
-          "digest": "sha256:0c221bd39dc8117acaa71ef6f164c50e927040f3ca682acc237c2eea5ce51c84"
+          "name": "SqlDbTransfer-1.0.2-delta.nupkg",
+          "size": 344332,
+          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.2/SqlDbTransfer-1.0.2-delta.nupkg",
+          "digest": "sha256:807bdcb4b3c0a24ac5d6d00304ea32160d8e6facda7f48fcf86615b4950623a0"
         },
         {
-          "name": "SqlDbTransfer-1.0.1-full.nupkg",
-          "size": 5197683,
-          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.1/SqlDbTransfer-1.0.1-full.nupkg",
-          "digest": "sha256:d55d8815ce4063df71c55fa4bdfe9d252d5a1336d8ea7fdde82cf73809e06d27"
+          "name": "SqlDbTransfer-1.0.2-full.nupkg",
+          "size": 5197717,
+          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.2/SqlDbTransfer-1.0.2-full.nupkg",
+          "digest": "sha256:4e1f14c9dcb283542f00e5438fa4cc016e33694bd38062dcc45a391b48419c7c"
         },
         {
           "name": "SqlDbTransfer-win-Portable.zip",
-          "size": 5153439,
-          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.1/SqlDbTransfer-win-Portable.zip",
-          "digest": "sha256:00554aea7b1d9842c60d6266010e0c0585580ccd03a1dca89a9d915664743d5b"
+          "size": 5153468,
+          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.2/SqlDbTransfer-win-Portable.zip",
+          "digest": "sha256:05c8d64950104fc1be603a78e79d57aa420452f4727b7f083b1b7df1e57fd791"
         },
         {
           "name": "SqlDbTransfer-win-Setup.exe",
-          "size": 13674355,
-          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.1/SqlDbTransfer-win-Setup.exe",
-          "digest": "sha256:9cc24f337be066ecba016fa835157aacdd5fcb7964bea1d9f4157dc897264c56"
+          "size": 13674389,
+          "url": "https://github.com/kreaton/SqlDbTransfer/releases/download/v1.0.2/SqlDbTransfer-win-Setup.exe",
+          "digest": "sha256:5a58ea1ced11da00d89fcdae2f1397dbdcdce27474b24b6739af8d98280f855d"
         }
       ]
     },
