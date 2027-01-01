@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2027-01-01T17:21:28.721Z",
+  "generated": "2027-01-01T19:41:43.321Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -575,47 +575,6 @@
       ]
     },
     {
-      "name": "ImageCrop",
-      "description": "Remove the background of a picture with a click, and crop with a 3 × 3 or golden-ratio grid. Runs on your PC, nothing is uploaded. For Windows.",
-      "language": "C#",
-      "url": "https://github.com/kreaton/ImageCrop",
-      "tag": "v1.0.0",
-      "prerelease": false,
-      "published": "2027-01-01T09:45:42Z",
-      "assets": [
-        {
-          "name": "ImageCrop-1.0.0-full.nupkg",
-          "size": 47561509,
-          "url": "https://github.com/kreaton/ImageCrop/releases/download/v1.0.0/ImageCrop-1.0.0-full.nupkg",
-          "digest": "sha256:cecc245d7a277681d56369d165efba9cd50389885c4c6b374b5f0af2012cc2e4"
-        },
-        {
-          "name": "ImageCrop-win-Portable.zip",
-          "size": 47536543,
-          "url": "https://github.com/kreaton/ImageCrop/releases/download/v1.0.0/ImageCrop-win-Portable.zip",
-          "digest": "sha256:bad317a324f01be0ad83cfb12b0a87687d15f2c2c6d33c59282d001e8a56bb76"
-        },
-        {
-          "name": "ImageCrop-win-Setup.exe",
-          "size": 56019237,
-          "url": "https://github.com/kreaton/ImageCrop/releases/download/v1.0.0/ImageCrop-win-Setup.exe",
-          "digest": "sha256:533d35ee7d8855c2f698484d7bd2462e03a3f02dec7a54490eac9e5b27314dde"
-        },
-        {
-          "name": "RELEASES",
-          "size": 79,
-          "url": "https://github.com/kreaton/ImageCrop/releases/download/v1.0.0/RELEASES",
-          "digest": "sha256:7947e44466ff96aebda8b8ec33ee329bad61964f0a8871d1026015f8bd887d90"
-        },
-        {
-          "name": "releases.win.json",
-          "size": 252,
-          "url": "https://github.com/kreaton/ImageCrop/releases/download/v1.0.0/releases.win.json",
-          "digest": "sha256:5126c0fac8e4d90ca5d3d117a27b7104800116913a95f2abfb768d83da814e7d"
-        }
-      ]
-    },
-    {
       "name": "ImageLightBox",
       "description": "Clean up a pile of photos fast: page through thumbnails of a whole folder tree, and delete, move or copy with one key. For Windows.",
       "language": "C#",
@@ -802,45 +761,45 @@
       "description": "A small, fast image viewer and editor: browse a folder, crop, rotate, resize and draw on JPG, PNG, TIFF, WebP, HEIC and AVIF pictures. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/ImageView",
-      "tag": "v1.1.2",
+      "tag": "v1.1.3",
       "prerelease": false,
-      "published": "2027-01-01T11:30:14Z",
+      "published": "2027-01-01T19:18:25Z",
       "assets": [
         {
-          "name": "ImageView-1.1.2-delta.nupkg",
-          "size": 58376,
-          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.2/ImageView-1.1.2-delta.nupkg",
-          "digest": "sha256:fba7bdc661525697d04730d54fd6559c6d4edec24966f2b2963f6e9a3e7c005f"
+          "name": "ImageView-1.1.3-delta.nupkg",
+          "size": 51172032,
+          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.3/ImageView-1.1.3-delta.nupkg",
+          "digest": "sha256:8c5ceb2255346fc88a9b6a1cb9fc48b99af6352eab249f551e222133de4c86b0"
         },
         {
-          "name": "ImageView-1.1.2-full.nupkg",
-          "size": 15888423,
-          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.2/ImageView-1.1.2-full.nupkg",
-          "digest": "sha256:e51f8d7a69590f127ad24592434d91071da05f5d2759b83dc12851bea46c460c"
+          "name": "ImageView-1.1.3-full.nupkg",
+          "size": 66944545,
+          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.3/ImageView-1.1.3-full.nupkg",
+          "digest": "sha256:d849196fc13824f575d656ae0159cbe5ae193ad923c02b9c6edd31c6217814e8"
         },
         {
           "name": "ImageView-win-Portable.zip",
-          "size": 15855110,
-          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.2/ImageView-win-Portable.zip",
-          "digest": "sha256:0088b455b236c6067801206d7601cc21b1f365b66b8ceae938989eb8ea2ef3bf"
+          "size": 66911228,
+          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.3/ImageView-win-Portable.zip",
+          "digest": "sha256:905dd5e6527470b251028211aaaec3b4504c8e1e3c6949b8ea56b5ecd2696ca4"
         },
         {
           "name": "ImageView-win-Setup.exe",
-          "size": 24353831,
-          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.2/ImageView-win-Setup.exe",
-          "digest": "sha256:85df8920e7852cde88d12065976098f62e031fea53699817384e9b0c7f5b2253"
+          "size": 75409953,
+          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.3/ImageView-win-Setup.exe",
+          "digest": "sha256:3b3a0885341cad4e507d2491a93693700417cef20b6c8dc501658373d6eeb9d0"
         },
         {
           "name": "RELEASES",
           "size": 79,
-          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.2/RELEASES",
-          "digest": "sha256:1e4a6af38171e811868f2293fa299c9fcfd01964c7c6ec24e6ffcfd33c826c84"
+          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.3/RELEASES",
+          "digest": "sha256:4feaddaca28a7f4228e1bbdd2e8a8132a6831b7067a68e464d5c128344845d5f"
         },
         {
           "name": "releases.win.json",
-          "size": 491,
-          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.2/releases.win.json",
-          "digest": "sha256:9ed890d6375731567493d52772c7f4a7f0fc451197946327010a544fbb67dde6"
+          "size": 494,
+          "url": "https://github.com/kreaton/ImageView/releases/download/v1.1.3/releases.win.json",
+          "digest": "sha256:154ce0fa6a0bb83691cf7674d9dc477ad6d6118a76b7e946418aac886730beaf"
         }
       ]
     },
