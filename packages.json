@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2027-01-01T12:47:05.071Z",
+  "generated": "2027-01-01T17:21:28.721Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -1467,39 +1467,45 @@
       "description": "Adds and removes \"Edit with ...\" in the right-click menu for files, for all files or the types you choose. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/RightClickEditor",
-      "tag": "v1.0.0",
+      "tag": "v1.0.1",
       "prerelease": false,
-      "published": "2027-01-01T12:44:47Z",
+      "published": "2027-01-01T13:00:23Z",
       "assets": [
         {
           "name": "RELEASES",
           "size": 85,
-          "url": "https://github.com/kreaton/RightClickEditor/releases/download/v1.0.0/RELEASES",
-          "digest": "sha256:3f15b7ed49cbdfcce3c5ab4f8781a1c9793c9bd9c4180f6d70e80af0488237b0"
+          "url": "https://github.com/kreaton/RightClickEditor/releases/download/v1.0.1/RELEASES",
+          "digest": "sha256:2a35d2f1e84900f9b33a5307d8e8d893bb48b64b07b49634dd7713cd1d8dae75"
         },
         {
           "name": "releases.win.json",
-          "size": 265,
-          "url": "https://github.com/kreaton/RightClickEditor/releases/download/v1.0.0/releases.win.json",
-          "digest": "sha256:9fd0528195777f6a97959d18ced1d99a4157f2247b02071024d2c1e649bcd575"
+          "size": 518,
+          "url": "https://github.com/kreaton/RightClickEditor/releases/download/v1.0.1/releases.win.json",
+          "digest": "sha256:018f7e76f1728522eec60cd2d6ff57daeff4011965570e92b64a584eea6b70ee"
         },
         {
-          "name": "RightClickEditor-1.0.0-full.nupkg",
-          "size": 3229616,
-          "url": "https://github.com/kreaton/RightClickEditor/releases/download/v1.0.0/RightClickEditor-1.0.0-full.nupkg",
-          "digest": "sha256:92ee39ba84e690c6c50cf44fdca665a3e3c61028fe6034c07d7961c356732abe"
+          "name": "RightClickEditor-1.0.1-delta.nupkg",
+          "size": 51933,
+          "url": "https://github.com/kreaton/RightClickEditor/releases/download/v1.0.1/RightClickEditor-1.0.1-delta.nupkg",
+          "digest": "sha256:c3226ba3377b5edd90709857e40de808da2686f6fbe9823c952bb09c5f101891"
+        },
+        {
+          "name": "RightClickEditor-1.0.1-full.nupkg",
+          "size": 3237411,
+          "url": "https://github.com/kreaton/RightClickEditor/releases/download/v1.0.1/RightClickEditor-1.0.1-full.nupkg",
+          "digest": "sha256:52b3c88037f84c8390cfa5f0b9406441a773944ca6e8ad1ab8e99f9096f157e0"
         },
         {
           "name": "RightClickEditor-win-Portable.zip",
-          "size": 3204023,
-          "url": "https://github.com/kreaton/RightClickEditor/releases/download/v1.0.0/RightClickEditor-win-Portable.zip",
-          "digest": "sha256:c7dbccd7a270c47cca3d1ed848f1d7dc7f2823c3b4c2ddcf2187f9f20bc453a3"
+          "size": 3211818,
+          "url": "https://github.com/kreaton/RightClickEditor/releases/download/v1.0.1/RightClickEditor-win-Portable.zip",
+          "digest": "sha256:5b0b0f04564e453f7e8a200fd83ee3d008bb7050ca8bc220c7a6db585bb7aaea"
         },
         {
           "name": "RightClickEditor-win-Setup.exe",
-          "size": 11687856,
-          "url": "https://github.com/kreaton/RightClickEditor/releases/download/v1.0.0/RightClickEditor-win-Setup.exe",
-          "digest": "sha256:06a56ee4b4db83638f8f5ff218976936e04be9eb784fba87ab182405841d9f6e"
+          "size": 11695651,
+          "url": "https://github.com/kreaton/RightClickEditor/releases/download/v1.0.1/RightClickEditor-win-Setup.exe",
+          "digest": "sha256:2593cae9960ae5fd6c7653442c24b589ffb8fb34f39eaf079d7f18f17be26d9d"
         }
       ]
     },
