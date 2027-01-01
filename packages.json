@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2027-01-01T11:09:12.052Z",
+  "generated": "2027-01-01T11:20:16.197Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -896,45 +896,45 @@
       "description": "A SQL IDE for SQLite and MariaDB: query tabs, visual query builder, data editor, CSV import, export, and help from Claude with your own API key. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/KreatonSqlCommander",
-      "tag": "v1.0.3",
+      "tag": "v1.0.4",
       "prerelease": false,
-      "published": "2027-01-01T10:16:04Z",
+      "published": "2027-01-01T11:19:29Z",
       "assets": [
         {
-          "name": "KreatonSqlCommander-1.0.3-delta.nupkg",
-          "size": 220823,
-          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.3/KreatonSqlCommander-1.0.3-delta.nupkg",
-          "digest": "sha256:e631be4137a5776421e7a62fa72ca387ba2459d71144588d4a1f75b388d808e6"
+          "name": "KreatonSqlCommander-1.0.4-delta.nupkg",
+          "size": 64632,
+          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.4/KreatonSqlCommander-1.0.4-delta.nupkg",
+          "digest": "sha256:c23c4b12ca183bf44100c8d01329e6bf092257fea6c52795a8fa33a8c07a1675"
         },
         {
-          "name": "KreatonSqlCommander-1.0.3-full.nupkg",
-          "size": 5682355,
-          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.3/KreatonSqlCommander-1.0.3-full.nupkg",
-          "digest": "sha256:15d65125a237952a93148ef699c1d13b24149870b49a83b33d8cb497d7a8d395"
+          "name": "KreatonSqlCommander-1.0.4-full.nupkg",
+          "size": 5682345,
+          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.4/KreatonSqlCommander-1.0.4-full.nupkg",
+          "digest": "sha256:73fd487bae85f8186e6af574169461362b26acdf3a2f3ccd7143a222d3c638f9"
         },
         {
           "name": "KreatonSqlCommander-win-Portable.zip",
-          "size": 5642430,
-          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.3/KreatonSqlCommander-win-Portable.zip",
-          "digest": "sha256:02b1fb537ef0b32168258f622dd83a8154db1e8781a54dc2c2115de52ede7e56"
+          "size": 5642420,
+          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.4/KreatonSqlCommander-win-Portable.zip",
+          "digest": "sha256:ad869dcc0097f029d4cf72bd94104cadbd80dba9abcc70d98cbcf7c1edcadcf1"
         },
         {
           "name": "KreatonSqlCommander-win-Setup.exe",
-          "size": 14154931,
-          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.3/KreatonSqlCommander-win-Setup.exe",
-          "digest": "sha256:c84d5508e54d7308b93c33ad94d08b8ef624bd790a30e2866a72e2cfd219e4d1"
+          "size": 14154921,
+          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.4/KreatonSqlCommander-win-Setup.exe",
+          "digest": "sha256:ee29643076ae0e407e7cac762d8503358ebfd117d68a52d78d732f8f05ccfb8d"
         },
         {
           "name": "RELEASES",
           "size": 88,
-          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.3/RELEASES",
-          "digest": "sha256:391254ab2b6f726625d7f2ff564f9c75008d80771cfabc3f5fb9f950ac719787"
+          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.4/RELEASES",
+          "digest": "sha256:9bf52262df2cc3f7679019debc9e306e60a5265311a330439e8b6241e2641e7f"
         },
         {
           "name": "releases.win.json",
-          "size": 531,
-          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.3/releases.win.json",
-          "digest": "sha256:311ca7efa279cc6ae4dfebfd605df4f32d18843277dce99fee79f0b64656e0bf"
+          "size": 530,
+          "url": "https://github.com/kreaton/KreatonSqlCommander/releases/download/v1.0.4/releases.win.json",
+          "digest": "sha256:c8ba18d966fff695901462752d67e1dd4adae930600ecd41d4ccc55ae0a85818"
         }
       ]
     },
