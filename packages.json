@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2027-01-02T05:21:51.132Z",
+  "generated": "2027-01-02T08:11:00.493Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -996,45 +996,45 @@
       "description": "A screen recorder and simple video editor: animated shapes, text and emoticons, transitions, several video and audio tracks, MP4 export. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/KreatonVideo",
-      "tag": "v1.0.1",
+      "tag": "v1.0.3",
       "prerelease": false,
-      "published": "2026-12-31T16:43:11Z",
+      "published": "2027-01-02T08:10:41Z",
       "assets": [
         {
-          "name": "KreatonVideo-1.0.1-delta.nupkg",
-          "size": 639868,
-          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.1/KreatonVideo-1.0.1-delta.nupkg",
-          "digest": "sha256:8d7ecb822a164bd2367a6f295fe6ef2252f5b19cc12297ca5e4188f0cb4c68a9"
+          "name": "KreatonVideo-1.0.3-delta.nupkg",
+          "size": 151162,
+          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.3/KreatonVideo-1.0.3-delta.nupkg",
+          "digest": "sha256:e7b60791ce20662eadda2016f47632407e3a9bdb78301aeb202752b49374e0b4"
         },
         {
-          "name": "KreatonVideo-1.0.1-full.nupkg",
-          "size": 23093351,
-          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.1/KreatonVideo-1.0.1-full.nupkg",
-          "digest": "sha256:fb68cb8812f98a4ba2162d519cc12ac9d00101c105f411bdea6b8cfc60f74686"
+          "name": "KreatonVideo-1.0.3-full.nupkg",
+          "size": 23114304,
+          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.3/KreatonVideo-1.0.3-full.nupkg",
+          "digest": "sha256:7b83ada5b6f319364b90d8c5fc72471bcb52dc4b495f57218aef81e40a9d9dd9"
         },
         {
           "name": "KreatonVideo-win-Portable.zip",
-          "size": 23041677,
-          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.1/KreatonVideo-win-Portable.zip",
-          "digest": "sha256:c7bcf7660370f53e8730d159da3825750a74f20ba136b57f88670ce4f14a6b1f"
+          "size": 23062630,
+          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.3/KreatonVideo-win-Portable.zip",
+          "digest": "sha256:360203f5030d716e8e2b7094ac33a496bf1f9c217bd2c6b2a1a195c71ff3dc4d"
         },
         {
           "name": "KreatonVideo-win-Setup.exe",
-          "size": 31577703,
-          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.1/KreatonVideo-win-Setup.exe",
-          "digest": "sha256:e1c25fbd71c68bf13a7d0c64d4be7e6c07dff969766bfddd1e1a12c19e8c5496"
+          "size": 31598656,
+          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.3/KreatonVideo-win-Setup.exe",
+          "digest": "sha256:0e92538aa2bc040fa5076cc1584121efad21bb8a1d66c1fe876fa06cafaef9c9"
         },
         {
           "name": "RELEASES",
           "size": 82,
-          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.1/RELEASES",
-          "digest": "sha256:2711eb863e393eb05dc11c2faf8acc1d5d5f0651c7882a068dc2cace4d3e23ee"
+          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.3/RELEASES",
+          "digest": "sha256:fca83273205b546e5ae0c9426a754bff97b8549dbbfe052128f038701b036301"
         },
         {
           "name": "releases.win.json",
           "size": 504,
-          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.1/releases.win.json",
-          "digest": "sha256:eea0ba48468ae520b458ec1bf7bd6591b563fa33bca3dd05174db0cff1fb0f78"
+          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.3/releases.win.json",
+          "digest": "sha256:27af3f9a328eee5d49b51e21ef0345f88e421a0c85c69b5500a21b144e06800b"
         }
       ]
     },
@@ -1379,45 +1379,45 @@
       "description": "WPF app: household electricity use, cost, EV charging and weather from a local electricity_db",
       "language": "C#",
       "url": "https://github.com/kreaton/PowerConsumption",
-      "tag": "v1.0.8",
+      "tag": "v1.0.9",
       "prerelease": false,
-      "published": "2027-01-02T04:56:10Z",
+      "published": "2027-01-02T08:09:04Z",
       "assets": [
         {
-          "name": "PowerConsumption-1.0.8-delta.nupkg",
-          "size": 65793,
-          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.8/PowerConsumption-1.0.8-delta.nupkg",
-          "digest": "sha256:b18d87a688711f9ed614c57a1a24eee9926d75c29115e02b5cdde256dd90a3b2"
+          "name": "PowerConsumption-1.0.9-delta.nupkg",
+          "size": 28938,
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.9/PowerConsumption-1.0.9-delta.nupkg",
+          "digest": "sha256:88619c8a7bbed873a72ccd11c183a9b5dfff28c90a8fad6dc6e7ad73745be524"
         },
         {
-          "name": "PowerConsumption-1.0.8-full.nupkg",
-          "size": 3902975,
-          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.8/PowerConsumption-1.0.8-full.nupkg",
-          "digest": "sha256:ee84d1cc01adb77a1d60994b8e435ea222f4e18eb808b093a71ad3369c8f42c2"
+          "name": "PowerConsumption-1.0.9-full.nupkg",
+          "size": 3902994,
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.9/PowerConsumption-1.0.9-full.nupkg",
+          "digest": "sha256:5dc93e2291a0dcc2e98718572d302a98c19236d54f7fd935cb2349efa65a6a36"
         },
         {
           "name": "PowerConsumption-win-Portable.zip",
-          "size": 3880597,
-          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.8/PowerConsumption-win-Portable.zip",
-          "digest": "sha256:b27d3d079232dd85fcb2ae7884c6c2bf585f970a84a498b822bedf1f4f012639"
+          "size": 3880615,
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.9/PowerConsumption-win-Portable.zip",
+          "digest": "sha256:582cc2a7fc5632bf2c47fb63c5d9280ad4c34990858407a86a5736ad5f758cbd"
         },
         {
           "name": "PowerConsumption-win-Setup.exe",
-          "size": 12358655,
-          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.8/PowerConsumption-win-Setup.exe",
-          "digest": "sha256:a64c78d68380d6a50325b7be7b1f5e5cc4f928574760bacb83b69446afb5198a"
+          "size": 12358674,
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.9/PowerConsumption-win-Setup.exe",
+          "digest": "sha256:255b906c4318e5c9d08567584e84c308eb3f744de9dea091dccf9f5f92f1870a"
         },
         {
           "name": "RELEASES",
           "size": 85,
-          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.8/RELEASES",
-          "digest": "sha256:d9d5b261ac69fa94d2260c3ce2bc4d9f272d6681008d492c5f2151dcb9d72e68"
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.9/RELEASES",
+          "digest": "sha256:6009ff6f06357a377ad97fd19ea48a83b2530d210e54a731fb2d0b7aeb5f117b"
         },
         {
           "name": "releases.win.json",
           "size": 518,
-          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.8/releases.win.json",
-          "digest": "sha256:2199ad8c714cfd7f3b2f3681e12f2041e50daf9a1669cbc4a9d021a23db8b177"
+          "url": "https://github.com/kreaton/PowerConsumption/releases/download/v1.0.9/releases.win.json",
+          "digest": "sha256:1cef1934b35adb2bfe438b390a895b93f04daf638a71055a5770475f4784617c"
         }
       ]
     },
