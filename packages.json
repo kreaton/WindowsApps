@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2027-01-02T16:50:49.366Z",
+  "generated": "2027-01-02T17:21:22.300Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -1473,39 +1473,45 @@
       "description": "A SQL IDE for SQLite and MariaDB: query tabs, visual query builder, data editor, CSV import, export, and help from Claude with your own API key. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/SqlDbCommander",
-      "tag": "v1.1.0",
+      "tag": "v1.1.1",
       "prerelease": false,
-      "published": "2027-01-02T16:49:41Z",
+      "published": "2027-01-02T17:05:43Z",
       "assets": [
         {
           "name": "RELEASES",
           "size": 83,
-          "url": "https://github.com/kreaton/SqlDbCommander/releases/download/v1.1.0/RELEASES",
-          "digest": "sha256:377d3719702cec2b5302cc6425ccb48593e2633f348e89ccad1bdebb773a1c7a"
+          "url": "https://github.com/kreaton/SqlDbCommander/releases/download/v1.1.1/RELEASES",
+          "digest": "sha256:1eb7827ecf32b9119b82f1619d7637b9083f487369486aa6abf947628662ab60"
         },
         {
           "name": "releases.win.json",
-          "size": 261,
-          "url": "https://github.com/kreaton/SqlDbCommander/releases/download/v1.1.0/releases.win.json",
-          "digest": "sha256:4d2fe1f392987238353b33cc3049515aecfb4c3b6e3534a006d2bb3e54fc228c"
+          "size": 512,
+          "url": "https://github.com/kreaton/SqlDbCommander/releases/download/v1.1.1/releases.win.json",
+          "digest": "sha256:145faeac8fa129189d04cdcaf2a2a9a749ea3e5d3dd2820711e869081d169ecb"
         },
         {
-          "name": "SqlDbCommander-1.1.0-full.nupkg",
-          "size": 5682051,
-          "url": "https://github.com/kreaton/SqlDbCommander/releases/download/v1.1.0/SqlDbCommander-1.1.0-full.nupkg",
-          "digest": "sha256:3c0710fa0726716ea3f978b8bfd096414af7455a733e58d77371f0cddda1f4ee"
+          "name": "SqlDbCommander-1.1.1-delta.nupkg",
+          "size": 1229829,
+          "url": "https://github.com/kreaton/SqlDbCommander/releases/download/v1.1.1/SqlDbCommander-1.1.1-delta.nupkg",
+          "digest": "sha256:f27cddb841c6e0fe6317dd171660b644a1925352501cf360685e32e0fbb1c37c"
+        },
+        {
+          "name": "SqlDbCommander-1.1.1-full.nupkg",
+          "size": 5678603,
+          "url": "https://github.com/kreaton/SqlDbCommander/releases/download/v1.1.1/SqlDbCommander-1.1.1-full.nupkg",
+          "digest": "sha256:c1806fae850b3a8a49720fc7dbac2c611bc818f47506e56538d65f87cd5fe34d"
         },
         {
           "name": "SqlDbCommander-win-Portable.zip",
-          "size": 5642149,
-          "url": "https://github.com/kreaton/SqlDbCommander/releases/download/v1.1.0/SqlDbCommander-win-Portable.zip",
-          "digest": "sha256:de9e4d8751bb3a6d3656c07567b20cf547622a59bda13f04b808bd25007147a9"
+          "size": 5638701,
+          "url": "https://github.com/kreaton/SqlDbCommander/releases/download/v1.1.1/SqlDbCommander-win-Portable.zip",
+          "digest": "sha256:f5bea3daab770398f15746fc1b87d94697748f49518493053d3991ef38c184dc"
         },
         {
           "name": "SqlDbCommander-win-Setup.exe",
-          "size": 14154115,
-          "url": "https://github.com/kreaton/SqlDbCommander/releases/download/v1.1.0/SqlDbCommander-win-Setup.exe",
-          "digest": "sha256:3487589ab356d1012392dfd9db3cb2c2deabe9ce8128bf585ec1f587ee00d000"
+          "size": 14150667,
+          "url": "https://github.com/kreaton/SqlDbCommander/releases/download/v1.1.1/SqlDbCommander-win-Setup.exe",
+          "digest": "sha256:bb7027898b9f0aa27ba03eaed47a106a731705b8b510123f34c18e3b23593941"
         }
       ]
     },
