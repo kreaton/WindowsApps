@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "kreaton",
-  "generated": "2027-01-02T12:36:16.091Z",
+  "generated": "2027-01-02T12:46:35.018Z",
   "packages": [
     {
       "name": "AudiofilePlayer",
@@ -996,45 +996,45 @@
       "description": "A screen recorder and simple video editor: animated shapes, text and emoticons, transitions, several video and audio tracks, MP4 export. For Windows.",
       "language": "C#",
       "url": "https://github.com/kreaton/KreatonVideo",
-      "tag": "v1.0.6",
+      "tag": "v1.0.7",
       "prerelease": false,
-      "published": "2027-01-02T12:35:01Z",
+      "published": "2027-01-02T12:45:29Z",
       "assets": [
         {
-          "name": "KreatonVideo-1.0.6-delta.nupkg",
-          "size": 143943,
-          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.6/KreatonVideo-1.0.6-delta.nupkg",
-          "digest": "sha256:d2cf31d8c9a0851b28b6d955ee38126948d5f0742f27ae2f532e858b331a966b"
+          "name": "KreatonVideo-1.0.7-delta.nupkg",
+          "size": 132144,
+          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.7/KreatonVideo-1.0.7-delta.nupkg",
+          "digest": "sha256:a44295e869bccf77f10dd8731b35f94c396e3da878de805ec72cf42b4ab537cb"
         },
         {
-          "name": "KreatonVideo-1.0.6-full.nupkg",
-          "size": 23134202,
-          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.6/KreatonVideo-1.0.6-full.nupkg",
-          "digest": "sha256:3434e972c5f09584f220fca40072e07b8117a7054b72061e7ffb9a42ed2a05ba"
+          "name": "KreatonVideo-1.0.7-full.nupkg",
+          "size": 23135043,
+          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.7/KreatonVideo-1.0.7-full.nupkg",
+          "digest": "sha256:d9d5a6d87b965abb33953aa5daf773f36787412ef7027fe2bb571fa172b7d66e"
         },
         {
           "name": "KreatonVideo-win-Portable.zip",
-          "size": 23082528,
-          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.6/KreatonVideo-win-Portable.zip",
-          "digest": "sha256:759dffb9f078198fd0edae59780955006590b488585c9553f2b707089c8ea4dd"
+          "size": 23083369,
+          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.7/KreatonVideo-win-Portable.zip",
+          "digest": "sha256:598c395090f14343b71ac2088f3b2e83d6ed186df61686445b4cbfb2b807bdaf"
         },
         {
           "name": "KreatonVideo-win-Setup.exe",
-          "size": 31618554,
-          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.6/KreatonVideo-win-Setup.exe",
-          "digest": "sha256:e296eeaf5b581a2a0fa975c35345d81d2af1ca1665f3f69508a85bcb9d4f0fe9"
+          "size": 31619395,
+          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.7/KreatonVideo-win-Setup.exe",
+          "digest": "sha256:7dac591394f20b141fdf0e13363cedad6fc0b17be91dcd296dfdab6146cbf720"
         },
         {
           "name": "RELEASES",
           "size": 82,
-          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.6/RELEASES",
-          "digest": "sha256:c3cdc742cf485d19d585e9eb9e53f480f280520241341b9f38f844dd9073b301"
+          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.7/RELEASES",
+          "digest": "sha256:bcd1396c6bb7f5b3fe58e1eafc86e784e15b07d4290c73532a5e005715e00279"
         },
         {
           "name": "releases.win.json",
           "size": 504,
-          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.6/releases.win.json",
-          "digest": "sha256:863422dc87f6f673c88d09a0dbb78cc050b72742ac5c5587d4eb137d7fe44d5a"
+          "url": "https://github.com/kreaton/KreatonVideo/releases/download/v1.0.7/releases.win.json",
+          "digest": "sha256:a2e02771ecac6e00f0a1b31ffe5fc8151d02fb742b917d9a0faa9beeb6cce7b5"
         }
       ]
     },
